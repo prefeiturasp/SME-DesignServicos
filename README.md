@@ -1,4 +1,4 @@
-Célula de Design de Serviços
+# Célula de Design de Serviços
 
 Bem-vindo ao repositório da célula de Design de Serviços do Ateliê do Software! Nosso papel principal é usar metodologias de design para apoiar as fases de definição das demandas e descoberta dos projetos.
 
