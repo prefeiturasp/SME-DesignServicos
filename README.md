@@ -10,9 +10,6 @@ Estamos divididos em 3 frentes de atuação:
 
 # Ferramentas principais
 
-StackEdit stores your files in your browser, which means all your files are automatically saved locally and are accessible **offline!**
-
-
 | Ferramenta               | Objetivos |
 |----------------------|-----------|
 | [Jornada de trabalho](https://whimsical.com/PbwvwxkAWfAFgYVk8duAtq)| Pesquisa sobre modelos de identificação de demandas e descoberta de projetos e modelos de roadmap de trabalho da célula    |
