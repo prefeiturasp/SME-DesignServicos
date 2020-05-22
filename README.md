@@ -10,20 +10,29 @@ Estamos divididos em 3 frentes de atuação:
 
 # Ferramentas principais
 
+StackEdit stores your files in your browser, which means all your files are automatically saved locally and are accessible **offline!**
+
+
 | Ferramenta               | Objetivos |
 |----------------------|-----------|
 | [Jornada de trabalho](https://whimsical.com/PbwvwxkAWfAFgYVk8duAtq)| Pesquisa sobre modelos de identificação de demandas e descoberta de projetos e modelos de roadmap de trabalho da célula    |
 | [Portfólio de produtos](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY) | Sistematização dos produtos já desenvolvidos pela célula |
 | [Possibilidades de testagem remotas](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/5.Jornada%20%C3%81gil/Possibilidades%20de%20testagem%20remota.pptx?d=wc07717feee3a4aab8318953970ebdfae&csf=1&web=1&e=2bmgY1) | Proposta e ferramentas de possibilidades de teste de usabilidade online  |
 
-# Projetos desenvolvidos
+## Projetos desenvolvidos
 
- 1. [Estudos internos](#estudos-internos) 
+ 1. [Estudos internos](#estudos-internos)
  2. Projetos internos
- 
- - 2.1 Agenda Escolar Digital
 
-## Estudos internos
+- [Agenda Escolar Digital](#agenda-escolar-digital)
+- [Cadastro de Imóveis](#cadastro-de-imoveis)
+- [Sistema PTRF](#sistema-PTRF)
+- [Sistema Gestão de Acervo](#sistema-gestao-de-acervo)
+- [Vaga na Creche](#vaga-na-creche)
+- [Sistema de Gestão de Contratos](#sistema-de-gestao-de-contratos)
+	 
+
+## Estudos Internos
 
 **Introdução à educação pública e realidade SME**
 
@@ -43,5 +52,74 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 
  - [Proposta, desafios de implementação e pesquisa de mercado](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/Agenda%20Escolar%20Digital/Agenda%20Escolar%20Digital.pptx?d=w707ddd889e184c2487a57935c6a96dba&csf=1&web=1&e=vBcvhu)
  - [Briefing inicial](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/Agenda%20Escolar%20Digital/briefing-inicial.pptx?d=w863ad12d94504906af93fa2a337226f5&csf=1&web=1&e=rJxop5)
+
+**Resultados:**
+
+## Cadastro de Imóveis
+
+**Objetivo:** Criar um sistema para a que a sociedade civil possa cadastrar imóveis a partir dos critérios estabelecidos pela SME. O propósito desse cadastro é encontrar imóveis compatíveis com a necessidade da rede em locais com demanda de creches.
+   
+**Contexto:**
+
+**Área demandante:** COGED
+   
+**Documentação:**
+
+ - [Briefing inicial](https://smeprefeituraspgov.sharepoint.com/:b:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/Cadastro-Imoveis/IMOVEIS-marcozero-preenchido.pdf?csf=1&web=1&e=5L2LWz)
+
+**Resultados:**
+
+## Sistema PTRF
+
+**Objetivo:** É uma aplicação digital que visa apoiar a execução do programa de transferência de recursos. Ele deve atender as necessidades dos usuários em três níveis de atuação: Escola/APM, DRE e SME.​ 
+
+**Contexto:**
+
+**Área demandante:** COPLAN
+
+**Documentação:**
+
+ - [Desenho inicial de produto](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/PTRF/Desenho%20de%20Produto%20PTRF.pptx?d=w7972afd2ba71488fb5e8e569768c19e9&csf=1&web=1&e=d6Eu0V)
+ - [Detalhamento da Fase 2: Apoio às DREs e SME](https://docs.google.com/presentation/d/16-uy8Or9w1W6TFy4UBkDeTklkyEtcHU1slJjt3S_IBE/edit?usp=sharing)
+
+**Resultados:**
+
+
+# Sistema Gestão de Acervo
+
+**Objetivo:** Levantar  melhorias no Sistema Gestão de Acervo (SGA), ​discutir a reformulação do Sistema e, assim, possibilitar que todo o acervo das Salas de Leitura esteja inserido na base de dados.
+
+**Contexto:**
+
+**Área demandante:**
+
+**Documentação:**
+
+**Resultados:**
+
+## Vaga na Creche
+
+**Objetivo:** Criar ferramenta de informação e subsídio às famílias na decisão de solicitar ou não uma vaga em CEI.
+
+**Contexto:**
+
+**Área demandante:**
+
+**Documentação:**
+
+ - [Briefing inicial](https://smeprefeituraspgov.sharepoint.com/:b:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/Vaga%20na%20Creche/canvas-preenchido.pdf?csf=1&web=1&e=y7dZxb)
+ - [Matriz HCD](https://smeprefeituraspgov.sharepoint.com/:b:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/Vaga%20na%20Creche/matriz-csd-preenchida.pdf?csf=1&web=1&e=vkk8Pm)
+
+**Resultados:**
+
+## Sistema de Gestão de Contratos
+
+**Objetivo:**
+**Contexto:**
+**Área demandante:**: COAD
+**Documentação:**
+
+ - Personas
+ - Jornada de Gestor de Contrato
 
 **Resultados:**
