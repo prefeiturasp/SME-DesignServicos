@@ -23,9 +23,8 @@ StackEdit stores your files in your browser, which means all your files are auto
 
  1. [Estudos internos](#estudos-internos) 
  2. Projetos internos
-	 2.1. Agenda Escolar Digital
-	 2.2
-	 
+ 
+ - 2.1 Agenda Escolar Digital
 
 ## Estudos internos
 
