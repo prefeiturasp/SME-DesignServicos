@@ -6,7 +6,9 @@ Bem-vindo ao repositório da célula de Design de Serviços do Ateliê do Softwa
 Estamos divididos em 3 frentes de atuação:
 
  **- Novas Demandas:** busca ativa de projetos junto às Coordenadorias e Gabinete, facilitação e construção de novas soluções por meio do Design. 
- **- Apoio às Células:** descoberta e refinamento do entendimento conforme demanda das Células de Desenvolvimento por meio de escuta e facilitação de reuniões e de oficinas de criação coletiva. ​
+ 
+ **- Apoio às Células:** descoberta e refinamento do entendimento conforme demanda das Células de Desenvolvimento por meio de escuta e facilitação de reuniões e de oficinas de criação coletiva.
+ 
  **- Cultura de Inovação :** pesquisa e fomento de novas referências e tendências de inovação em Governo.​
 
 # Ferramentas principais
