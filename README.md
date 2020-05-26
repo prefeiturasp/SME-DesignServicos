@@ -1,3 +1,4 @@
+
 # Célula de Design de Serviços
 
 Bem-vindo ao repositório da célula de Design de Serviços do Ateliê do Software! Nosso papel principal é usar metodologias de design para apoiar as fases de definição das demandas e descoberta dos projetos.
@@ -10,9 +11,6 @@ Estamos divididos em 3 frentes de atuação:
 
 # Ferramentas principais
 
-StackEdit stores your files in your browser, which means all your files are automatically saved locally and are accessible **offline!**
-
-
 | Ferramenta               | Objetivos |
 |----------------------|-----------|
 | [Jornada de trabalho](https://whimsical.com/PbwvwxkAWfAFgYVk8duAtq)| Pesquisa sobre modelos de identificação de demandas e descoberta de projetos e modelos de roadmap de trabalho da célula    |
@@ -21,16 +19,21 @@ StackEdit stores your files in your browser, which means all your files are auto
 
 ## Projetos desenvolvidos
 
- 1. [Estudos internos](#estudos-internos)
- 2. Projetos internos
+ 1. [**Estudos internos**](#estudos-internos)
+ 2. **Projetos**
 
 - [Agenda Escolar Digital](#agenda-escolar-digital)
-- [Cadastro de Imóveis](#cadastro-de-imoveis)
-- [Sistema PTRF](#sistema-PTRF)
+- [Cadastro de Imóveis - COGED](#cadastro-de-imoveis)
+- [Sistema PTRF - COPLAN](#sistema-PTRF)
 - [Sistema Gestão de Acervo](#sistema-gestao-de-acervo)
 - [Vaga na Creche](#vaga-na-creche)
-- [Sistema de Gestão de Contratos](#sistema-de-gestao-de-contratos)
-	 
+- [Sistema de Gestão de Contratos - COAD](#sistema-de-gestao-de-contratos)
+- [Programação dos CEUs - COCEU](#programacao-dos-ceus)
+- [Portal SME - ASCOM](#portal-sme)
+- [Repositório de Documentos - ASCOM](#repositorio-de-documentos)
+- [Escola Aberta - ASCOM e COTAC](3escola-aberta)
+- [SIGPAE - CODAE](#sigpae)
+- [SAFI - COAD](#safi)
 
 ## Estudos Internos
 
@@ -48,6 +51,10 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 
 **Contexto:** No início do ano letivo os estudantes da rede Municipal recebem um conjunto de materiais, entre eles a Agenda Escolar. Para a educação infantil e anos iniciais do Fundamental sua principal função é servir como um canal de comunicação entre a família e a escola. Para os alunos dos anos finais do ensino fundamental ela também pode servir como agenda pessoal. ​
 
+**Área demandante:**
+
+**Período do projeto:**
+
 **Documentação:**
 
  - [Proposta, desafios de implementação e pesquisa de mercado](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/Agenda%20Escolar%20Digital/Agenda%20Escolar%20Digital.pptx?d=w707ddd889e184c2487a57935c6a96dba&csf=1&web=1&e=vBcvhu)
@@ -59,16 +66,21 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 
 **Objetivo:** Criar um sistema para a que a sociedade civil possa cadastrar imóveis a partir dos critérios estabelecidos pela SME. O propósito desse cadastro é encontrar imóveis compatíveis com a necessidade da rede em locais com demanda de creches.
    
-**Contexto:**
+**Contexto:** Uma das atribuições da COGED é cuidar da ampliação de vagas de creche, dentro do plano de metas da Prefeitura. Hoje o principal caminho para ampliação é através da parceria com OS.​ A OS interessada apresenta para a DRE uma carta de interesse indicando um imóvel onde poderia operar o serviço de creche. A DRE faz uma vistoria do imóvel indicado, avalia se tem demanda na região e depois comunica a resposta para a OS. É tudo feito manualmente por carta impressa e planilhas.​ A COGED acompanha o processo e, às vezes, precisa intervir.​
 
 **Área demandante:** COGED
+
+**Período do projeto:**
    
 **Documentação:**
 
- - [Briefing inicial](https://smeprefeituraspgov.sharepoint.com/:b:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/Cadastro-Imoveis/IMOVEIS-marcozero-preenchido.pdf?csf=1&web=1&e=5L2LWz)
+ - [Briefing inicial](https://smeprefeituraspgov.sharepoint.com/:b:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/Cadastro-Imoveis/IMOVEIS-marcozero-preenchido.pdf?csf=1&web=1&e=p7oeai)
+ - [Canvas](https://smeprefeituraspgov.sharepoint.com/:b:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/Cadastro-Imoveis/IMOVEIS-canvas-preenchido.pdf?csf=1&web=1&e=lMTmZn)
 
 **Resultados:**
 
+- [Primeiro protótipo](https://smeprefeituraspgov.sharepoint.com/:f:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/COGED/Acompanhamento%20Cadastro%20Imoveis/prot.001?csf=1&web=1&e=Yllurt)
+- 
 ## Sistema PTRF
 
 **Objetivo:** É uma aplicação digital que visa apoiar a execução do programa de transferência de recursos. Ele deve atender as necessidades dos usuários em três níveis de atuação: Escola/APM, DRE e SME.​ 
@@ -77,13 +89,21 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 
 **Área demandante:** COPLAN
 
+**Período do projeto:**
+
 **Documentação:**
 
  - [Desenho inicial de produto](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/PTRF/Desenho%20de%20Produto%20PTRF.pptx?d=w7972afd2ba71488fb5e8e569768c19e9&csf=1&web=1&e=d6Eu0V)
+ - [Plano de trabalho inicial da célula de DS](https://smeprefeituraspgov.sharepoint.com/:w:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/PTRF/Plano%20de%20Trabalho.docx?d=wd646c98830414d0fb4c2b6a664fe7cfd&csf=1&web=1&e=E9EFUw)
+ - [Roteiro de prototipação](https://smeprefeituraspgov.sharepoint.com/:w:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/PTRF/Roteiro%20Prototipa%C3%A7%C3%A3o.docx?d=w63a38b3bf2f4450ba76170a8a59606c9&csf=1&web=1&e=fsKNEf)
  - [Detalhamento da Fase 2: Apoio às DREs e SME](https://docs.google.com/presentation/d/16-uy8Or9w1W6TFy4UBkDeTklkyEtcHU1slJjt3S_IBE/edit?usp=sharing)
 
 **Resultados:**
 
+- [Desenho inicial do produto](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/PTRF/Desenho%20de%20Produto%20PTRF.pptx?d=w7972afd2ba71488fb5e8e569768c19e9&csf=1&web=1&e=JbcW4h)
+- [Roadmap e backlog iniciais](https://smeprefeituraspgov.sharepoint.com/:x:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/PTRF/PTRF_ROADMAP.xlsx?d=wed1fde6157194f1aa451c40d030fa6ea&csf=1&web=1&e=0EK8Q6)
+- [Vídeos do teste de usabilidade](https://smeprefeituraspgov.sharepoint.com/:f:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/PTRF/V%C3%ADdeos%20teste%20usabilidade%2005-03-2020?csf=1&web=1&e=HISzZn) e [anotações do teste de usabilidade](https://smeprefeituraspgov.sharepoint.com/:w:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/PTRF/Anota%C3%A7%C3%B5es%20-%20Teste%20Prot%C3%B3tipo.docx?d=w18f65c6de5de4565b7f0ae9bb1a7e494&csf=1&web=1&e=zrsxAH)
+- [Estudo de repasses do PTRF para criação de funcionalidade da Sprint 5](https://smeprefeituraspgov.sharepoint.com/:w:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/4.Apoio-celulas/PTRF/Repasses%20PTRF.docx?d=wf8409c978c614208a456c8fad47a53f2&csf=1&web=1&e=L65Sj5)
 
 # Sistema Gestão de Acervo
 
@@ -92,6 +112,8 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 **Contexto:**
 
 **Área demandante:**
+
+**Período do projeto:**
 
 **Documentação:**
 
@@ -105,6 +127,8 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 
 **Área demandante:**
 
+**Período do projeto:**
+
 **Documentação:**
 
  - [Briefing inicial](https://smeprefeituraspgov.sharepoint.com/:b:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/Vaga%20na%20Creche/canvas-preenchido.pdf?csf=1&web=1&e=y7dZxb)
@@ -112,14 +136,124 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 
 **Resultados:**
 
+- [Matriz CSD](https://smeprefeituraspgov.sharepoint.com/:b:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/Vaga%20na%20Creche/matriz-csd-preenchida.pdf?csf=1&web=1&e=jKf0xp)
+- [Entrevistas quantitativas](https://smeprefeituraspgov.sharepoint.com/:x:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/Vaga%20na%20Creche/Formula%CC%81rio%20Fila%20da%20Creche%20-%20Sugesto%CC%83es%20%28Responses%29%20%281%29.xlsx?d=wdb4a01c1eb6e47228cde4ee5d6ac8768&csf=1&web=1&e=J79oYd)
+- [Oficina com famílias (ferramentas, fotos e sistematização)](https://smeprefeituraspgov.sharepoint.com/:f:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/Vaga%20na%20Creche/oficina-familias?csf=1&web=1&e=X9VvOo)
+- [Principais descobertas das avaliações da plataforma](https://smeprefeituraspgov.sharepoint.com/:w:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/Vaga%20na%20Creche/Impresso%CC%83es%20das%20avaliac%CC%A7o%CC%83es%20do%20Fila%20da%20Creche.docx?d=wcf24f78993c942d9af4691ae1c456e12&csf=1&web=1&e=uqKiSv)
+
 ## Sistema de Gestão de Contratos
 
 **Objetivo:**
 **Contexto:**
 **Área demandante:**: COAD
+**Período do projeto:**
 **Documentação:**
 
- - Personas
- - Jornada de Gestor de Contrato
+**Resultados:**
+
+ - [Personas](https://smeprefeituraspgov.sharepoint.com/:b:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/Contratos/personas/personas-v3.pdf?csf=1&web=1&e=E4AsEv)
+ - [Jornada de Gestor de Contrato](https://smeprefeituraspgov.sharepoint.com/:f:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/Contratos/personas/Jornada%20de%20Personas?csf=1&web=1&e=qNfSm3)
+
+## Programação dos CEUs
+
+**Objetivo:** Gerar engajamento nos CEUs para conseguir, de forma padronizada e eficiente, fazer a gestão de todos os eventos e atividades realizadas no espaço.
+
+**Contexto:** É realizado o cronograma da programação nos CEUs através de planilha que é revisada por ASCOM, para divulgação no Portal SME. Para o futuro, o objetivo é que seja possível acompanhar métricas de atividades, acompanhar quantidade de eventos e participantes. Além disso, será valoroso conseguir mensurar qual investimento médio por evento e identificar qual canal de comunicação é mais eficiente.
+
+**Área demandante:**: COCEU
+
+**Período do projeto:** março à outubro/20
+
+**Documentação:**
+
+ - [Briefing inicial](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY)
+ - [Ficha de produto](https://smeprefeituraspgov.sharepoint.com/:w:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/COCEU/Ficha%20de%20produto%20%20-%20COCEU.docx?d=w3534cf36aca3406bb2ef7cd145bcfbe0&csf=1&web=1&e=3wPSeY)
+ - [Plano de  trabalho inicial](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/COCEU/PlanoTrabalho-COCEU.pptx?d=w77b988a461bf4c4889bcfd7146533bb9&csf=1&web=1&e=neIzyh)
+ - [Oficina de construção de hipóteses](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/COCEU/Oficina1-COCEU.pptx?d=w8f1884105942449aaa9d9ed5788252ae&csf=1&web=1&e=g2NqLg)
+ - [Análise de resultados de formulário](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/COCEU/ResultadoformularioCEU.pptx?d=w7003b0f3cbf4454e9264a9ba1e8c5c15&csf=1&web=1&e=EYOdqk)
+ - [Desenho inicial do produto](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/COCEU/COCEU%20-%20Desenho%20do%20produto.pptx?d=wb9b2f134487e4ab6bc21d06f92deb056&csf=1&web=1&e=4Ig9BU)
 
 **Resultados:**
+
+- [Desenho da solução](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/COCEU/Desenho%20da%20soluc%CC%A7a%CC%83o.pptx?d=w7550dc1e3bfb465b87f49e9d7cbd48ea&csf=1&web=1&e=MBlwaN)
+
+## Portal SME
+
+**Objetivo:** Reconstruir o Portal da SME, com comunicação clara e direcionada e foco em georeferrenciamento.
+
+**Contexto:** Existe busca diária por CSM que atenda de forma dinâmica e intuitiva a construção de um portal que suporte alto número de acessos.
+
+**Área demandante:**: ASCOM
+**Período do projeto:** março à outubro/20
+**Documentação:**
+
+ - [Briefing inicial](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY)
+
+**Resultados:**
+
+## Repositório de documentos
+
+**Objetivo:** Concentrar todas as documentos da SME em local único e categorizado.
+
+**Contexto:** Atualmente, os documentos da SME são compartilhados em portais diferentes. Entendeu-se que é preciso concentrar as informações em um único espaço para maior transparência e facilidade de acesso.
+
+**Área demandante:**: ASCOM
+
+**Período do projeto:** março à abril/20
+
+**Documentação:**
+
+ - [Briefing inicial](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY)
+
+**Resultados:**
+
+- [Matriz de decisão das funcionalidades](https://smeprefeituraspgov.sharepoint.com/:x:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/4.Apoio-celulas/Comunica%C3%A7%C3%A3o/Matriz%20e%20decis%C3%A3o%20-%20Reposit%C3%B3rio%20de%20documentos.xlsx?d=w1499786723e3485b9be43818c5dd53a3&csf=1&web=1&e=0vt2Y4)
+
+## Escola Aberta
+
+**Objetivo:**
+
+**Contexto:**
+
+**Área demandante:**: COTAC e ASCOM
+
+**Período do projeto:** março à abril/20
+
+**Documentação:**
+
+ - [Briefing inicial](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY)
+
+**Resultados:**
+
+## SIGPAE
+
+**Objetivo:** Conseguir automatizar o processo de medição das alimentações servidas diariamente nas escolas.
+
+**Contexto:**
+
+**Área demandante:**: CODAE
+
+**Período do projeto:** março/19 à março/21
+
+**Documentação:**
+
+ - [Briefing inicial](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY)
+
+**Resultados:**
+
+## SAFI
+
+**Objetivo:** Conseguir, de forma automatizada, gerenciar contratos emitidos na SME, acompanhando prazos, custos e qualidade de entrega.
+
+**Contexto:**
+
+**Área demandante:**: COAD
+
+**Período do projeto:** 
+
+**Documentação:**
+
+ - [Briefing inicial](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY)
+
+**Resultados:**
+
