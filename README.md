@@ -80,7 +80,7 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 **Resultados:**
 
 - [Primeiro protótipo](https://smeprefeituraspgov.sharepoint.com/:f:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/COGED/Acompanhamento%20Cadastro%20Imoveis/prot.001?csf=1&web=1&e=Yllurt)
-- 
+
 ## Sistema PTRF
 
 **Objetivo:** É uma aplicação digital que visa apoiar a execução do programa de transferência de recursos. Ele deve atender as necessidades dos usuários em três níveis de atuação: Escola/APM, DRE e SME.​ 
