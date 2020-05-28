@@ -15,6 +15,7 @@ Estamos divididos em 3 frentes de atuação:
 
 | Ferramenta               | Objetivos |
 |----------------------|-----------|
+| [Repertório de Atividades de DT](https://smeprefeituraspgov.sharepoint.com/:x:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/Repertorio%20de%20estimativas%20de%20UST_Novo_0103.xlsx?d=w3fef0ba278a64a87bf3798ed12594d77&csf=1&web=1&e=7LcDhM)| Pesquisa sobre modelos de identificação de demandas e descoberta de projetos e modelos de roadmap de trabalho da célula    |
 | [Jornada de trabalho](https://whimsical.com/PbwvwxkAWfAFgYVk8duAtq)| Pesquisa sobre modelos de identificação de demandas e descoberta de projetos e modelos de roadmap de trabalho da célula    |
 | [Portfólio de produtos](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY) | Sistematização dos produtos já desenvolvidos pela célula |
 | [Possibilidades de testagem remotas](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/5.Jornada%20%C3%81gil/Possibilidades%20de%20testagem%20remota.pptx?d=wc07717feee3a4aab8318953970ebdfae&csf=1&web=1&e=2bmgY1) | Proposta e ferramentas de possibilidades de teste de usabilidade online  |
