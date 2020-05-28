@@ -208,7 +208,7 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 
 **Documentação:**
 
- - [Briefing inicial](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY)
+ - [Briefing inicial](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY#7YNFXnKbZAGa4hMMvYWNN)
 
 **Resultados:**
 
@@ -216,9 +216,9 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 
 ## Escola Aberta
 
-**Objetivo:**
+**Objetivo:** Na plataforma você não apenas encontra as escolas municipais de São Paulo mais próximas ou faz uma busca por nome ou por endereço. Para cada escola, é possível consultar também as principais estatísticas: saber, por exemplo, as séries, períodos, quantidade de turmas e de estudantes, vagas oferecidas e atendidas, quantos e quais profissionais trabalham lá, que ambientes a escola possui e como está a avaliação dela no Índice de Desenvolvimento da Educação (IDEP).
 
-**Contexto:**
+**Contexto:** Identificamos a busca constante por informações de escolas, atráves de mensagens pelo e-sic e por ASCOM. Desta maneira foi levantado a necessidade de desenvolver um produto que consolidasse todas as informações de escolas (que estão disponíveis no EOL, e já estavam disponibilizados no Portal SME), em uma plataforma amigavél que se comunicasse com principalmente com jornalistas e pesquisadores.
 
 **Área demandante:**: COTAC e ASCOM
 
@@ -242,7 +242,7 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 
 **Documentação:**
 
- - [Briefing inicial](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY)
+ - [Briefing inicial](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY#7YNFXnKbZAGaQZNKX5pup)
 
 **Resultados:**
 
@@ -258,7 +258,7 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 
 **Documentação:**
 
- - [Briefing inicial](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY)
+ - [Briefing inicial](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY#7YNFXnKbZAGabaggsGB5k)
 
 **Resultados:**
 
