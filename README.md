@@ -25,24 +25,24 @@ Estamos divididos em 3 frentes de atuação:
  1. [**Estudos internos**](#estudos-internos)
  2. **Projetos**
 
-- [Agenda Escolar Digital - COAD](#agenda-escolar-digital)
-- [Cadastro de Imóveis - COGED](#cadastro-de-imoveis)
-- [Escola Aberta - ASCOM e COTAC](#escola-aberta)
-- [Portal SME - ASCOM](#portal-sme)
-- [Programação dos CEUs - COCEU](#programacao-dos-ceus)
-- [Repositório de Documentos - ASCOM](#repositorio-de-documentos)
-- [SAFI - COAD](#safi)
-- [SIGPAE - CODAE](#sigpae)
-- [Sistema PTRF - COPLAN](#sistema-PTRF)
-- [Sistema Gestão de Acervo - COPED](#sistema-gestao-de-acervo)
-- [Sistema de Gestão de Contratos - COAD](#sistema-de-gestao-de-contratos)
-- [Vaga na Creche - GABINETE](#vaga-na-creche)
+- [Agenda Escolar Digital - COAD](#agenda-escolar-digital) ⛔
+- [Cadastro de Imóveis - COGED](#cadastro-de-imoveis) ✅
+- [Escola Aberta - ASCOM e COTAC](#escola-aberta) ✅
+- [Portal SME - ASCOM](#portal-sme) 💻
+- [Programação dos CEUs - COCEU](#programacao-dos-ceus) 🧐
+- [Repositório de Documentos - ASCOM](#repositorio-de-documentos) 💻
+- [SAFI - COAD](#safi) 💻
+- [SIGPAE - CODAE](#sigpae) 💻
+- [Sistema PTRF - COPLAN](#sistema-PTRF) 💻
+- [Sistema Gestão de Acervo - COPED](#sistema-gestao-de-acervo)⛔
+- [Vaga na Creche - GABINETE](#vaga-na-creche) ✅
 
 > Legenda
 >
 > - em fase de descoberta 🧐
 > - em fase de desenvolvimento 💻
 > - pausado ⛔
+> - finalizado ✅
 
 ## Estudos Internos
 
@@ -169,13 +169,19 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 
 **Área demandante:**: COAD
 
-**Período do projeto:** 
+**Período do projeto:** outubro/19 a maio/20
 
 **Documentação:**
 
  - [Briefing inicial](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY#7YNFXnKbZAGabaggsGB5k)
 
 **Resultados:**
+
+
+ - [Personas](https://smeprefeituraspgov.sharepoint.com/:b:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/Contratos/personas/personas-v3.pdf?csf=1&web=1&e=E4AsEv)
+ - [Jornada de Gestor de Contrato](https://smeprefeituraspgov.sharepoint.com/:f:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/Contratos/personas/Jornada%20de%20Personas?csf=1&web=1&e=qNfSm3)
+
+- [Matriz de decisão das funcionalidades](https://smeprefeituraspgov.sharepoint.com/:x:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/4.Apoio-celulas/Comunica%C3%A7%C3%A3o/Matriz%20e%20decis%C3%A3o%20-%20Reposit%C3%B3rio%20de%20documentos.xlsx?d=w1499786723e3485b9be43818c5dd53a3&csf=1&web=1&e=0vt2Y4)
 
 ## SIGPAE
 
@@ -230,21 +236,6 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 **Documentação:**
 
 **Resultados:**
-
-## Sistema de Gestão de Contratos
-
-**Objetivo:**
-**Contexto:**
-**Área demandante:**: COAD
-**Período do projeto:** outubro/19 a maio/20
-**Documentação:**
-
-**Resultados:**
-
- - [Personas](https://smeprefeituraspgov.sharepoint.com/:b:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/Contratos/personas/personas-v3.pdf?csf=1&web=1&e=E4AsEv)
- - [Jornada de Gestor de Contrato](https://smeprefeituraspgov.sharepoint.com/:f:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/Contratos/personas/Jornada%20de%20Personas?csf=1&web=1&e=qNfSm3)
-
-- [Matriz de decisão das funcionalidades](https://smeprefeituraspgov.sharepoint.com/:x:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/4.Apoio-celulas/Comunica%C3%A7%C3%A3o/Matriz%20e%20decis%C3%A3o%20-%20Reposit%C3%B3rio%20de%20documentos.xlsx?d=w1499786723e3485b9be43818c5dd53a3&csf=1&web=1&e=0vt2Y4)
 
 ## Vaga na Creche
 
