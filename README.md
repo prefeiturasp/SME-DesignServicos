@@ -47,7 +47,7 @@ Apresentação criada para introduzir profissionais da COTIC e parceiros na tem�
 
 Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre casos de fiscalização direta e indireta e compartilha boas práticas. [É possível conferir o documento clicando aqui](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/1.Cultura-de-inovacao/#pesquisas/Fiscalizacao-Alimentacao-Escolar/Fiscalizac%CC%A7a%CC%83o%20da%20Alimentac%CC%A7a%CC%83o%20Escolar.pptx?d=w85f591bdee6a42d1a232e0fb314a028f&csf=1&web=1&e=pk1vI3).
 
-## Agenda Escolar Digital
+## Agenda Escolar Digital 🔴
 
 **Objetivo:** Criar uma versão digital da agenda para implementação na rede nas unidades de EMEI e EMEF no início do ano letivo de 2020, a Agenda Escolar Digital (AED).​
 
