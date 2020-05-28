@@ -187,7 +187,9 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 **Contexto:** Existe busca diária por CSM que atenda de forma dinâmica e intuitiva a construção de um portal que suporte alto número de acessos.
 
 **Área demandante:**: ASCOM
+
 **Período do projeto:** março/19 à outubro/20
+
 **Documentação:**
 
  - [Briefing inicial](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY)
@@ -202,7 +204,7 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 
 **Área demandante:**: ASCOM
 
-**Período do projeto:** março à abril/20
+**Período do projeto:** março à julho/20
 
 **Documentação:**
 
