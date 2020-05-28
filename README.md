@@ -124,9 +124,9 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 
 ## Vaga na Creche
 
-**Objetivo:** Criar ferramenta de informação e subsídio às famílias na decisão de solicitar ou não uma vaga em CEI.
+**Objetivo:** Criar ferramenta de informação e subsídio às famílias na decisão de solicitar ou não uma vaga em CEI. Solicitação de vaga na Educação Infantil na Rede Municipal de Educação de crianças de 0 a 4 anos são cadastradas para vagas nos Centros de Educação Infantil (CEIs)/creches.
 
-**Contexto:**
+**Contexto:** 
 
 **Área demandante:** GABINETE
 
