@@ -25,7 +25,7 @@ Estamos divididos em 3 frentes de atuação:
  1. [**Estudos internos**](#estudos-internos)
  2. **Projetos**
 
-- [Agenda Escolar Digital](#agenda-escolar-digital)
+- [Agenda Escolar Digital - COAD](#agenda-escolar-digital)
 - [Cadastro de Imóveis - COGED](#cadastro-de-imoveis)
 - [Sistema PTRF - COPLAN](#sistema-PTRF)
 - [Sistema Gestão de Acervo](#sistema-gestao-de-acervo)
