@@ -40,9 +40,9 @@ Estamos divididos em 3 frentes de atuação:
 
 > Legenda
 
-- em descoberta 🧐
-- em desenvolvimento 💻
-- pausado ⛔
+> - em descoberta 🧐
+> - em desenvolvimento 💻
+> - pausado ⛔
 
 ## Estudos Internos
 
