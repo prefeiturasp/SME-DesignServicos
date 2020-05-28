@@ -222,7 +222,7 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 
 **Área demandante:**: COTAC e ASCOM
 
-**Período do projeto:** março à abril/20
+**Período do projeto:** março à abril/19
 
 **Documentação:**
 
