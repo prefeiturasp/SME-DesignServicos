@@ -39,7 +39,7 @@ Estamos divididos em 3 frentes de atuação:
 - [Vaga na Creche - GABINETE](#vaga-na-creche)
 
 > Legenda
-
+>
 > - em descoberta 🧐
 > - em desenvolvimento 💻
 > - pausado ⛔
