@@ -42,11 +42,11 @@ Estamos divididos em 3 frentes de atuação:
 
 **Introdução à educação pública e realidade SME**
 
-Apresentação criada para introduzir profissionais da COTIC e parceiros na temática de educação pública e na realidade da rede municipal de ensino. [É possível conferir o documento clicando aqui](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/1.Cultura-de-inovacao/#pesquisas/Educacao/Panorama-da-educacao-publica-V2.pptx?d=w171dd678ce774cd3a06d205c3ba15aa2&csf=1&web=1&e=CeyT3m).
+Apresentação criada para introduzir profissionais da COTIC e parceiros na temática de educação pública e na realidade da rede municipal de ensino. [É possível conferir o documento clicando aqui](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/1.Cultura-de-inovacao/%23pesquisas/Educacao/Panorama-da-educacao-publica-V2.pptx?d=w171dd678ce774cd3a06d205c3ba15aa2&csf=1&web=1&e=mQzNCo).
 
 **Fiscalização da Alimentação Escolar: mapeamentos de boas práticas**
 
-Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre casos de fiscalização direta e indireta e compartilha boas práticas. [É possível conferir o documento clicando aqui](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/1.Cultura-de-inovacao/#pesquisas/Fiscalizacao-Alimentacao-Escolar/Fiscalizac%CC%A7a%CC%83o%20da%20Alimentac%CC%A7a%CC%83o%20Escolar.pptx?d=w85f591bdee6a42d1a232e0fb314a028f&csf=1&web=1&e=pk1vI3).
+Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre casos de fiscalização direta e indireta e compartilha boas práticas. [É possível conferir o documento clicando aqui](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/1.Cultura-de-inovacao/%23pesquisas/Fiscalizacao-Alimentacao-Escolar/Fiscalizac%CC%A7a%CC%83o%20da%20Alimentac%CC%A7a%CC%83o%20Escolar.pptx?d=w85f591bdee6a42d1a232e0fb314a028f&csf=1&web=1&e=LBDI5n).
 
 ## Agenda Escolar Digital 🔴
 
