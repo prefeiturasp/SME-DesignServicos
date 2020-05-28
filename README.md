@@ -38,7 +38,7 @@ Estamos divididos em 3 frentes de atuação:
 - [Sistema de Gestão de Contratos - COAD](#sistema-de-gestao-de-contratos)
 - [Vaga na Creche - GABINETE](#vaga-na-creche)
 
-**Legenda**
+> Legenda
 
 - em descoberta 🧐
 - em desenvolvimento 💻
