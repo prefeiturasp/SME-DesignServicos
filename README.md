@@ -54,7 +54,7 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 
 **Contexto:** No início do ano letivo os estudantes da rede Municipal recebem um conjunto de materiais, entre eles a Agenda Escolar. Para a educação infantil e anos iniciais do Fundamental sua principal função é servir como um canal de comunicação entre a família e a escola. Para os alunos dos anos finais do ensino fundamental ela também pode servir como agenda pessoal. ​
 
-**Área demandante:**
+**Área demandante:** COAD
 
 **Período do projeto:**
 
@@ -114,7 +114,7 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 
 **Contexto:**
 
-**Área demandante:**
+**Área demandante:** COPED
 
 **Período do projeto:**
 
@@ -128,7 +128,7 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 
 **Contexto:**
 
-**Área demandante:**
+**Área demandante:** GABINETE
 
 **Período do projeto:**
 
@@ -149,7 +149,7 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 **Objetivo:**
 **Contexto:**
 **Área demandante:**: COAD
-**Período do projeto:**
+**Período do projeto:** outubro/19 a maio/20
 **Documentação:**
 
 **Resultados:**
@@ -187,7 +187,7 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 **Contexto:** Existe busca diária por CSM que atenda de forma dinâmica e intuitiva a construção de um portal que suporte alto número de acessos.
 
 **Área demandante:**: ASCOM
-**Período do projeto:** março à outubro/20
+**Período do projeto:** março/19 à outubro/20
 **Documentação:**
 
  - [Briefing inicial](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY)
