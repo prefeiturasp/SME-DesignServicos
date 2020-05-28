@@ -20,23 +20,29 @@ Estamos divididos em 3 frentes de atuação:
 | [Portfólio de produtos](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY#7YNFXnKbZAGZ7iDrSZWGf) | Sistematização dos produtos já desenvolvidos pela célula |
 | [Possibilidades de testagem remotas](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/5.Jornada%20%C3%81gil/Possibilidades%20de%20testagem%20remota.pptx?d=wc07717feee3a4aab8318953970ebdfae&csf=1&web=1&e=2bmgY1) | Proposta e ferramentas de possibilidades de teste de usabilidade online  |
 
-## Projetos desenvolvidos
+# Projetos desenvolvidos
 
  1. [**Estudos internos**](#estudos-internos)
  2. **Projetos**
 
 - [Agenda Escolar Digital - COAD](#agenda-escolar-digital)
 - [Cadastro de Imóveis - COGED](#cadastro-de-imoveis)
+- [Escola Aberta - ASCOM e COTAC](#escola-aberta)
+- [Portal SME - ASCOM](#portal-sme)
+- [Programação dos CEUs - COCEU](#programacao-dos-ceus)
+- [Repositório de Documentos - ASCOM](#repositorio-de-documentos)
+- [SAFI - COAD](#safi)
+- [SIGPAE - CODAE](#sigpae)
 - [Sistema PTRF - COPLAN](#sistema-PTRF)
 - [Sistema Gestão de Acervo - COPED](#sistema-gestao-de-acervo)
-- [Vaga na Creche - GABINETE](#vaga-na-creche)
 - [Sistema de Gestão de Contratos - COAD](#sistema-de-gestao-de-contratos)
-- [Programação dos CEUs - COCEU](#programacao-dos-ceus)
-- [Portal SME - ASCOM](#portal-sme)
-- [Repositório de Documentos - ASCOM](#repositorio-de-documentos)
-- [Escola Aberta - ASCOM e COTAC](3escola-aberta)
-- [SIGPAE - CODAE](#sigpae)
-- [SAFI - COAD](#safi)
+- [Vaga na Creche - GABINETE](#vaga-na-creche)
+
+**Legenda**
+
+- em descoberta 🧐
+- em desenvolvimento 💻
+- pausado ⛔
 
 ## Estudos Internos
 
@@ -48,7 +54,7 @@ Apresentação criada para introduzir profissionais da COTIC e parceiros na tem�
 
 Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre casos de fiscalização direta e indireta e compartilha boas práticas. [É possível conferir o documento clicando aqui](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/1.Cultura-de-inovacao/%23pesquisas/Fiscalizacao-Alimentacao-Escolar/Fiscalizac%CC%A7a%CC%83o%20da%20Alimentac%CC%A7a%CC%83o%20Escolar.pptx?d=w85f591bdee6a42d1a232e0fb314a028f&csf=1&web=1&e=LBDI5n).
 
-## Agenda Escolar Digital 🔴
+## Agenda Escolar Digital
 
 **Objetivo:** Criar uma versão digital da agenda para implementação na rede nas unidades de EMEI e EMEF no início do ano letivo de 2020, a Agenda Escolar Digital (AED).​
 
@@ -83,6 +89,109 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 **Resultados:**
 
 - [Primeiro protótipo](https://smeprefeituraspgov.sharepoint.com/:f:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/COGED/Acompanhamento%20Cadastro%20Imoveis/prot.001?csf=1&web=1&e=Yllurt)
+
+## Escola Aberta
+
+**Objetivo:** Na plataforma você não apenas encontra as escolas municipais de São Paulo mais próximas ou faz uma busca por nome ou por endereço. Para cada escola, é possível consultar também as principais estatísticas: saber, por exemplo, as séries, períodos, quantidade de turmas e de estudantes, vagas oferecidas e atendidas, quantos e quais profissionais trabalham lá, que ambientes a escola possui e como está a avaliação dela no Índice de Desenvolvimento da Educação (IDEP).
+
+**Contexto:** Identificamos a busca constante por informações de escolas, atráves de mensagens pelo e-sic e por ASCOM. Desta maneira foi levantado a necessidade de desenvolver um produto que consolidasse todas as informações de escolas (que estão disponíveis no EOL, e já estavam disponibilizados no Portal SME), em uma plataforma amigavél que se comunicasse com principalmente com jornalistas e pesquisadores.
+
+**Área demandante:**: COTAC e ASCOM
+
+**Período do projeto:** março à abril/19
+
+**Documentação:**
+
+ - [Briefing inicial](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY#7YNFXnKbZAGT8XQcKZ2f5)
+
+**Resultados:**
+
+## Portal SME
+
+**Objetivo:** Reconstruir o Portal da SME, com comunicação clara e direcionada e foco em georeferrenciamento.
+
+**Contexto:** Existe busca diária por CSM que atenda de forma dinâmica e intuitiva a construção de um portal que suporte alto número de acessos.
+
+**Área demandante:**: ASCOM
+
+**Período do projeto:** março/19 à outubro/20
+
+**Documentação:**
+
+ - [Briefing inicial](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY)
+
+**Resultados:**
+
+## Programação dos CEUs
+
+**Objetivo:** Gerar engajamento nos CEUs para conseguir, de forma padronizada e eficiente, fazer a gestão de todos os eventos e atividades realizadas no espaço.
+
+**Contexto:** É realizado o cronograma da programação nos CEUs através de planilha que é revisada por ASCOM, para divulgação no Portal SME. Para o futuro, o objetivo é que seja possível acompanhar métricas de atividades, acompanhar quantidade de eventos e participantes. Além disso, será valoroso conseguir mensurar qual investimento médio por evento e identificar qual canal de comunicação é mais eficiente.
+
+**Área demandante:**: COCEU
+
+**Período do projeto:** março à outubro/20
+
+**Documentação:**
+
+ - [Briefing inicial](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY)
+ - [Ficha de produto](https://smeprefeituraspgov.sharepoint.com/:w:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/COCEU/Ficha%20de%20produto%20%20-%20COCEU.docx?d=w3534cf36aca3406bb2ef7cd145bcfbe0&csf=1&web=1&e=3wPSeY)
+ - [Plano de  trabalho inicial](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/COCEU/PlanoTrabalho-COCEU.pptx?d=w77b988a461bf4c4889bcfd7146533bb9&csf=1&web=1&e=neIzyh)
+ - [Oficina de construção de hipóteses](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/COCEU/Oficina1-COCEU.pptx?d=w8f1884105942449aaa9d9ed5788252ae&csf=1&web=1&e=g2NqLg)
+ - [Análise de resultados de formulário](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/COCEU/ResultadoformularioCEU.pptx?d=w7003b0f3cbf4454e9264a9ba1e8c5c15&csf=1&web=1&e=EYOdqk)
+ - [Desenho inicial do produto](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/COCEU/COCEU%20-%20Desenho%20do%20produto.pptx?d=wb9b2f134487e4ab6bc21d06f92deb056&csf=1&web=1&e=4Ig9BU)
+
+**Resultados:**
+
+- [Desenho da solução](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/COCEU/Desenho%20da%20soluc%CC%A7a%CC%83o.pptx?d=w7550dc1e3bfb465b87f49e9d7cbd48ea&csf=1&web=1&e=MBlwaN)
+
+## Repositório de documentos
+
+**Objetivo:** Concentrar todas as documentos da SME em local único e categorizado.
+
+**Contexto:** Atualmente, os documentos da SME são compartilhados em portais diferentes. Entendeu-se que é preciso concentrar as informações em um único espaço para maior transparência e facilidade de acesso.
+
+**Área demandante:**: ASCOM
+
+**Período do projeto:** março à julho/20
+
+**Documentação:**
+
+ - [Briefing inicial](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY#7YNFXnKbZAGa4hMMvYWNN)
+
+**Resultados:**
+
+## SAFI
+
+**Objetivo:** Conseguir, de forma automatizada, gerenciar contratos emitidos na SME, acompanhando prazos, custos e qualidade de entrega.
+
+**Contexto:**
+
+**Área demandante:**: COAD
+
+**Período do projeto:** 
+
+**Documentação:**
+
+ - [Briefing inicial](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY#7YNFXnKbZAGabaggsGB5k)
+
+**Resultados:**
+
+## SIGPAE
+
+**Objetivo:** Conseguir automatizar o processo de medição das alimentações servidas diariamente nas escolas.
+
+**Contexto:**
+
+**Área demandante:**: CODAE
+
+**Período do projeto:** março/19 à março/21
+
+**Documentação:**
+
+ - [Briefing inicial](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY#7YNFXnKbZAGaQZNKX5pup)
+
+**Resultados:**
 
 ## Sistema PTRF
 
@@ -122,6 +231,21 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 
 **Resultados:**
 
+## Sistema de Gestão de Contratos
+
+**Objetivo:**
+**Contexto:**
+**Área demandante:**: COAD
+**Período do projeto:** outubro/19 a maio/20
+**Documentação:**
+
+**Resultados:**
+
+ - [Personas](https://smeprefeituraspgov.sharepoint.com/:b:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/Contratos/personas/personas-v3.pdf?csf=1&web=1&e=E4AsEv)
+ - [Jornada de Gestor de Contrato](https://smeprefeituraspgov.sharepoint.com/:f:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/Contratos/personas/Jornada%20de%20Personas?csf=1&web=1&e=qNfSm3)
+
+- [Matriz de decisão das funcionalidades](https://smeprefeituraspgov.sharepoint.com/:x:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/4.Apoio-celulas/Comunica%C3%A7%C3%A3o/Matriz%20e%20decis%C3%A3o%20-%20Reposit%C3%B3rio%20de%20documentos.xlsx?d=w1499786723e3485b9be43818c5dd53a3&csf=1&web=1&e=0vt2Y4)
+
 ## Vaga na Creche
 
 **Objetivo:** Criar ferramenta de informação e subsídio às famílias na decisão de solicitar ou não uma vaga em CEI. Solicitação de vaga na Educação Infantil na Rede Municipal de Educação de crianças de 0 a 4 anos são cadastradas para vagas nos Centros de Educação Infantil (CEIs)/creches.
@@ -143,122 +267,3 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 - [Entrevistas quantitativas](https://smeprefeituraspgov.sharepoint.com/:x:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/Vaga%20na%20Creche/Formula%CC%81rio%20Fila%20da%20Creche%20-%20Sugesto%CC%83es%20%28Responses%29%20%281%29.xlsx?d=wdb4a01c1eb6e47228cde4ee5d6ac8768&csf=1&web=1&e=J79oYd)
 - [Oficina com famílias (ferramentas, fotos e sistematização)](https://smeprefeituraspgov.sharepoint.com/:f:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/Vaga%20na%20Creche/oficina-familias?csf=1&web=1&e=X9VvOo)
 - [Principais descobertas das avaliações da plataforma](https://smeprefeituraspgov.sharepoint.com/:w:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/Vaga%20na%20Creche/Impresso%CC%83es%20das%20avaliac%CC%A7o%CC%83es%20do%20Fila%20da%20Creche.docx?d=wcf24f78993c942d9af4691ae1c456e12&csf=1&web=1&e=uqKiSv)
-
-## Sistema de Gestão de Contratos
-
-**Objetivo:**
-**Contexto:**
-**Área demandante:**: COAD
-**Período do projeto:** outubro/19 a maio/20
-**Documentação:**
-
-**Resultados:**
-
- - [Personas](https://smeprefeituraspgov.sharepoint.com/:b:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/Contratos/personas/personas-v3.pdf?csf=1&web=1&e=E4AsEv)
- - [Jornada de Gestor de Contrato](https://smeprefeituraspgov.sharepoint.com/:f:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/Contratos/personas/Jornada%20de%20Personas?csf=1&web=1&e=qNfSm3)
-
-## Programação dos CEUs
-
-**Objetivo:** Gerar engajamento nos CEUs para conseguir, de forma padronizada e eficiente, fazer a gestão de todos os eventos e atividades realizadas no espaço.
-
-**Contexto:** É realizado o cronograma da programação nos CEUs através de planilha que é revisada por ASCOM, para divulgação no Portal SME. Para o futuro, o objetivo é que seja possível acompanhar métricas de atividades, acompanhar quantidade de eventos e participantes. Além disso, será valoroso conseguir mensurar qual investimento médio por evento e identificar qual canal de comunicação é mais eficiente.
-
-**Área demandante:**: COCEU
-
-**Período do projeto:** março à outubro/20
-
-**Documentação:**
-
- - [Briefing inicial](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY)
- - [Ficha de produto](https://smeprefeituraspgov.sharepoint.com/:w:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/COCEU/Ficha%20de%20produto%20%20-%20COCEU.docx?d=w3534cf36aca3406bb2ef7cd145bcfbe0&csf=1&web=1&e=3wPSeY)
- - [Plano de  trabalho inicial](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/COCEU/PlanoTrabalho-COCEU.pptx?d=w77b988a461bf4c4889bcfd7146533bb9&csf=1&web=1&e=neIzyh)
- - [Oficina de construção de hipóteses](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/COCEU/Oficina1-COCEU.pptx?d=w8f1884105942449aaa9d9ed5788252ae&csf=1&web=1&e=g2NqLg)
- - [Análise de resultados de formulário](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/COCEU/ResultadoformularioCEU.pptx?d=w7003b0f3cbf4454e9264a9ba1e8c5c15&csf=1&web=1&e=EYOdqk)
- - [Desenho inicial do produto](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/COCEU/COCEU%20-%20Desenho%20do%20produto.pptx?d=wb9b2f134487e4ab6bc21d06f92deb056&csf=1&web=1&e=4Ig9BU)
-
-**Resultados:**
-
-- [Desenho da solução](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/3.Novas-demandas/COCEU/Desenho%20da%20soluc%CC%A7a%CC%83o.pptx?d=w7550dc1e3bfb465b87f49e9d7cbd48ea&csf=1&web=1&e=MBlwaN)
-
-## Portal SME
-
-**Objetivo:** Reconstruir o Portal da SME, com comunicação clara e direcionada e foco em georeferrenciamento.
-
-**Contexto:** Existe busca diária por CSM que atenda de forma dinâmica e intuitiva a construção de um portal que suporte alto número de acessos.
-
-**Área demandante:**: ASCOM
-
-**Período do projeto:** março/19 à outubro/20
-
-**Documentação:**
-
- - [Briefing inicial](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY)
-
-**Resultados:**
-
-## Repositório de documentos
-
-**Objetivo:** Concentrar todas as documentos da SME em local único e categorizado.
-
-**Contexto:** Atualmente, os documentos da SME são compartilhados em portais diferentes. Entendeu-se que é preciso concentrar as informações em um único espaço para maior transparência e facilidade de acesso.
-
-**Área demandante:**: ASCOM
-
-**Período do projeto:** março à julho/20
-
-**Documentação:**
-
- - [Briefing inicial](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY#7YNFXnKbZAGa4hMMvYWNN)
-
-**Resultados:**
-
-- [Matriz de decisão das funcionalidades](https://smeprefeituraspgov.sharepoint.com/:x:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/4.Apoio-celulas/Comunica%C3%A7%C3%A3o/Matriz%20e%20decis%C3%A3o%20-%20Reposit%C3%B3rio%20de%20documentos.xlsx?d=w1499786723e3485b9be43818c5dd53a3&csf=1&web=1&e=0vt2Y4)
-
-## Escola Aberta
-
-**Objetivo:** Na plataforma você não apenas encontra as escolas municipais de São Paulo mais próximas ou faz uma busca por nome ou por endereço. Para cada escola, é possível consultar também as principais estatísticas: saber, por exemplo, as séries, períodos, quantidade de turmas e de estudantes, vagas oferecidas e atendidas, quantos e quais profissionais trabalham lá, que ambientes a escola possui e como está a avaliação dela no Índice de Desenvolvimento da Educação (IDEP).
-
-**Contexto:** Identificamos a busca constante por informações de escolas, atráves de mensagens pelo e-sic e por ASCOM. Desta maneira foi levantado a necessidade de desenvolver um produto que consolidasse todas as informações de escolas (que estão disponíveis no EOL, e já estavam disponibilizados no Portal SME), em uma plataforma amigavél que se comunicasse com principalmente com jornalistas e pesquisadores.
-
-**Área demandante:**: COTAC e ASCOM
-
-**Período do projeto:** março à abril/19
-
-**Documentação:**
-
- - [Briefing inicial](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY#7YNFXnKbZAGT8XQcKZ2f5)
-
-**Resultados:**
-
-## SIGPAE
-
-**Objetivo:** Conseguir automatizar o processo de medição das alimentações servidas diariamente nas escolas.
-
-**Contexto:**
-
-**Área demandante:**: CODAE
-
-**Período do projeto:** março/19 à março/21
-
-**Documentação:**
-
- - [Briefing inicial](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY#7YNFXnKbZAGaQZNKX5pup)
-
-**Resultados:**
-
-## SAFI
-
-**Objetivo:** Conseguir, de forma automatizada, gerenciar contratos emitidos na SME, acompanhando prazos, custos e qualidade de entrega.
-
-**Contexto:**
-
-**Área demandante:**: COAD
-
-**Período do projeto:** 
-
-**Documentação:**
-
- - [Briefing inicial](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY#7YNFXnKbZAGabaggsGB5k)
-
-**Resultados:**
-
