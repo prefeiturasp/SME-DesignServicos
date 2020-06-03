@@ -16,6 +16,7 @@ Estamos divididos em 3 frentes de atuação:
 | Ferramenta               | Objetivos |
 |----------------------|-----------|
 | [Repertório de Atividades](docs/repertorio-de-estimativas-de-UST.xlsx)| Pesquisa sobre modelos de identificação de demandas e descoberta de projetos e modelos de roadmap de trabalho da célula    |
+| [Histórico Pátio Digital](https://github.com/prefeiturasp/SME-DesignServicos/tree/master/docs/Pa%CC%81tio%20Digital)| Documentos com o histórico de trabalho do Pátio Digital    |
 | [Jornada de trabalho](https://whimsical.com/PbwvwxkAWfAFgYVk8duAtq)| Pesquisa sobre modelos de identificação de demandas e descoberta de projetos e modelos de roadmap de trabalho da célula    |
 | [Portfólio de produtos](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY#7YNFXnKbZAGZ7iDrSZWGf) | Sistematização dos produtos já desenvolvidos pela célula |
 | [Possibilidades de testagem remotas](docs/5-jornada-agil/possibilidades-de-testagem-remota.pptx) | Proposta e ferramentas de possibilidades de teste de usabilidade online  |
