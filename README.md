@@ -9,7 +9,7 @@ Estamos divididos em 3 frentes de atuação:
  
  **- Apoio às Células:** descoberta e refinamento do entendimento conforme demanda das Células de Desenvolvimento por meio de escuta e facilitação de reuniões e de oficinas de criação coletiva.
  
- **- Cultura de Inovação :** pesquisa e fomento de novas referências e tendências de inovação em Governo.​
+ **- Cultura de Inovação:** pesquisa e fomento de novas referências e tendências de inovação em Governo.​
 
 # Ferramentas principais
 
