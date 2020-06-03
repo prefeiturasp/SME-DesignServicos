@@ -166,7 +166,7 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 
 ## SAFI
 
-**Objetivo:** Conseguir, de forma automatizada, gerenciar contratos emitidos na SME, acompanhando prazos, custos e qualidade de entrega.
+**Objetivo:** Conseguir, de forma automatizada, gerenciar contratos emitidos na SME, acompanhando prazos, custos e qualidade de entrega. Atualmente (3/6/20), o módulo mais prioritário é de Gestão Contratual
 
 **Contexto:**
 
@@ -180,9 +180,9 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 
 **Resultados:**
 
-
  - [Personas](docs/3-novas-demandas/SAFI/personas/personas.pdf)
  - [Jornada de Gestor de Contrato](docs/3-novas-demandas/SAFI/jornada-de-personas)
+ - [Briefing atualizado após descoberta] (https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/SAFI/priorizacao-coad-v2.pdf)
 
 ## SIGPAE
 
