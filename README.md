@@ -30,7 +30,7 @@ Estamos divididos em 3 frentes de atuação:
 - [Cadastro de Imóveis - COGED](#cadastro-de-imoveis) ✅
 - [Escola Aberta - ASCOM e COTAC](#escola-aberta) ✅
 - [Portal SME - ASCOM](#portal-sme) 💻
-- [Programação dos CEUs - COCEU](#programacao-dos-ceus) 🧐
+- [Programação dos CEUs - COCEU](#programacao-dos-CEUs) 🧐
 - [Repositório de Documentos - ASCOM](#repositorio-de-documentos) 💻
 - [SAFI - COAD](#safi) 💻
 - [SIGPAE - CODAE](#sigpae) 💻
