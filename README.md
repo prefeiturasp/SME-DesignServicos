@@ -29,6 +29,7 @@ Estamos divididos em 3 frentes de atuação:
 - [Agenda Escolar Digital - COAD](#agenda-escolar-digital) ⛔
 - [Cadastro de Imóveis - COGED](#cadastro-de-imoveis) ✅
 - [Escola Aberta - ASCOM e COTAC](#escola-aberta) ✅
+- [Material Escolar - DIAF] (#material-escolar) ✅
 - [Portal SME - ASCOM](#portal-sme) 💻
 - [Programação dos CEUs - COCEU](#programacao-dos-CEUs) 🧐
 - [Repositório de Documentos - ASCOM](#repositorio-de-documentos) 💻
@@ -106,6 +107,25 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
  - [Briefing inicial](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY#7YNFXnKbZAGT8XQcKZ2f5)
 
 **Resultados:**
+
+## Material Escolar
+
+**Objetivo:** criar novo portal, nos moldes do portal do uniforme, porém totalmente apartado para gestão de fornecedores de material escolar para o kit aluno. Haverá disponibilização de serviço de busca aos responsáveis dos alunos dos locais para compra presencial/online do material através de um aplicativo. O portal também possibilitará o cadastro de fornecedores com ponto físico em São Paulo.
+
+**Contexto:** Os estudantes de EMEI à EJA da rede - excluíndo apenas os da DRE Ipiranga e Guaianases - não receberam o crédito para compra de kits do material escolar.
+
+**Área demandante:**: DIAF
+
+**Período do projeto:** 10/6 à 18/6
+
+**Documentação:**
+
+ - [Material utilizado nas oficinas](https://whimsical.com/GfQmi1pQZSKx57i8hdWUn2#VsSo8s35WwHrMLmWUbafJF)
+
+**Resultados:**
+
+- [Resultados das oficinas](https://whimsical.com/GfQmi1pQZSKx57i8hdWUn2#VsSo8s35WwAj4dQCnDewX9)
+- [E-mail com próximos passos](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/Pro%CC%81ximos%20passos%20material%20escolar.pdf)
 
 ## Portal SME
 
