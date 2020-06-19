@@ -29,7 +29,7 @@ Estamos divididos em 3 frentes de atuação:
 - [Agenda Escolar Digital - COAD](#agenda-escolar-digital) ⛔
 - [Cadastro de Imóveis - COGED](#cadastro-de-imoveis) ✅
 - [Escola Aberta - ASCOM e COTAC](#escola-aberta) ✅
-- [Material Escolar - DIAF] (#material-escolar) ✅
+- [Material Escolar - DIAF](#material-escolar) ✅
 - [Portal SME - ASCOM](#portal-sme) 💻
 - [Programação dos CEUs - COCEU](#programacao-dos-CEUs) 🧐
 - [Repositório de Documentos - ASCOM](#repositorio-de-documentos) 💻
