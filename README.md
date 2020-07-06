@@ -33,7 +33,7 @@ Estamos divididos em 3 frentes de atuação:
 - [Portal SME - ASCOM](#portal-sme) 💻
 - [Programação dos CEUs - COCEU](#programacao-dos-CEUs) 🧐
 - [Repositório de Documentos - ASCOM](#repositorio-de-documentos) 💻
-- [SAFI - COAD](#safi) 💻
+- [SAFI - COAD](#safi) ⛔
 - [SIGPAE - CODAE](#sigpae) 💻
 - [Sistema PTRF - COPLAN](#sistema-PTRF) 💻
 - [Sistema Gestão de Acervo - COPED](#sistema-gestao-de-acervo)⛔
@@ -129,9 +129,9 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 
 ## Portal SME
 
-**Objetivo:** Reconstruir o Portal da SME, com comunicação clara e direcionada e foco em georeferrenciamento.
+**Objetivo:** Reconstrução do Portal da Secretaria Municipal de Educação (SME), com foco em comunicação clara, direcionada e com foco em georeferrenciamento.
 
-**Contexto:** Existe busca diária por CSM que atenda de forma dinâmica e intuitiva a construção de um portal que suporte alto número de acessos.
+**Contexto:** Existe busca diária por CSM que atenda de forma dinâmica e intuitiva a construção de um portal que suporte alto número de acessos e com funcionalidades variadas para atender as diversas coordenadorias e núcleos dentro da SME.
 
 **Área demandante:**: ASCOM
 
@@ -145,13 +145,13 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 
 ## Programação dos CEUs
 
-**Objetivo:** Gerar engajamento nos CEUs para conseguir, de forma padronizada e eficiente, fazer a gestão de todos os eventos e atividades realizadas no espaço.
+**Objetivo:** Gerar gestão e engajamento nos CEUs para conseguir, de forma padronizada e eficiente, fazer o cadastramento de todos os eventos e atividades realizadas nos CEUs e que são abertas ao público.
 
 **Contexto:** É realizado o cronograma da programação nos CEUs através de planilha que é revisada por ASCOM, para divulgação no Portal SME. Para o futuro, o objetivo é que seja possível acompanhar métricas de atividades, acompanhar quantidade de eventos e participantes. Além disso, será valoroso conseguir mensurar qual investimento médio por evento e identificar qual canal de comunicação é mais eficiente.
 
 **Área demandante:**: COCEU
 
-**Período do projeto:** março à outubro/20
+**Período do projeto:** abril à dezembro/20
 
 **Documentação:**
 
@@ -165,6 +165,7 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 **Resultados:**
 
 - [Desenho da solução](docs/3-novas-demandas/gestao-programacao-CEU/desenho-da-solucao.pptx)
+- [Oficina cocriação] (https://whimsical.com/KLT16qJyvEQLV8BmiRCgT1@VsSo8s35WxZHiK16Yeajmo) 
 
 ## Repositório de documentos
 
