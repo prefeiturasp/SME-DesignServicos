@@ -43,6 +43,7 @@ Estamos divididos em 3 frentes de atuação:
 - [SGP Infantil - DIEI] (#sgp-infantil) ✅
 - [SGP Atendimento Educacional Especializado - DIEE] (#sgp-AEE) ✅
 - [Portal Material Escolar - DIAF] (#portal-material-escolar) ✅
+- [Sistema de Atibuição Periódica - COPED](#sistema-atribuicao-periodica) ⛔
 
 > Legenda
 
@@ -328,3 +329,18 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 - [Desenho inicial do produto e proto-personas] (https://whimsical.com/GfQmi1pQZSKx57i8hdWUn2@VsSo8s35WwBSiEuPkMD8BT)
 - [Fluxos de navegação iniciais] (https://whimsical.com/GfQmi1pQZSKx57i8hdWUn2@VsSo8s35WwLQQ2quhAfQYR)
 - [Roadmap inicial] (https://whimsical.com/GfQmi1pQZSKx57i8hdWUn2@7YNFXnKbYvy7NNQkVtaiM)
+
+## Sistema Atribuição Periódica
+
+**Objetivo:** Criar sistema que apoie a digitalização e amplie a automação do processo de atibuições periódicas de aulas na rede.
+
+**Contexto:** Atualmente, o sistema é feito de forma manual. A intenção era criar um sistema que facilitasse o trabalho da SME, da DRE, dos gestores escolares e também a experiência dos professores que seriam atribuídos. A descoberta foi interrompida em fase inicial.
+
+**Área demandante:** COPED
+
+**Período do projeto:** junho/20
+
+**Resultados:**
+
+- [Normativas sobre atribuição] (https://whimsical.com/4wJwZsmck9EuGuxojySAKR@2Ux7TurymMXp1BgHPuBA)
+- [Fluxo inicial do serviço] (https://whimsical.com/4wJwZsmck9EuGuxojySAKR@7YNFXnKbZAGN3ur6wUJaQ)
