@@ -17,7 +17,7 @@ Estamos divididos em 3 frentes de atuação:
 |----------------------|-----------|
 | [Repertório de Atividades](docs/repertorio-de-estimativas-de-UST.xlsx)| Pesquisa sobre modelos de identificação de demandas e descoberta de projetos e modelos de roadmap de trabalho da célula    |
 | [Histórico Pátio Digital](https://github.com/prefeiturasp/SME-DesignServicos/tree/master/docs/Pa%CC%81tio%20Digital)| Documentos com o histórico de trabalho do Pátio Digital    |
-| [Jornada de trabalho](https://whimsical.com/PbwvwxkAWfAFgYVk8duAtq)| Pesquisa sobre modelos de identificação de demandas e descoberta de projetos e modelos de roadmap de trabalho da célula    |
+| [Metodologia de trabalho](https://whimsical.com/PbwvwxkAWfAFgYVk8duAtq)| Pesquisa sobre modelos de identificação de demandas e descoberta de projetos e modelos de roadmap de trabalho da célula    |
 | [Portfólio de produtos](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY#7YNFXnKbZAGZ7iDrSZWGf) | Sistematização dos produtos já desenvolvidos pela célula |
 | [Possibilidades de testagem remotas](docs/5-jornada-agil/possibilidades-de-testagem-remota.pptx) | Proposta e ferramentas de possibilidades de teste de usabilidade online  |
 
@@ -31,13 +31,15 @@ Estamos divididos em 3 frentes de atuação:
 - [Escola Aberta - ASCOM e COTAC](#escola-aberta) ✅
 - [Material Escolar - DIAF](#material-escolar) ✅
 - [Portal SME - ASCOM](#portal-sme) 💻
-- [Programação dos CEUs - COCEU](#programacao-dos-CEUs) 🧐
+- [Programação dos CEUs - COCEU](#programacao-dos-CEUs) 💻
 - [Repositório de Documentos - ASCOM](#repositorio-de-documentos) 💻
 - [SAFI - COAD](#safi) ⛔
 - [SIGPAE - CODAE](#sigpae) 💻
 - [Sistema PTRF - COPLAN](#sistema-PTRF) 💻
 - [Sistema Gestão de Acervo - COPED](#sistema-gestao-de-acervo)⛔
 - [Vaga na Creche - GABINETE](#vaga-na-creche) ✅
+- [SGP Infantil] (#sgp-infantil) ✅
+- [SGP Atendimento Educacional Especializado] (#sgp-aee) ✅
 
 > Legenda
 >
@@ -267,16 +269,41 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 
 **Área demandante:** GABINETE
 
-**Período do projeto:**
+## SGP Infantil
 
-**Documentação:**
+**Objetivo:** Criar sistema que atenda às especificidades da Educação Infantil, com possibilidade de registro de frequência e modelos de cadastro de trabalho.
 
- - [Briefing inicial](docs/3-novas-demandas/vaga-na-creche/canvas-preenchido.pdf)
- - [Matriz HCD](docs/3-novas-demandas/vaga-na-creche/matriz-csd-preenchida.pdf)
+**Contexto:** Com o SGP Ensino Fundamental Fundamental avançado, era o momento de começar a levar o sistema para outros segmentos da rede.
+
+**Área demandante:** DIEI
+
+**Período do projeto:** julho/20
 
 **Resultados:**
 
-- [Matriz CSD](docs/3-novas-demandas/vaga-na-creche/matriz-csd-preenchida.pdf)
-- [Entrevistas quantitativas](docs/3-novas-demandas/vaga-na-creche/formulario-sugestoes.xlsx)
-- [Oficina com famílias (ferramentas, fotos e sistematização)](docs/3-novas-demandas/vaga-na-creche/oficina-familias)
-- [Principais descobertas das avaliações da plataforma](docs/3-novas-demandas/vaga-na-creche/impressoes-das-avaliacoes.docx)
+- [Resultados da oficina](https://whimsical.com/EhbV6UrF6yJdt49E6zb5Un@7YNFXnKbZAK2WkPkzUCPd)
+
+## SGP AEE
+
+**Objetivo:** Criar sistema que atenda às especificidades para o público do Atendimento Educacional Especializado que garanta bom registro e acompanhamento dos alunos da AEE da rede municipal.
+
+**Contexto:** A expectativa da equipe era dar visibilidade aos registros dos serviços e apoios, tornando essas informações mais acessíveis e mais qualificadas.
+
+**Área demandante:** DIEE
+
+**Período do projeto:** agosto/20 - setembro/20
+
+**Documentação:**
+
+- [Desenho inicial do produto] (https://whimsical.com/xrWgBvhpwRYbJ1HkTUaNd@7YNFXnKbZA7EPJQeizJAF)
+- [Desk Research] (https://whimsical.com/xrWgBvhpwRYbJ1HkTUaNd@2Ux7TurymMDczgGPSrsu)
+- [Principais resultados de entrevistas](https://whimsical.com/xrWgBvhpwRYbJ1HkTUaNd@7YNFXnKbZAUdTrFbsoRsH)
+
+**Resultados:**
+
+- [Resultados da pesquisa quantitativa com 80% da rede AEE] (
+- [Personas] (https://whimsical.com/xrWgBvhpwRYbJ1HkTUaNd@VsSo8s35WzuAdN1mW1yMTM)
+- [Fluxo do serviço] (https://whimsical.com/xrWgBvhpwRYbJ1HkTUaNd@VsSo8s35X1S1LbDfd9Mi2B)
+- [Fluxo de navegação] (https://whimsical.com/xrWgBvhpwRYbJ1HkTUaNd@VsSo8s35X164EE72GpuZR9)
+- [Protótipo inicial criado em oficina] (https://www.figma.com/file/cEHWcuIDIQnKylVQLf5Ehj/Oficina-SGP-AEE?node-id=0%3A1)
+- [Roadmap](https://whimsical.com/xrWgBvhpwRYbJ1HkTUaNd@3CRerdhrAwRVtED3NADD28sq)
