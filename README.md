@@ -18,8 +18,10 @@ Estamos divididos em 3 frentes de atuação:
 | [Repertório de Atividades](docs/repertorio-de-estimativas-de-UST.xlsx)| Pesquisa sobre modelos de identificação de demandas e descoberta de projetos e modelos de roadmap de trabalho da célula    |
 | [Histórico Pátio Digital](https://github.com/prefeiturasp/SME-DesignServicos/tree/master/docs/Pa%CC%81tio%20Digital)| Documentos com o histórico de trabalho do Pátio Digital    |
 | [Metodologia de trabalho](https://whimsical.com/PbwvwxkAWfAFgYVk8duAtq)| Pesquisa sobre modelos de identificação de demandas e descoberta de projetos e modelos de roadmap de trabalho da célula    |
+| [Treinamento na Metodologia de Trabalho](https://whimsical.com/uivw4HubZN9dLyZinX36x@VsSo8s35Uhhjbx5T8MgNrZ)| Realização de treinamento com equipe. [É possível assistir gravação aqui]    |
 | [Portfólio de produtos](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY#7YNFXnKbZAGZ7iDrSZWGf) | Sistematização dos produtos já desenvolvidos pela célula |
 | [Possibilidades de testagem remotas](docs/5-jornada-agil/possibilidades-de-testagem-remota.pptx) | Proposta e ferramentas de possibilidades de teste de usabilidade online  |
+
 
 # Projetos desenvolvidos
 
@@ -301,7 +303,7 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 
 **Resultados:**
 
-- [Resultados da pesquisa quantitativa com 80% da rede AEE] (
+- [Resultados da pesquisa quantitativa com 80% da rede AEE] (https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/Ana%CC%81lise%20form%20AEE.pdf)
 - [Personas] (https://whimsical.com/xrWgBvhpwRYbJ1HkTUaNd@VsSo8s35WzuAdN1mW1yMTM)
 - [Fluxo do serviço] (https://whimsical.com/xrWgBvhpwRYbJ1HkTUaNd@VsSo8s35X1S1LbDfd9Mi2B)
 - [Fluxo de navegação] (https://whimsical.com/xrWgBvhpwRYbJ1HkTUaNd@VsSo8s35X164EE72GpuZR9)
