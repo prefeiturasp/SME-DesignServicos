@@ -18,7 +18,7 @@ Estamos divididos em 3 frentes de atuação:
 | [Repertório de Atividades](docs/repertorio-de-estimativas-de-UST.xlsx)| Pesquisa sobre modelos de identificação de demandas e descoberta de projetos e modelos de roadmap de trabalho da célula    |
 | [Histórico Pátio Digital](https://github.com/prefeiturasp/SME-DesignServicos/tree/master/docs/Pa%CC%81tio%20Digital)| Documentos com o histórico de trabalho do Pátio Digital    |
 | [Metodologia de trabalho](https://whimsical.com/PbwvwxkAWfAFgYVk8duAtq)| Pesquisa sobre modelos de identificação de demandas e descoberta de projetos e modelos de roadmap de trabalho da célula    |
-| [Treinamento na Metodologia de Trabalho](https://whimsical.com/uivw4HubZN9dLyZinX36x@VsSo8s35Uhhjbx5T8MgNrZ)| Realização de treinamento com equipe. [É possível assistir gravação aqui]    |
+| [Treinamento na Metodologia de Trabalho](https://whimsical.com/uivw4HubZN9dLyZinX36x@VsSo8s35Uhhjbx5T8MgNrZ)| Realização de treinamento com equipe. [É possível assistir gravação aqui] (https://smeprefeituraspgov.sharepoint.com/:v:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/1.Cultura-de-inovacao/Forma%C3%A7%C3%A3o%20Nova%20Metodologia%20-%20Agosto20.mp4?csf=1&web=1&e=aZmBwt)   |
 | [Portfólio de produtos](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY#7YNFXnKbZAGZ7iDrSZWGf) | Sistematização dos produtos já desenvolvidos pela célula |
 | [Possibilidades de testagem remotas](docs/5-jornada-agil/possibilidades-de-testagem-remota.pptx) | Proposta e ferramentas de possibilidades de teste de usabilidade online  |
 
@@ -41,10 +41,11 @@ Estamos divididos em 3 frentes de atuação:
 - [Sistema Gestão de Acervo - COPED](#sistema-gestao-de-acervo)⛔
 - [Vaga na Creche - GABINETE](#vaga-na-creche) ✅
 - [SGP Infantil - DIEI] (#sgp-infantil) ✅
-- [SGP Atendimento Educacional Especializado - DIEE] (#sgp-aee) ✅
+- [SGP Atendimento Educacional Especializado - DIEE] (#sgp-AEE) ✅
+- [Portal Material Escolar - DIAF] (#portal-material-escolar) ✅
 
 > Legenda
->
+
 > - em fase de descoberta 🧐
 > - em fase de desenvolvimento 💻
 > - pausado ⛔
