@@ -40,8 +40,8 @@ Estamos divididos em 3 frentes de atuação:
 - [Sistema PTRF - COPLAN](#sistema-PTRF) 💻
 - [Sistema Gestão de Acervo - COPED](#sistema-gestao-de-acervo)⛔
 - [Vaga na Creche - GABINETE](#vaga-na-creche) ✅
-- [SGP Infantil] (#sgp-infantil) ✅
-- [SGP Atendimento Educacional Especializado] (#sgp-aee) ✅
+- [SGP Infantil - DIEI] (#sgp-infantil) ✅
+- [SGP Atendimento Educacional Especializado - DIEE] (#sgp-aee) ✅
 
 > Legenda
 >
@@ -248,6 +248,9 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 - [Roadmap e backlog iniciais](docs/3-novas-demandas/PTRF/roadmap.xlsx)
 - [Vídeos do teste de usabilidade](docs/3-novas-demandas/PTRF/videos-teste-usabilidade-2020-05-03) e [anotações do teste de usabilidade](docs/3-novas-demandas/PTRF/anotacoes-teste-prototipo.docx)
 - [Estudo de repasses do PTRF para criação de funcionalidade da Sprint 5](docs/4-apoio-celulas/PTRF/repasses.docx)
+- [Protótipo da área voltada para DREs] (https://www.figma.com/file/YdrebyDf5k2njIdoQoTDMA/Oficina-PTRF-DREs)
+- [Resultados do teste de usabilidade do protótipo da área voltada para DREs](https://whimsical.com/ASnYoCoGY5WRcoS1zgGde7@3CRerdhrAmsYm4L1wHWoXunu)
+- [Protótipo da área voltada para SME] (https://www.figma.com/file/SYtQyuL7a1X26Wlh8AwV3X/Oficina-PTRF-SME)
 
 ## Sistema Gestão de Acervo
 
@@ -309,3 +312,18 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 - [Fluxo de navegação] (https://whimsical.com/xrWgBvhpwRYbJ1HkTUaNd@VsSo8s35X164EE72GpuZR9)
 - [Protótipo inicial criado em oficina] (https://www.figma.com/file/cEHWcuIDIQnKylVQLf5Ehj/Oficina-SGP-AEE?node-id=0%3A1)
 - [Roadmap](https://whimsical.com/xrWgBvhpwRYbJ1HkTUaNd@3CRerdhrAwRVtED3NADD28sq)
+
+## Portal Material Escolar
+
+**Objetivo:** Criar m novo portal, nos moldes do Portal do Uniforme, porém totalmente apartado para gestão de fornecedores de material escolar para o kit aluno. Haverá disponibilização de serviço de busca aos responsáveis dos alunos dos locais para compra presencial/online do material através de um aplicativo. O portal também possibilitará o cadastro de fornecedores com ponto físico em São Paulo.
+
+**Contexto:** Plataforma disponível ainda em 2020 para disponibilização da verba para família de estudantes de EMEIs à EJA (CEI e DREs Guaianases e Ipiranga já realizaram). Com urgência na demanda e mudanças de escopo durante as sprints, os fluxos e roadmap inicial não foram aplicados.
+
+**Área demandante:** DIAF
+
+**Período do projeto:** junho/20
+
+**Resultados:**
+- [Desenho inicial do produto e proto-personas] (https://whimsical.com/GfQmi1pQZSKx57i8hdWUn2@VsSo8s35WwBSiEuPkMD8BT)
+- [Fluxos de navegação iniciais] (https://whimsical.com/GfQmi1pQZSKx57i8hdWUn2@VsSo8s35WwLQQ2quhAfQYR)
+- [Roadmap inicial] (https://whimsical.com/GfQmi1pQZSKx57i8hdWUn2@7YNFXnKbYvy7NNQkVtaiM)
