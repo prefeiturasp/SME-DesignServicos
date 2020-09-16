@@ -1,4 +1,3 @@
-
 # Time de Design de Serviços
 
 Bem-vindo ao repositório do time de Design de Serviços do Ateliê do Software! Nosso papel principal é usar metodologias de design para apoiar as fases de definição das demandas e descoberta dos projetos.
@@ -15,12 +14,12 @@ Estamos divididos em 3 frentes de atuação:
 
 | Ferramenta               | Objetivos |
 |----------------------|-----------|
-| [Repertório de Atividades](docs/repertorio-de-estimativas-de-UST.xlsx)| Pesquisa sobre modelos de identificação de demandas e descoberta de projetos e modelos de roadmap de trabalho da célula    |
+| [Repertório de Atividades](docs/repertorio-de-estimativas-de-UST.xlsx)| Pesquisa sobre modelos de identificação de demandas e descoberta de projetos e modelos de roadmap de trabalho da célula. |
 | [Histórico Pátio Digital](https://github.com/prefeiturasp/SME-DesignServicos/tree/master/docs/Pa%CC%81tio%20Digital)| Documentos com o histórico de trabalho do Pátio Digital    |
-| [Metodologia de trabalho](https://whimsical.com/PbwvwxkAWfAFgYVk8duAtq)| Pesquisa sobre modelos de identificação de demandas e descoberta de projetos e modelos de roadmap de trabalho da célula    |
-| [Treinamento na Metodologia de Trabalho](https://whimsical.com/uivw4HubZN9dLyZinX36x@VsSo8s35Uhhjbx5T8MgNrZ)| Realização de treinamento com equipe. [É possível assistir gravação aqui] (https://smeprefeituraspgov.sharepoint.com/:v:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/1.Cultura-de-inovacao/Forma%C3%A7%C3%A3o%20Nova%20Metodologia%20-%20Agosto20.mp4?csf=1&web=1&e=aZmBwt)   |
-| [Portfólio de produtos](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY#7YNFXnKbZAGZ7iDrSZWGf) | Sistematização dos produtos já desenvolvidos pela célula |
-| [Possibilidades de testagem remotas](docs/5-jornada-agil/possibilidades-de-testagem-remota.pptx) | Proposta e ferramentas de possibilidades de teste de usabilidade online  |
+| [Metodologia de trabalho](https://whimsical.com/PbwvwxkAWfAFgYVk8duAtq)| Pesquisa sobre modelos de identificação de demandas e descoberta de projetos e modelos de roadmap de trabalho da célula. |
+| [Treinamento na Metodologia de Trabalho](https://whimsical.com/uivw4HubZN9dLyZinX36x@VsSo8s35Uhhjbx5T8MgNrZ)| Realização de treinamento com equipe. [É possível assistir gravação aqui.](https://smeprefeituraspgov.sharepoint.com/:v:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/1.Cultura-de-inovacao/Forma%C3%A7%C3%A3o%20Nova%20Metodologia%20-%20Agosto20.mp4?csf=1&web=1&e=aZmBwt) |
+| [Portfólio de produtos](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY#7YNFXnKbZAGZ7iDrSZWGf) | Sistematização dos produtos já desenvolvidos pela célula. |
+| [Possibilidades de testagem remotas](docs/5-jornada-agil/possibilidades-de-testagem-remota.pptx) | Proposta e ferramentas de possibilidades de teste de usabilidade online. |
 
 
 # Projetos desenvolvidos
@@ -40,9 +39,9 @@ Estamos divididos em 3 frentes de atuação:
 - [Sistema PTRF - COPLAN](#sistema-PTRF) 💻
 - [Sistema Gestão de Acervo - COPED](#sistema-gestao-de-acervo)⛔
 - [Vaga na Creche - GABINETE](#vaga-na-creche) ✅
-- [SGP Infantil - DIEI] (#sgp-infantil) ✅
-- [SGP Atendimento Educacional Especializado - DIEE] (#sgp-AEE) ✅
-- [Portal Material Escolar - DIAF] (#portal-material-escolar) ✅
+- [SGP Infantil - DIEI](#sgp-infantil) ✅
+- [SGP Atendimento Educacional Especializado - DIEE](#sgp-AEE) ✅
+- [Portal Material Escolar - DIAF](#portal-material-escolar) ✅
 - [Sistema de Atibuição Periódica - COPED](#sistema-atribuicao-periodica) ⛔
 
 > Legenda
@@ -66,7 +65,7 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 
 **Objetivo:** Criar uma versão digital da agenda para implementação na rede nas unidades de EMEI e EMEF no início do ano letivo de 2020, a Agenda Escolar Digital (AED).​
 
-**Contexto:** No início do ano letivo os estudantes da rede Municipal recebem um conjunto de materiais, entre eles a Agenda Escolar. Para a educação infantil e anos iniciais do Fundamental sua principal função é servir como um canal de comunicação entre a família e a escola. Para os alunos dos anos finais do ensino fundamental ela também pode servir como agenda pessoal. ​
+**Contexto:** No início do ano letivo os estudantes da rede Municipal recebem um conjunto de materiais, entre eles a Agenda Escolar. Para a educação infantil e anos iniciais do Fundamental sua principal função é servir como um canal de comunicação entre a família e a escola. Para os alunos dos anos finais do ensino fundamental ela também pode servir como agenda pessoal.​
 
 **Área demandante:** COAD
 
@@ -171,7 +170,7 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 **Resultados:**
 
 - [Desenho da solução](docs/3-novas-demandas/gestao-programacao-CEU/desenho-da-solucao.pptx)
-- [Oficina cocriação] (https://whimsical.com/KLT16qJyvEQLV8BmiRCgT1@VsSo8s35WxZHiK16Yeajmo) 
+- [Oficina cocriação](https://whimsical.com/KLT16qJyvEQLV8BmiRCgT1@VsSo8s35WxZHiK16Yeajmo) 
 
 ## Repositório de documentos
 
@@ -209,7 +208,7 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 
  - [Personas](docs/3-novas-demandas/SAFI/personas/personas.pdf)
  - [Jornada de Gestor de Contrato](docs/3-novas-demandas/SAFI/jornada-de-personas)
- - [Briefing atualizado após descoberta] (https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/SAFI/priorizacao-coad-v2.pdf)
+ - [Briefing atualizado após descoberta](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/SAFI/priorizacao-coad-v2.pdf)
 
 ## SIGPAE
 
@@ -250,9 +249,9 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 - [Roadmap e backlog iniciais](docs/3-novas-demandas/PTRF/roadmap.xlsx)
 - [Vídeos do teste de usabilidade](docs/3-novas-demandas/PTRF/videos-teste-usabilidade-2020-05-03) e [anotações do teste de usabilidade](docs/3-novas-demandas/PTRF/anotacoes-teste-prototipo.docx)
 - [Estudo de repasses do PTRF para criação de funcionalidade da Sprint 5](docs/4-apoio-celulas/PTRF/repasses.docx)
-- [Protótipo da área voltada para DREs] (https://www.figma.com/file/YdrebyDf5k2njIdoQoTDMA/Oficina-PTRF-DREs)
+- [Protótipo da área voltada para DREs](https://www.figma.com/file/YdrebyDf5k2njIdoQoTDMA/Oficina-PTRF-DREs)
 - [Resultados do teste de usabilidade do protótipo da área voltada para DREs](https://whimsical.com/ASnYoCoGY5WRcoS1zgGde7@3CRerdhrAmsYm4L1wHWoXunu)
-- [Protótipo da área voltada para SME] (https://www.figma.com/file/SYtQyuL7a1X26Wlh8AwV3X/Oficina-PTRF-SME)
+- [Protótipo da área voltada para SME](https://www.figma.com/file/SYtQyuL7a1X26Wlh8AwV3X/Oficina-PTRF-SME)
 
 ## Sistema Gestão de Acervo
 
@@ -302,17 +301,17 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 
 **Documentação:**
 
-- [Desenho inicial do produto] (https://whimsical.com/xrWgBvhpwRYbJ1HkTUaNd@7YNFXnKbZA7EPJQeizJAF)
-- [Desk Research] (https://whimsical.com/xrWgBvhpwRYbJ1HkTUaNd@2Ux7TurymMDczgGPSrsu)
+- [Desenho inicial do produto](https://whimsical.com/xrWgBvhpwRYbJ1HkTUaNd@7YNFXnKbZA7EPJQeizJAF)
+- [Desk Research](https://whimsical.com/xrWgBvhpwRYbJ1HkTUaNd@2Ux7TurymMDczgGPSrsu)
 - [Principais resultados de entrevistas](https://whimsical.com/xrWgBvhpwRYbJ1HkTUaNd@7YNFXnKbZAUdTrFbsoRsH)
 
 **Resultados:**
 
-- [Resultados da pesquisa quantitativa com 80% da rede AEE] (https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/Ana%CC%81lise%20form%20AEE.pdf)
-- [Personas] (https://whimsical.com/xrWgBvhpwRYbJ1HkTUaNd@VsSo8s35WzuAdN1mW1yMTM)
-- [Fluxo do serviço] (https://whimsical.com/xrWgBvhpwRYbJ1HkTUaNd@VsSo8s35X1S1LbDfd9Mi2B)
-- [Fluxo de navegação] (https://whimsical.com/xrWgBvhpwRYbJ1HkTUaNd@VsSo8s35X164EE72GpuZR9)
-- [Protótipo inicial criado em oficina] (https://www.figma.com/file/cEHWcuIDIQnKylVQLf5Ehj/Oficina-SGP-AEE?node-id=0%3A1)
+- [Resultados da pesquisa quantitativa com 80% da rede AEE](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/Ana%CC%81lise%20form%20AEE.pdf)
+- [Personas](https://whimsical.com/xrWgBvhpwRYbJ1HkTUaNd@VsSo8s35WzuAdN1mW1yMTM)
+- [Fluxo do serviço](https://whimsical.com/xrWgBvhpwRYbJ1HkTUaNd@VsSo8s35X1S1LbDfd9Mi2B)
+- [Fluxo de navegação](https://whimsical.com/xrWgBvhpwRYbJ1HkTUaNd@VsSo8s35X164EE72GpuZR9)
+- [Protótipo inicial criado em oficina](https://www.figma.com/file/cEHWcuIDIQnKylVQLf5Ehj/Oficina-SGP-AEE?node-id=0%3A1)
 - [Roadmap](https://whimsical.com/xrWgBvhpwRYbJ1HkTUaNd@3CRerdhrAwRVtED3NADD28sq)
 
 ## Portal Material Escolar
@@ -326,9 +325,9 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 **Período do projeto:** junho/20
 
 **Resultados:**
-- [Desenho inicial do produto e proto-personas] (https://whimsical.com/GfQmi1pQZSKx57i8hdWUn2@VsSo8s35WwBSiEuPkMD8BT)
-- [Fluxos de navegação iniciais] (https://whimsical.com/GfQmi1pQZSKx57i8hdWUn2@VsSo8s35WwLQQ2quhAfQYR)
-- [Roadmap inicial] (https://whimsical.com/GfQmi1pQZSKx57i8hdWUn2@7YNFXnKbYvy7NNQkVtaiM)
+- [Desenho inicial do produto e proto-personas](https://whimsical.com/GfQmi1pQZSKx57i8hdWUn2@VsSo8s35WwBSiEuPkMD8BT)
+- [Fluxos de navegação iniciais](https://whimsical.com/GfQmi1pQZSKx57i8hdWUn2@VsSo8s35WwLQQ2quhAfQYR)
+- [Roadmap inicial](https://whimsical.com/GfQmi1pQZSKx57i8hdWUn2@7YNFXnKbYvy7NNQkVtaiM)
 
 ## Sistema Atribuição Periódica
 
@@ -342,5 +341,5 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 
 **Resultados:**
 
-- [Normativas sobre atribuição] (https://whimsical.com/4wJwZsmck9EuGuxojySAKR@2Ux7TurymMXp1BgHPuBA)
-- [Fluxo inicial do serviço] (https://whimsical.com/4wJwZsmck9EuGuxojySAKR@7YNFXnKbZAGN3ur6wUJaQ)
+- [Normativas sobre atribuição](https://whimsical.com/4wJwZsmck9EuGuxojySAKR@2Ux7TurymMXp1BgHPuBA)
+- [Fluxo inicial do serviço](https://whimsical.com/4wJwZsmck9EuGuxojySAKR@7YNFXnKbZAGN3ur6wUJaQ)
