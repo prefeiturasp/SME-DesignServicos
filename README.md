@@ -1,6 +1,19 @@
+# Estratégia de Transformação Digital e Governo Aberto na SME
+
+Como um governo pode atuar para garantir o bem comum de todos? Na SME, acreditamos que um dos meios para isso seja garantir transparência e prestação de contas e constante relação entre governo e sociedade para o desenvolvimento e implementação de políticas públicas. 
+
+A Portaria SME nº 8.008, de 12 de novembro de 2018 oficializou a estratégia da Secretaria Municipal de Educação de SP para que nossas ações sejam pautadas nos princípios de Governo Aberto e para usarmos os valores e benefícios do mundo digital para melhorarmos nossos processos e serviços para os cidadãos. 
+Com isso, pretendemos: 
+- aumentar os níveis de transparência ativa e de abertura de dados, garantindo a proteção de dados pessoais; 
+- instituir metodologias ágeis e colaborativas como parte do processo de desenvolvimento e de evolução de sistemas administrativos e de serviços digitais; 
+- fortalecer o controle das políticas educacionais e da aplicação de recursos por parte da gestão e da sociedade; 
+- promover espaços e metodologias de colaboração entre governo, academia, sociedade civil e setor privado. 
+
+O [Ateliê do Software](http://forum.govit.prefeitura.sp.gov.br/uploads/default/original/1X/c88a4715eb3f9fc3ceb882c1f6afe9e308805a17.pdf) é uma das ferramentas para operacionalização. Baseado em um modelo de contratação inspirado pelos movimentos ágil e de Software Craftsmanship, trabalhamos com equipes multidisciplinares para o desenvolvimento de produtos que beneficiam toda a comunidade escolar (técnicos da SME e DREs, gestores, professores, alunos e famílias) e concretizam os objetivos da Estratégia de Transformação Digital e Governo Aberto “Pátio Digital”.
+
 # Time de Design de Serviços
 
-Bem-vindo ao repositório do time de Design de Serviços do Ateliê do Software! Nosso papel principal é usar metodologias de design para apoiar as fases de definição das demandas e descoberta dos projetos.
+Bem-vindo ao repositório do time de Design de Serviços do Ateliê do Software! Nosso papel principal é usar metodologias de Design para apoiar as fases de definição das demandas e descoberta dos projetos.
 
 Estamos divididos em 3 frentes de atuação:
 
@@ -8,7 +21,7 @@ Estamos divididos em 3 frentes de atuação:
  
  **- Apoio às Células:** descoberta e refinamento do entendimento conforme demanda das Células de Desenvolvimento por meio de escuta e facilitação de reuniões e de oficinas de criação coletiva.
  
- **- Cultura de Inovação:** pesquisa e fomento de novas referências e tendências de inovação em Governo.​
+ **- Cultura de Inovação:** pesquisa e fomento de novas referências e tendências de inovação em Governo.
 
 # Ferramentas principais
 
@@ -18,88 +31,51 @@ Estamos divididos em 3 frentes de atuação:
 | [Histórico Pátio Digital](https://github.com/prefeiturasp/SME-DesignServicos/tree/master/docs/Pa%CC%81tio%20Digital)| Documentos com o histórico de trabalho do Pátio Digital    |
 | [Metodologia de trabalho](https://whimsical.com/PbwvwxkAWfAFgYVk8duAtq)| Pesquisa sobre modelos de identificação de demandas e descoberta de projetos e modelos de roadmap de trabalho da célula. |
 | [Treinamento na Metodologia de Trabalho](https://whimsical.com/uivw4HubZN9dLyZinX36x@VsSo8s35Uhhjbx5T8MgNrZ)| Realização de treinamento com equipe. [É possível assistir gravação aqui.](https://smeprefeituraspgov.sharepoint.com/:v:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/1.Cultura-de-inovacao/Forma%C3%A7%C3%A3o%20Nova%20Metodologia%20-%20Agosto20.mp4?csf=1&web=1&e=aZmBwt) |
-| [Portfólio de produtos](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY#7YNFXnKbZAGZ7iDrSZWGf) | Sistematização dos produtos já desenvolvidos pela célula. |
 | [Possibilidades de testagem remotas](docs/5-jornada-agil/possibilidades-de-testagem-remota.pptx) | Proposta e ferramentas de possibilidades de teste de usabilidade online. |
-
 
 # Projetos desenvolvidos
 
  1. [**Estudos internos**](#estudos-internos)
  2. **Projetos**
 
-- [Agenda Escolar Digital - COAD](#agenda-escolar-digital) ⛔
-- [Cadastro de Imóveis - COGED](#cadastro-de-imoveis) ✅
-- [Escola Aberta - ASCOM e COTAC](#escola-aberta) ✅
-- [Material Escolar - DIAF](#material-escolar) ✅
-- [Portal SME - ASCOM](#portal-sme) 💻
-- [Programação dos CEUs - COCEU](#programacao-dos-CEUs) 💻
-- [Repositório de Documentos - ASCOM](#repositorio-de-documentos) 💻
-- [SAFI - COAD](#safi) ⛔
-- [SIGPAE - CODAE](#sigpae) 💻
-- [Sistema PTRF - COPLAN](#sistema-PTRF) 💻
-- [Sistema Gestão de Acervo - COPED](#sistema-gestao-de-acervo)⛔
-- [Vaga na Creche - GABINETE](#vaga-na-creche) ✅
-- [SGP Infantil - DIEI](#sgp-infantil) ✅
-- [SGP Atendimento Educacional Especializado - DIEE](#sgp-AEE) ✅
-- [Portal Material Escolar - DIAF](#portal-material-escolar) ✅
-- [Sistema de Atibuição Periódica - COPED](#sistema-atribuicao-periodica) ⛔
-
-> Legenda
-
-> - em fase de descoberta 🧐
-> - em fase de desenvolvimento 💻
-> - pausado ⛔
-> - finalizado ✅
+- [Agenda Escolar Digital - COAD](#agenda-escolar-digital)
+- [Cadastro de Imóveis - COGED](#cadastro-de-imoveis)
+- [Escola Aberta - ASCOM e COTAC](#escola-aberta)
+- [Material Escolar - DIAF](#material-escolar)
+- [Portal SME - ASCOM](#portal-sme)
+- [Programação dos CEUs - COCEU](#programacao-dos-CEUs)
+- [Repositório de Documentos - ASCOM](#repositorio-de-documentos)
+- [SAFI - COAD](#safi)
+- [SIGPAE - CODAE](#sigpae)
+- [Sistema PTRF - COPLAN](#sistema-PTRF)
+- [Sistema Gestão de Acervo - COPED](#sistema-gestao-de-acervo)
+- [Vaga na Creche - GABINETE](#vaga-na-creche)
+- [SGP Infantil - DIEI](#sgp-infantil)
+- [SGP Atendimento Educacional Especializado - DIEE](#sgp-AEE)
+- [Portal Material Escolar - DIAF](#portal-material-escolar)
+- [Sistema de Atibuição Periódica - COPED](#sistema-atribuicao-periodica)
 
 ## Estudos Internos
 
-**Introdução à educação pública e realidade SME**
+- [Introdução sobre educação pública](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/Introduc%CC%A7a%CC%83o%20-%20Educac%CC%A7a%CC%83o%20Pu%CC%81blica.pptx)
 
-Apresentação criada para introduzir profissionais da COTIC e parceiros na temática de educação pública e na realidade da rede municipal de ensino. [É possível conferir o documento clicando aqui](docs/1-cultura-de-inovacao/0-pesquisas/educacao/panorama-da-educacao-publica.pptx).
+## Projetos Desenvolvidos
 
-**Fiscalização da Alimentação Escolar: mapeamentos de boas práticas**
+### Cadastro de Imóveis
 
-Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre casos de fiscalização direta e indireta e compartilha boas práticas. [É possível conferir o documento clicando aqui](docs/1-cultura-de-inovacao/0-pesquisas/fiscalizacao-alimentacao-escolar/fiscalizacao-da-alimentacao-escolar.pptx).
-
-## Agenda Escolar Digital
-
-**Objetivo:** Criar uma versão digital da agenda para implementação na rede nas unidades de EMEI e EMEF no início do ano letivo de 2020, a Agenda Escolar Digital (AED).​
-
-**Contexto:** No início do ano letivo os estudantes da rede Municipal recebem um conjunto de materiais, entre eles a Agenda Escolar. Para a educação infantil e anos iniciais do Fundamental sua principal função é servir como um canal de comunicação entre a família e a escola. Para os alunos dos anos finais do ensino fundamental ela também pode servir como agenda pessoal.​
-
-**Área demandante:** COAD
-
-**Período do projeto:**
-
-**Documentação:**
-
- - [Proposta, desafios de implementação e pesquisa de mercado](docs/3-novas-demandas/agenda-escolar-digital/agenda-escolar-digital.pptx)
- - [Briefing inicial](docs/3-novas-demandas/agenda-escolar-digital/briefing-inicial.pptx)
-
-**Resultados:**
-
-## Cadastro de Imóveis
-
-**Objetivo:** Criar um sistema para a que a sociedade civil possa cadastrar imóveis a partir dos critérios estabelecidos pela SME. O propósito desse cadastro é encontrar imóveis compatíveis com a necessidade da rede em locais com demanda de creches.
+**Objetivo:** Criar um sistema para a que a sociedade civil possa cadastrar imóveis a partir dos critérios estabelecidos pela SME. O propósito desse cadastro é encontrar imóveis compatíveis com a necessidade da rede em locais com demanda de creches. 
    
-**Contexto:** Uma das atribuições da COGED é cuidar da ampliação de vagas de creche, dentro do plano de metas da Prefeitura. Hoje o principal caminho para ampliação é através da parceria com OS.​ A OS interessada apresenta para a DRE uma carta de interesse indicando um imóvel onde poderia operar o serviço de creche. A DRE faz uma vistoria do imóvel indicado, avalia se tem demanda na região e depois comunica a resposta para a OS. É tudo feito manualmente por carta impressa e planilhas.​ A COGED acompanha o processo e, às vezes, precisa intervir.​
+**Contexto:** Uma das atribuições da COGED é cuidar da ampliação de vagas de creche, dentro do plano de metas da Prefeitura. Hoje o principal caminho para ampliação é através da parceria com organizações sociais (OS). A OS interessada apresenta para a DRE uma carta de interesse indicando um imóvel onde poderia operar o serviço de creche. A DRE faz uma vistoria do imóvel indicado, avalia se tem demanda na região e depois comunica a resposta para a OS. É tudo feito manualmente por carta impressa e planilhas. O sistema deve trazer automação, segurança e agilidade no processo.
 
 **Área demandante:** COGED
 
-**Período do projeto:**
-   
-**Documentação:**
+**Período do projeto:** novembro/20
 
- - [Briefing inicial](docs/3-novas-demandas/cadastro-imoveis/imoveis-marcozero-preenchido.pdf)
- - [Canvas](docs/3-novas-demandas/cadastro-imoveis/imoveis-canvas-preenchido.pdf)
+**GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-Imoveis/blob/master/README.md)
 
-**Resultados:**
+### Escola Aberta
 
-- [Primeiro protótipo](docs/3-novas-demandas/cadastro-imoveis/prot.001)
-
-## Escola Aberta
-
-**Objetivo:** Na plataforma você não apenas encontra as escolas municipais de São Paulo mais próximas ou faz uma busca por nome ou por endereço. Para cada escola, é possível consultar também as principais estatísticas: saber, por exemplo, as séries, períodos, quantidade de turmas e de estudantes, vagas oferecidas e atendidas, quantos e quais profissionais trabalham lá, que ambientes a escola possui e como está a avaliação dela no Índice de Desenvolvimento da Educação (IDEP).
+**Objetivo:** Na plataforma é possível encontrar as escolas municipais de São Paulo mais próximas ou fazer uma busca por nome ou por endereço. Para cada escola, é possível consultar também as principais estatísticas: saber, por exemplo, as séries, períodos, quantidade de turmas e de estudantes, vagas oferecidas e atendidas, quantos e quais profissionais trabalham lá, que ambientes a escola possui e como está a avaliação dela no Índice de Desenvolvimento da Educação (IDEP).
 
 **Contexto:** Identificamos a busca constante por informações de escolas, atráves de mensagens pelo e-sic e por ASCOM. Desta maneira foi levantado a necessidade de desenvolver um produto que consolidasse todas as informações de escolas (que estão disponíveis no EOL, e já estavam disponibilizados no Portal SME), em uma plataforma amigavél que se comunicasse com principalmente com jornalistas e pesquisadores.
 
@@ -109,46 +85,41 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 
 **Documentação:**
 
- - [Briefing inicial](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY#7YNFXnKbZAGT8XQcKZ2f5)
+ - [Briefing inicial](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/Produtos%20-%20Canvas%20-%20Escola%20Aberta.png)
+ 
+ **GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-EscolaAberta/blob/master/README.md)
 
-**Resultados:**
+### Material Escolar
 
-## Material Escolar
-
-**Objetivo:** criar novo portal, nos moldes do portal do uniforme, porém totalmente apartado para gestão de fornecedores de material escolar para o kit aluno. Haverá disponibilização de serviço de busca aos responsáveis dos alunos dos locais para compra presencial/online do material através de um aplicativo. O portal também possibilitará o cadastro de fornecedores com ponto físico em São Paulo.
+**Objetivo:** Criar novo portal para gestão de fornecedores de material escolar para o kit aluno. Haverá disponibilização de serviço de busca aos responsáveis dos alunos dos locais para compra presencial/online do material através de um aplicativo. O portal também possibilitará o cadastro de fornecedores com ponto físico em São Paulo.
 
 **Contexto:** Os estudantes de EMEI à EJA da rede - excluíndo apenas os da DRE Ipiranga e Guaianases - não receberam o crédito para compra de kits do material escolar.
 
-**Área demandante:**: DIAF
+**Área demandante:**: COGED
 
-**Período do projeto:** 10/6 à 18/6
+**Período do projeto:** junho/20
 
 **Documentação:**
 
- - [Material utilizado nas oficinas](https://whimsical.com/GfQmi1pQZSKx57i8hdWUn2#VsSo8s35WwHrMLmWUbafJF)
+ - [Material utilizado nas oficinas](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/Portal%20Material%20Escolar.png)
+ 
+**GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/PortalMaterialEscolar/blob/master/README.md)
 
-**Resultados:**
+### Portal SME
 
-- [Resultados das oficinas](https://whimsical.com/GfQmi1pQZSKx57i8hdWUn2#VsSo8s35WwAj4dQCnDewX9)
-- [E-mail com próximos passos](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/Pro%CC%81ximos%20passos%20material%20escolar.pdf)
-
-## Portal SME
-
-**Objetivo:** Reconstrução do Portal da Secretaria Municipal de Educação (SME), com foco em comunicação clara, direcionada e com foco em georeferrenciamento.
+**Objetivo:** Reconstrução do Portal da Secretaria Municipal de Educação (SME), com foco em comunicação clara e transparência nas ações da SME.
 
 **Contexto:** Existe busca diária por CSM que atenda de forma dinâmica e intuitiva a construção de um portal que suporte alto número de acessos e com funcionalidades variadas para atender as diversas coordenadorias e núcleos dentro da SME.
+
+**GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/PortalMaterialEscolar/blob/master/README.md)
 
 **Área demandante:**: ASCOM
 
 **Período do projeto:** março/19 à outubro/20
 
-**Documentação:**
+**GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-Portal-Institucional/blob/master/README.md)
 
- - [Briefing inicial](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY)
-
-**Resultados:**
-
-## Programação dos CEUs
+### Programação dos CEUs
 
 **Objetivo:** Gerar gestão e engajamento nos CEUs para conseguir, de forma padronizada e eficiente, fazer o cadastramento de todos os eventos e atividades realizadas nos CEUs e que são abertas ao público.
 
@@ -289,7 +260,7 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 
 - [Resultados da oficina](https://whimsical.com/EhbV6UrF6yJdt49E6zb5Un@7YNFXnKbZAK2WkPkzUCPd)
 
-## SGP AEE
+# SGP AEE
 
 **Objetivo:** Criar sistema que atenda às especificidades para o público do Atendimento Educacional Especializado que garanta bom registro e acompanhamento dos alunos da AEE da rede municipal.
 
@@ -314,9 +285,9 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 - [Protótipo inicial criado em oficina](https://www.figma.com/file/cEHWcuIDIQnKylVQLf5Ehj/Oficina-SGP-AEE?node-id=0%3A1)
 - [Roadmap](https://whimsical.com/xrWgBvhpwRYbJ1HkTUaNd@3CRerdhrAwRVtED3NADD28sq)
 
-## Portal Material Escolar
+# Portal Material Escolar
 
-**Objetivo:** Criar m novo portal, nos moldes do Portal do Uniforme, porém totalmente apartado para gestão de fornecedores de material escolar para o kit aluno. Haverá disponibilização de serviço de busca aos responsáveis dos alunos dos locais para compra presencial/online do material através de um aplicativo. O portal também possibilitará o cadastro de fornecedores com ponto físico em São Paulo.
+**Objetivo:** Criar um novo portal, com base no Portal do Uniforme, para gestão de fornecedores de material escolar para o kit aluno. Haverá disponibilização de serviço de busca aos responsáveis dos alunos dos locais para compra presencial/online do material através de um aplicativo. O portal também possibilitará o cadastro de fornecedores com ponto físico em São Paulo.
 
 **Contexto:** Plataforma disponível ainda em 2020 para disponibilização da verba para família de estudantes de EMEIs à EJA (CEI e DREs Guaianases e Ipiranga já realizaram). Com urgência na demanda e mudanças de escopo durante as sprints, os fluxos e roadmap inicial não foram aplicados.
 
@@ -325,11 +296,12 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 **Período do projeto:** junho/20
 
 **Resultados:**
+
 - [Desenho inicial do produto e proto-personas](https://whimsical.com/GfQmi1pQZSKx57i8hdWUn2@VsSo8s35WwBSiEuPkMD8BT)
 - [Fluxos de navegação iniciais](https://whimsical.com/GfQmi1pQZSKx57i8hdWUn2@VsSo8s35WwLQQ2quhAfQYR)
 - [Roadmap inicial](https://whimsical.com/GfQmi1pQZSKx57i8hdWUn2@7YNFXnKbYvy7NNQkVtaiM)
 
-## Sistema Atribuição Periódica
+# Sistema Atribuição Periódica
 
 **Objetivo:** Criar sistema que apoie a digitalização e amplie a automação do processo de atibuições periódicas de aulas na rede.
 
@@ -340,6 +312,8 @@ Estudo introdutório que apresenta mecanismos de fiscalização, explica sobre c
 **Período do projeto:** junho/20
 
 **Resultados:**
+
+O projeto não teve andamento, mas compartilhamos resultados parciais:
 
 - [Normativas sobre atribuição](https://whimsical.com/4wJwZsmck9EuGuxojySAKR@2Ux7TurymMXp1BgHPuBA)
 - [Fluxo inicial do serviço](https://whimsical.com/4wJwZsmck9EuGuxojySAKR@7YNFXnKbZAGN3ur6wUJaQ)
