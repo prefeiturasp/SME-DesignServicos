@@ -82,7 +82,7 @@ Estamos divididos em 3 frentes de atuação:
 - [Descoberta sobre SGP AEE](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/SGP%20DIEJA%20-%20Entrega%20Final%20(1).pptx)
 - [Protótipo inicial criado em oficina](https://www.figma.com/file/iMnokNeglItXbrpTaPmtDP/EJA-Modular?node-id=0%3A1)
 
-# SGP DIEJA
+# SGP NAAPA
 
 **Objetivo:** Criar sistema que atenda às especificidades para o Núcleo de Apoio e Acompanhamento para Aprendizagem.
 
