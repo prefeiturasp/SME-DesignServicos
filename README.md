@@ -55,13 +55,13 @@ Estamos divididos em 3 frentes de atuação:
 - [Portal Material Escolar - DIAF](#portal-material-escolar)
 - [Sistema de Atibuição Periódica - COPED](#sistema-atribuicao-periodica)
 
-## Estudos Internos
+# Estudos Internos
 
 - [Introdução sobre educação pública](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/Introduc%CC%A7a%CC%83o%20-%20Educac%CC%A7a%CC%83o%20Pu%CC%81blica.pptx)
 
-## Projetos Desenvolvidos
+# Projetos Desenvolvidos
 
-### Cadastro de Imóveis
+# Cadastro de Imóveis
 
 **Objetivo:** Criar um sistema para a que a sociedade civil possa cadastrar imóveis a partir dos critérios estabelecidos pela SME. O propósito desse cadastro é encontrar imóveis compatíveis com a necessidade da rede em locais com demanda de creches. 
    
@@ -73,7 +73,7 @@ Estamos divididos em 3 frentes de atuação:
 
 **GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-Imoveis/blob/master/README.md)
 
-### Escola Aberta
+# Escola Aberta
 
 **Objetivo:** Na plataforma é possível encontrar as escolas municipais de São Paulo mais próximas ou fazer uma busca por nome ou por endereço. Para cada escola, é possível consultar também as principais estatísticas: saber, por exemplo, as séries, períodos, quantidade de turmas e de estudantes, vagas oferecidas e atendidas, quantos e quais profissionais trabalham lá, que ambientes a escola possui e como está a avaliação dela no Índice de Desenvolvimento da Educação (IDEP).
 
@@ -89,7 +89,7 @@ Estamos divididos em 3 frentes de atuação:
  
  **GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-EscolaAberta/blob/master/README.md)
 
-### Material Escolar
+# Material Escolar
 
 **Objetivo:** Criar novo portal para gestão de fornecedores de material escolar para o kit aluno. Haverá disponibilização de serviço de busca aos responsáveis dos alunos dos locais para compra presencial/online do material através de um aplicativo. O portal também possibilitará o cadastro de fornecedores com ponto físico em São Paulo.
 
@@ -105,7 +105,7 @@ Estamos divididos em 3 frentes de atuação:
  
 **GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/PortalMaterialEscolar/blob/master/README.md)
 
-### Portal SME
+# Portal SME
 
 **Objetivo:** Reconstrução do Portal da Secretaria Municipal de Educação (SME), com foco em comunicação clara e transparência nas ações da SME.
 
@@ -119,7 +119,7 @@ Estamos divididos em 3 frentes de atuação:
 
 **GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-Portal-Institucional/blob/master/README.md)
 
-### Programação dos CEUs
+# Programação dos CEUs
 
 **Objetivo:** Gerar gestão e engajamento nos CEUs para conseguir, de forma padronizada e eficiente, fazer o cadastramento de todos os eventos e atividades realizadas nos CEUs e que são abertas ao público.
 
@@ -131,7 +131,7 @@ Estamos divididos em 3 frentes de atuação:
 
 **Documentação:**
 
- - [Briefing inicial](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY)
+ - [Briefing inicial](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/gestao-programacao-CEU/Produtos%20-%20Canvas%20-%20Programac%CC%A7a%CC%83o%20dos%20CEUs.png)
  - [Ficha de produto](docs/3-novas-demandas/gestao-programacao-CEU/ficha-de-produto.docx)
  - [Plano de  trabalho inicial](docs/3-novas-demandas/gestao-programacao-CEU/plano-trabalho.pptx)
  - [Oficina de construção de hipóteses](docs/3-novas-demandas/gestao-programacao-CEU/oficina-1.pptx)
@@ -140,10 +140,14 @@ Estamos divididos em 3 frentes de atuação:
 
 **Resultados:**
 
+A programação dos CEUs foi desenvolvida dentro do próprio site institucional da SME. É possível conferir detalhes da ideação da solução nos documentos abaixo:
+
 - [Desenho da solução](docs/3-novas-demandas/gestao-programacao-CEU/desenho-da-solucao.pptx)
 - [Oficina cocriação](https://whimsical.com/KLT16qJyvEQLV8BmiRCgT1@VsSo8s35WxZHiK16Yeajmo) 
 
-## Repositório de documentos
+**GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/PortalMaterialEscolar/blob/master/README.md)
+
+# Repositório de documentos
 
 **Objetivo:** Concentrar todas as documentos da SME em local único e categorizado.
 
@@ -161,19 +165,15 @@ Estamos divididos em 3 frentes de atuação:
 
 - [Matriz de decisão das funcionalidades](docs/4-apoio-celulas/comunicacao/matriz-e-decisao.xlsx)
 
-## SAFI
+**GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/PortalMaterialEscolar/blob/master/README.md)
 
-**Objetivo:** Conseguir, de forma automatizada, gerenciar contratos emitidos na SME, acompanhando prazos, custos e qualidade de entrega. Atualmente (3/6/20), o módulo mais prioritário é de Gestão Contratual
+# SAFI
 
-**Contexto:**
+**Objetivo:** Conseguir, de forma automatizada, gerenciar contratos emitidos na SME, acompanhando prazos, custos e qualidade de entrega. Atualmente, o módulo mais prioritário é de Gestão Contratual.
 
 **Área demandante:**: COAD
 
-**Período do projeto:** outubro/19 a maio/20
-
-**Documentação:**
-
- - [Briefing inicial](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY#7YNFXnKbZAGabaggsGB5k)
+**Período do projeto:** outubro/19 à maio/20
 
 **Resultados:**
 
@@ -181,11 +181,11 @@ Estamos divididos em 3 frentes de atuação:
  - [Jornada de Gestor de Contrato](docs/3-novas-demandas/SAFI/jornada-de-personas)
  - [Briefing atualizado após descoberta](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/SAFI/priorizacao-coad-v2.pdf)
 
-## SIGPAE
+# SIGPAE
 
-**Objetivo:** Conseguir automatizar o processo de medição das alimentações servidas diariamente nas escolas.
+**Objetivo:** Garantir que todo o processo de gestão de alimentação de escolas terceirizadas seja realizado via sistema.
 
-**Contexto:**
+**Contexto:** Atualmente, a gestão é realizada através de planilhas Excel.
 
 **Área demandante:**: CODAE
 
@@ -193,19 +193,19 @@ Estamos divididos em 3 frentes de atuação:
 
 **Documentação:**
 
- - [Briefing inicial](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY#7YNFXnKbZAGaQZNKX5pup)
+- [Descoberta sobre Gestão de Cardápio](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/SIGPAE%20-%20Gesta%CC%83o%20do%20Carda%CC%81pio%20-%20Entrega%20Final.pptx)
 
-**Resultados:**
+**GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-Terceirizadas/blob/master/README.md)
 
-## Sistema PTRF
+# Sistema PTRF
 
-**Objetivo:** É uma aplicação digital que visa apoiar a execução do programa de transferência de recursos. Ele deve atender as necessidades dos usuários em três níveis de atuação: Escola/APM, DRE e SME.​ 
+**Objetivo:** É sistema que visa apoiar a gestão e execução do Programa de Transferência de Recursos Financeiros da SME. Ele deve atender as necessidades dos usuários em três níveis de atuação: Associação, Diretoria Regional de Ensino (DRE) e a própria SME.
 
-**Contexto:**
+**Contexto:** A gestão do PTRF é realizada a partir de uma série de planilhas inteligentes de Excel e de conhecimento pessoal da equipe de COPLAN. O sistema poderá automatizar e agilizar processos, além de garantir uma gestão mais estruturada do processo.
 
 **Área demandante:** COPLAN
 
-**Período do projeto:**
+**Período do projeto:** 2019 à 2021
 
 **Documentação:**
 
