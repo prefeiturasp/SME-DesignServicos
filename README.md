@@ -36,11 +36,11 @@ Estamos divididos em 3 frentes de atuação:
 | [Treinamento na Metodologia de Trabalho](https://whimsical.com/uivw4HubZN9dLyZinX36x@VsSo8s35Uhhjbx5T8MgNrZ)| Realização de treinamento com equipe. [É possível assistir gravação aqui.](https://smeprefeituraspgov.sharepoint.com/:v:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/1.Cultura-de-inovacao/Forma%C3%A7%C3%A3o%20Nova%20Metodologia%20-%20Agosto20.mp4?csf=1&web=1&e=aZmBwt) |
 | [Possibilidades de testagem remotas](docs/5-jornada-agil/possibilidades-de-testagem-remota.pptx) | Proposta e ferramentas de possibilidades de teste de usabilidade online. |
 
-# Projetos desenvolvidos
+# Descobertas realizadas
 ---
 
  1. [**Estudos internos**](#estudos-internos)
- 2. **Projetos**
+ 2. **Descobertas realizadas**
 
 - [Agenda Escolar Digital - COAD](#agenda-escolar-digital)
 - [Cadastro de Imóveis - COGED](#cadastro-de-imoveis)
@@ -63,9 +63,39 @@ Estamos divididos em 3 frentes de atuação:
 ---
 
 - [Introdução sobre educação pública](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/Introduc%CC%A7a%CC%83o%20-%20Educac%CC%A7a%CC%83o%20Pu%CC%81blica.pptx)
+- [Entendendo o Novo Ensino Médio](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/Estudo%20sobre%20Novo%20Ensino%20Me%CC%81dio.pptx) 
 
-# Projetos Desenvolvidos
+# Descobertas realizadas
 ---
+# SGP DIEJA
+
+**Objetivo:** Criar sistema que atenda às especificidades para o público da Educação de Jovens e Adultos Modular (EJA Modular) e Centro Integrado de Educação de Jovens e Adultos (CIEJA).
+
+**Contexto:** As documentações de EJA Modular e CIEJA são realizadas em planilhas Excel e documentos impressos. Com o sistema, espera-se maior segurança e qualificação dos registros, além da automação de algumas etapas de trabalho.
+
+**Área demandante:** COPED
+
+**Período do projeto:** novembro/20 - dezembro/20
+
+**Resultados:**
+
+- [Descoberta sobre SGP AEE](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/SGP%20DIEJA%20-%20Entrega%20Final%20(1).pptx)
+- [Protótipo inicial criado em oficina](https://www.figma.com/file/iMnokNeglItXbrpTaPmtDP/EJA-Modular?node-id=0%3A1)
+
+# SGP DIEJA
+
+**Objetivo:** Criar sistema que atenda às especificidades para o Núcleo de Apoio e Acompanhamento para Aprendizagem.
+
+**Contexto:** O núcleo possui um processo de documentação sistematizado e organizado, mas trabalhoso. Com o sistema, pretende-se facilitar o processo e garantir uma melhor visão do histórico dos estudantes e também do histórico de trabalho da equipe NAAPA.
+
+**Área demandante:** COPED
+
+**Período do projeto:** novembro/20 - dezembro/20
+
+**Resultados:**
+
+- [Descoberta sobre SGP NAAPA](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/SGP%20NAAPA%20-%20Entrega%20Final%20(2).pptx)
+- [Protótipo inicial criado em oficina](https://www.figma.com/file/a0x5RTIM7GE3P3F5vRzWuX/PEDAG%C3%93GICO-SGP-Oficina?node-id=0%3A1)
 
 # Cadastro de Imóveis
 
@@ -77,7 +107,36 @@ Estamos divididos em 3 frentes de atuação:
 
 **Período do projeto:** novembro/20
 
+**Resultados:**
+
+- [Descoberta sobre Cadastro de Imóveis V2](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/Cadastro%20de%20Imo%CC%81veis%20-%20Entrega%20final%20(1).pptx)
+
 **GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-Imoveis/blob/master/README.md)
+
+# SGP Novo Ensino Médio
+
+**Objetivo:** Criar sistema adaptado às normativas do Novo Ensino Médio
+
+**Contexto:** Com a Lei nº 13.415/2017, o Ensino Médio terá diversas adaptações em sua estrutura, tornando necessário o uso de um sistema de gestão pedagógica do percurso de desenvolvimento dos estudantes.
+
+**Área demandante:** COPED
+
+**Período do projeto:** outubro/20 - dezembro/20
+
+**Resultados:**
+
+- [Descoberta sobre SGP Novo EM](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/SGP%20Novo%20EM%20-%20Entrega%20Final%20(1).pptx)
+- [Protótipo inicial criado em oficina](https://www.figma.com/file/tWCGz6VLMlTB3HQWrgcEcP/NovoEM?node-id=0%3A1)
+
+# Logística/Abastecimento
+
+**Objetivo:** realizar descoberta macro para mapear a possibilidade de substituição completa do sistema PAPA e melhorias em todo o processo realizado por DILOG e DINUTRE para UEs Diretas e Mistas.
+   
+**Contexto:** O sistema atual demanda uma série de adaptações no fluxo de trabalho das equipes, além de grande trabalho de checagem para que não haja erros. Outro desafio é o grande volume de trabalhos simultâneos e de equipes diferentes interagindo entre si, tornando o trabalho dos servidores mais desafiador. 
+
+**Área demandante:** CODAE
+
+**Período do projeto:** setembro/20 - atual
 
 # SGP Atendimento Educacional Especializado (AEE)
 
@@ -89,7 +148,7 @@ Estamos divididos em 3 frentes de atuação:
 
 **Período do projeto:** agosto/20 - setembro/20
 
-**Documentação e Resultados:**
+**Resultados:**
 
 - [Descoberta sobre SGP AEE](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/SGP%20AEE%20-%20Entrega%20final.pptx)
 - [Protótipo inicial criado em oficina](https://www.figma.com/file/cEHWcuIDIQnKylVQLf5Ehj/Oficina-SGP-AEE?node-id=0%3A1)
@@ -107,7 +166,6 @@ Estamos divididos em 3 frentes de atuação:
 **Resultados:**
 
 - [Descoberta sobre SGP Infantil](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/SGP%20Infantil%20-%20Entrega%20final%20(1).pptx)
-
 
 # Portal Material Escolar
 
@@ -235,7 +293,7 @@ A programação dos CEUs foi desenvolvida dentro do próprio site institucional 
 
 **GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-PTRF/blob/master/README.md)
 
-## Vaga na Creche
+# Vaga na Creche
 
 **Objetivo:** Criar ferramenta de informação e subsídio às famílias na decisão de solicitar ou não uma vaga em CEI. Solicitação de vaga na Educação Infantil na Rede Municipal de Educação de crianças de 0 a 4 anos são cadastradas para vagas nos Centros de Educação Infantil (CEIs)/creches.
 
