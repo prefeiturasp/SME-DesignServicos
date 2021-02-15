@@ -1,4 +1,5 @@
 # Estratégia de Transformação Digital e Governo Aberto na SME
+---
 
 Como um governo pode atuar para garantir o bem comum de todos? Na SME, acreditamos que um dos meios para isso seja garantir transparência e prestação de contas e constante relação entre governo e sociedade para o desenvolvimento e implementação de políticas públicas. 
 
@@ -12,6 +13,7 @@ Com isso, pretendemos:
 O [Ateliê do Software](http://forum.govit.prefeitura.sp.gov.br/uploads/default/original/1X/c88a4715eb3f9fc3ceb882c1f6afe9e308805a17.pdf) é uma das ferramentas para operacionalização. Baseado em um modelo de contratação inspirado pelos movimentos ágil e de Software Craftsmanship, trabalhamos com equipes multidisciplinares para o desenvolvimento de produtos que beneficiam toda a comunidade escolar (técnicos da SME e DREs, gestores, professores, alunos e famílias) e concretizam os objetivos da Estratégia de Transformação Digital e Governo Aberto “Pátio Digital”.
 
 # Time de Design de Serviços
+---
 
 Bem-vindo ao repositório do time de Design de Serviços do Ateliê do Software! Nosso papel principal é usar metodologias de Design para apoiar as fases de definição das demandas e descoberta dos projetos.
 
@@ -24,6 +26,7 @@ Estamos divididos em 3 frentes de atuação:
  **- Cultura de Inovação:** pesquisa e fomento de novas referências e tendências de inovação em Governo.
 
 # Ferramentas principais
+---
 
 | Ferramenta               | Objetivos |
 |----------------------|-----------|
@@ -34,6 +37,7 @@ Estamos divididos em 3 frentes de atuação:
 | [Possibilidades de testagem remotas](docs/5-jornada-agil/possibilidades-de-testagem-remota.pptx) | Proposta e ferramentas de possibilidades de teste de usabilidade online. |
 
 # Projetos desenvolvidos
+---
 
  1. [**Estudos internos**](#estudos-internos)
  2. **Projetos**
@@ -56,10 +60,12 @@ Estamos divididos em 3 frentes de atuação:
 - [Sistema de Atibuição Periódica - COPED](#sistema-atribuicao-periodica)
 
 # Estudos Internos
+---
 
 - [Introdução sobre educação pública](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/Introduc%CC%A7a%CC%83o%20-%20Educac%CC%A7a%CC%83o%20Pu%CC%81blica.pptx)
 
 # Projetos Desenvolvidos
+---
 
 # Cadastro de Imóveis
 
@@ -73,21 +79,68 @@ Estamos divididos em 3 frentes de atuação:
 
 **GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-Imoveis/blob/master/README.md)
 
-# Escola Aberta
+# SGP Atendimento Educacional Especializado (AEE)
 
-**Objetivo:** Na plataforma é possível encontrar as escolas municipais de São Paulo mais próximas ou fazer uma busca por nome ou por endereço. Para cada escola, é possível consultar também as principais estatísticas: saber, por exemplo, as séries, períodos, quantidade de turmas e de estudantes, vagas oferecidas e atendidas, quantos e quais profissionais trabalham lá, que ambientes a escola possui e como está a avaliação dela no Índice de Desenvolvimento da Educação (IDEP).
+**Objetivo:** Criar sistema que atenda às especificidades para o público do Atendimento Educacional Especializado que garanta bom registro e acompanhamento dos alunos da AEE da rede municipal.
 
-**Contexto:** Identificamos a busca constante por informações de escolas, atráves de mensagens pelo e-sic e por ASCOM. Desta maneira foi levantado a necessidade de desenvolver um produto que consolidasse todas as informações de escolas (que estão disponíveis no EOL, e já estavam disponibilizados no Portal SME), em uma plataforma amigavél que se comunicasse com principalmente com jornalistas e pesquisadores.
+**Contexto:** A expectativa da equipe era dar visibilidade aos registros dos serviços e apoios, tornando essas informações mais acessíveis e mais qualificadas.
 
-**Área demandante:**: COTAC e ASCOM
+**Área demandante:** COPED
 
-**Período do projeto:** março à abril/19
+**Período do projeto:** agosto/20 - setembro/20
 
-**Documentação:**
+**Documentação e Resultados:**
 
- - [Briefing inicial](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/Produtos%20-%20Canvas%20-%20Escola%20Aberta.png)
- 
- **GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-EscolaAberta/blob/master/README.md)
+- [Descoberta sobre SGP AEE](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/SGP%20AEE%20-%20Entrega%20final.pptx)
+- [Protótipo inicial criado em oficina](https://www.figma.com/file/cEHWcuIDIQnKylVQLf5Ehj/Oficina-SGP-AEE?node-id=0%3A1)
+
+# SGP Infantil
+
+**Objetivo:** Criar sistema que atenda às especificidades da Educação Infantil, com possibilidade de registro de frequência e modelos de cadastro de trabalho.
+
+**Contexto:** Com o SGP Ensino Fundamental Fundamental avançado, é o momento de começar a levar o sistema para outros segmentos da rede.
+
+**Área demandante:** COPED
+
+**Período do projeto:** julho/20
+
+**Resultados:**
+
+- [Descoberta sobre SGP Infantil](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/SGP%20Infantil%20-%20Entrega%20final%20(1).pptx)
+
+
+# Portal Material Escolar
+
+**Objetivo:** Criar um novo portal, com base no Portal do Uniforme, para gestão de fornecedores de material escolar para o kit aluno. Haverá disponibilização de serviço de busca aos responsáveis dos alunos dos locais para compra presencial/online do material através de um aplicativo. O portal também possibilitará o cadastro de fornecedores com ponto físico em São Paulo.
+
+**Contexto:** Plataforma disponível ainda em 2020 para disponibilização da verba para família de estudantes de EMEIs à EJA (CEI e DREs Guaianases e Ipiranga já realizaram). Com urgência na demanda e mudanças de escopo durante as sprints, os fluxos e roadmap inicial não foram aplicados.
+
+**Área demandante:** COGED
+
+**Período do projeto:** junho/20
+
+**Resultados:**
+
+- [Desenho inicial do produto e proto-personas](https://whimsical.com/GfQmi1pQZSKx57i8hdWUn2@VsSo8s35WwBSiEuPkMD8BT)
+- [Fluxos de navegação iniciais](https://whimsical.com/GfQmi1pQZSKx57i8hdWUn2@VsSo8s35WwLQQ2quhAfQYR)
+- [Roadmap inicial](https://whimsical.com/GfQmi1pQZSKx57i8hdWUn2@7YNFXnKbYvy7NNQkVtaiM)
+
+# Sistema Atribuição Periódica
+
+**Objetivo:** Criar sistema que apoie a digitalização e amplie a automação do processo de atibuições periódicas de aulas na rede.
+
+**Contexto:** Atualmente, o sistema é feito de forma manual. A intenção era criar um sistema que facilitasse o trabalho da SME, da DRE, dos gestores escolares e também a experiência dos professores que seriam atribuídos. A descoberta foi interrompida em fase inicial.
+
+**Área demandante:** COPED
+
+**Período do projeto:** junho/20
+
+**Resultados:**
+
+O projeto não teve andamento, mas compartilhamos resultados parciais:
+
+- [Normativas sobre atribuição](https://whimsical.com/4wJwZsmck9EuGuxojySAKR@2Ux7TurymMXp1BgHPuBA)
+- [Fluxo inicial do serviço](https://whimsical.com/4wJwZsmck9EuGuxojySAKR@7YNFXnKbZAGN3ur6wUJaQ)
 
 # Material Escolar
 
@@ -104,20 +157,6 @@ Estamos divididos em 3 frentes de atuação:
  - [Material utilizado nas oficinas](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/Portal%20Material%20Escolar.png)
  
 **GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/PortalMaterialEscolar/blob/master/README.md)
-
-# Portal SME
-
-**Objetivo:** Reconstrução do Portal da Secretaria Municipal de Educação (SME), com foco em comunicação clara e transparência nas ações da SME.
-
-**Contexto:** Existe busca diária por CSM que atenda de forma dinâmica e intuitiva a construção de um portal que suporte alto número de acessos e com funcionalidades variadas para atender as diversas coordenadorias e núcleos dentro da SME.
-
-**GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/PortalMaterialEscolar/blob/master/README.md)
-
-**Área demandante:**: ASCOM
-
-**Período do projeto:** março/19 à outubro/20
-
-**GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-Portal-Institucional/blob/master/README.md)
 
 # Programação dos CEUs
 
@@ -167,36 +206,6 @@ A programação dos CEUs foi desenvolvida dentro do próprio site institucional 
 
 **GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/PortalMaterialEscolar/blob/master/README.md)
 
-# SAFI
-
-**Objetivo:** Conseguir, de forma automatizada, gerenciar contratos emitidos na SME, acompanhando prazos, custos e qualidade de entrega. Atualmente, o módulo mais prioritário é de Gestão Contratual.
-
-**Área demandante:**: COAD
-
-**Período do projeto:** outubro/19 à maio/20
-
-**Resultados:**
-
- - [Personas](docs/3-novas-demandas/SAFI/personas/personas.pdf)
- - [Jornada de Gestor de Contrato](docs/3-novas-demandas/SAFI/jornada-de-personas)
- - [Briefing atualizado após descoberta](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/SAFI/priorizacao-coad-v2.pdf)
-
-# SIGPAE
-
-**Objetivo:** Garantir que todo o processo de gestão de alimentação de escolas terceirizadas seja realizado via sistema.
-
-**Contexto:** Atualmente, a gestão é realizada através de planilhas Excel.
-
-**Área demandante:**: CODAE
-
-**Período do projeto:** março/19 à março/21
-
-**Documentação:**
-
-- [Descoberta sobre Gestão de Cardápio](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/SIGPAE%20-%20Gesta%CC%83o%20do%20Carda%CC%81pio%20-%20Entrega%20Final.pptx)
-
-**GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-Terceirizadas/blob/master/README.md)
-
 # Sistema PTRF
 
 **Objetivo:** É sistema que visa apoiar a gestão e execução do Programa de Transferência de Recursos Financeiros da SME. Ele deve atender as necessidades dos usuários em três níveis de atuação: Associação, Diretoria Regional de Ensino (DRE) e a própria SME.
@@ -205,7 +214,7 @@ A programação dos CEUs foi desenvolvida dentro do próprio site institucional 
 
 **Área demandante:** COPLAN
 
-**Período do projeto:** 2019 à 2021
+**Período do projeto:** fevereiro/2020 - atual
 
 **Documentação:**
 
@@ -224,96 +233,74 @@ A programação dos CEUs foi desenvolvida dentro do próprio site institucional 
 - [Resultados do teste de usabilidade do protótipo da área voltada para DREs](https://whimsical.com/ASnYoCoGY5WRcoS1zgGde7@3CRerdhrAmsYm4L1wHWoXunu)
 - [Protótipo da área voltada para SME](https://www.figma.com/file/SYtQyuL7a1X26Wlh8AwV3X/Oficina-PTRF-SME)
 
-## Sistema Gestão de Acervo
-
-**Objetivo:** Levantar  melhorias no Sistema Gestão de Acervo (SGA), ​discutir a reformulação do Sistema e, assim, possibilitar que todo o acervo das Salas de Leitura esteja inserido na base de dados.
-
-**Contexto:**
-
-**Área demandante:** COPED
-
-**Período do projeto:**
-
-**Documentação:**
-
-**Resultados:**
+**GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-PTRF/blob/master/README.md)
 
 ## Vaga na Creche
 
 **Objetivo:** Criar ferramenta de informação e subsídio às famílias na decisão de solicitar ou não uma vaga em CEI. Solicitação de vaga na Educação Infantil na Rede Municipal de Educação de crianças de 0 a 4 anos são cadastradas para vagas nos Centros de Educação Infantil (CEIs)/creches.
 
-**Contexto:** 
+**Área demandante:** Gabinete
 
-**Área demandante:** GABINETE
+**Período do projeto:** novembro/19
 
-## SGP Infantil
+**GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-VagasNaCreche/blob/master/README.md)
 
-**Objetivo:** Criar sistema que atenda às especificidades da Educação Infantil, com possibilidade de registro de frequência e modelos de cadastro de trabalho.
+# Portal SME
 
-**Contexto:** Com o SGP Ensino Fundamental Fundamental avançado, era o momento de começar a levar o sistema para outros segmentos da rede.
+**Objetivo:** Reconstrução do Portal da Secretaria Municipal de Educação (SME), com foco em comunicação clara e transparência nas ações da SME.
 
-**Área demandante:** DIEI
+**Contexto:** Existe busca diária por CSM que atenda de forma dinâmica e intuitiva a construção de um portal que suporte alto número de acessos e com funcionalidades variadas para atender as diversas coordenadorias e núcleos dentro da SME.
 
-**Período do projeto:** julho/20
+**GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/PortalMaterialEscolar/blob/master/README.md)
 
-**Resultados:**
+**Área demandante:**: ASCOM
 
-- [Resultados da oficina](https://whimsical.com/EhbV6UrF6yJdt49E6zb5Un@7YNFXnKbZAK2WkPkzUCPd)
+**Período do projeto:** março/19 à outubro/20
 
-# SGP AEE
+**GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-Portal-Institucional/blob/master/README.md)
 
-**Objetivo:** Criar sistema que atenda às especificidades para o público do Atendimento Educacional Especializado que garanta bom registro e acompanhamento dos alunos da AEE da rede municipal.
+# SIGPAE
 
-**Contexto:** A expectativa da equipe era dar visibilidade aos registros dos serviços e apoios, tornando essas informações mais acessíveis e mais qualificadas.
+**Objetivo:** Garantir que todo o processo de gestão de alimentação de escolas terceirizadas seja realizado via sistema.
 
-**Área demandante:** DIEE
+**Contexto:** Atualmente, a gestão é realizada através de planilhas Excel.
 
-**Período do projeto:** agosto/20 - setembro/20
+**Área demandante:**: CODAE
+
+**Período do projeto:** março/19 - atual
 
 **Documentação:**
 
-- [Desenho inicial do produto](https://whimsical.com/xrWgBvhpwRYbJ1HkTUaNd@7YNFXnKbZA7EPJQeizJAF)
-- [Desk Research](https://whimsical.com/xrWgBvhpwRYbJ1HkTUaNd@2Ux7TurymMDczgGPSrsu)
-- [Principais resultados de entrevistas](https://whimsical.com/xrWgBvhpwRYbJ1HkTUaNd@7YNFXnKbZAUdTrFbsoRsH)
+- [Descoberta sobre Gestão de Cardápio](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/SIGPAE%20-%20Gesta%CC%83o%20do%20Carda%CC%81pio%20-%20Entrega%20Final.pptx)
+
+**GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-Terceirizadas/blob/master/README.md)
+
+# SAFI
+
+**Objetivo:** Conseguir, de forma automatizada, gerenciar contratos emitidos na SME, acompanhando prazos, custos e qualidade de entrega. Atualmente, o módulo mais prioritário é de Gestão Contratual.
+
+**Área demandante:**: COAD
+
+**Período do projeto:** outubro/19 à maio/20
 
 **Resultados:**
 
-- [Resultados da pesquisa quantitativa com 80% da rede AEE](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/Ana%CC%81lise%20form%20AEE.pdf)
-- [Personas](https://whimsical.com/xrWgBvhpwRYbJ1HkTUaNd@VsSo8s35WzuAdN1mW1yMTM)
-- [Fluxo do serviço](https://whimsical.com/xrWgBvhpwRYbJ1HkTUaNd@VsSo8s35X1S1LbDfd9Mi2B)
-- [Fluxo de navegação](https://whimsical.com/xrWgBvhpwRYbJ1HkTUaNd@VsSo8s35X164EE72GpuZR9)
-- [Protótipo inicial criado em oficina](https://www.figma.com/file/cEHWcuIDIQnKylVQLf5Ehj/Oficina-SGP-AEE?node-id=0%3A1)
-- [Roadmap](https://whimsical.com/xrWgBvhpwRYbJ1HkTUaNd@3CRerdhrAwRVtED3NADD28sq)
+ - [Personas](docs/3-novas-demandas/SAFI/personas/personas.pdf)
+ - [Jornada de Gestor de Contrato](docs/3-novas-demandas/SAFI/jornada-de-personas)
+ - [Briefing atualizado após descoberta](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/SAFI/priorizacao-coad-v2.pdf)
 
-# Portal Material Escolar
+# Escola Aberta
 
-**Objetivo:** Criar um novo portal, com base no Portal do Uniforme, para gestão de fornecedores de material escolar para o kit aluno. Haverá disponibilização de serviço de busca aos responsáveis dos alunos dos locais para compra presencial/online do material através de um aplicativo. O portal também possibilitará o cadastro de fornecedores com ponto físico em São Paulo.
+**Objetivo:** Na plataforma é possível encontrar as escolas municipais de São Paulo mais próximas ou fazer uma busca por nome ou por endereço. Para cada escola, é possível consultar também as principais estatísticas: saber, por exemplo, as séries, períodos, quantidade de turmas e de estudantes, vagas oferecidas e atendidas, quantos e quais profissionais trabalham lá, que ambientes a escola possui e como está a avaliação dela no Índice de Desenvolvimento da Educação (IDEP).
 
-**Contexto:** Plataforma disponível ainda em 2020 para disponibilização da verba para família de estudantes de EMEIs à EJA (CEI e DREs Guaianases e Ipiranga já realizaram). Com urgência na demanda e mudanças de escopo durante as sprints, os fluxos e roadmap inicial não foram aplicados.
+**Contexto:** Identificamos a busca constante por informações de escolas, atráves de mensagens pelo e-sic e por ASCOM. Desta maneira foi levantado a necessidade de desenvolver um produto que consolidasse todas as informações de escolas (que estão disponíveis no EOL, e já estavam disponibilizados no Portal SME), em uma plataforma amigavél que se comunicasse com principalmente com jornalistas e pesquisadores.
 
-**Área demandante:** DIAF
+**Área demandante:**: COTAC e ASCOM
 
-**Período do projeto:** junho/20
+**Período do projeto:** março à abril/19
 
-**Resultados:**
+**Documentação:**
 
-- [Desenho inicial do produto e proto-personas](https://whimsical.com/GfQmi1pQZSKx57i8hdWUn2@VsSo8s35WwBSiEuPkMD8BT)
-- [Fluxos de navegação iniciais](https://whimsical.com/GfQmi1pQZSKx57i8hdWUn2@VsSo8s35WwLQQ2quhAfQYR)
-- [Roadmap inicial](https://whimsical.com/GfQmi1pQZSKx57i8hdWUn2@7YNFXnKbYvy7NNQkVtaiM)
-
-# Sistema Atribuição Periódica
-
-**Objetivo:** Criar sistema que apoie a digitalização e amplie a automação do processo de atibuições periódicas de aulas na rede.
-
-**Contexto:** Atualmente, o sistema é feito de forma manual. A intenção era criar um sistema que facilitasse o trabalho da SME, da DRE, dos gestores escolares e também a experiência dos professores que seriam atribuídos. A descoberta foi interrompida em fase inicial.
-
-**Área demandante:** COPED
-
-**Período do projeto:** junho/20
-
-**Resultados:**
-
-O projeto não teve andamento, mas compartilhamos resultados parciais:
-
-- [Normativas sobre atribuição](https://whimsical.com/4wJwZsmck9EuGuxojySAKR@2Ux7TurymMXp1BgHPuBA)
-- [Fluxo inicial do serviço](https://whimsical.com/4wJwZsmck9EuGuxojySAKR@7YNFXnKbZAGN3ur6wUJaQ)
+ - [Briefing inicial](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/Produtos%20-%20Canvas%20-%20Escola%20Aberta.png)
+ 
+ **GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-EscolaAberta/blob/master/README.md)
