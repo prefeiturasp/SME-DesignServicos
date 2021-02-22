@@ -182,6 +182,9 @@ Estamos divididos em 3 frentes de atuação:
 - [Desenho inicial do produto e proto-personas](https://whimsical.com/GfQmi1pQZSKx57i8hdWUn2@VsSo8s35WwBSiEuPkMD8BT)
 - [Fluxos de navegação iniciais](https://whimsical.com/GfQmi1pQZSKx57i8hdWUn2@VsSo8s35WwLQQ2quhAfQYR)
 - [Roadmap inicial](https://whimsical.com/GfQmi1pQZSKx57i8hdWUn2@7YNFXnKbYvy7NNQkVtaiM)
+- [Descoberta sobre funcionalidade de avaliação de satisfação de portais](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/Material%20Escolar%20-%20Satisfac%CC%A7a%CC%83o%20Portais%20-%20GitHub.pptx)
+
+**GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/PortalMaterialEscolar/blob/master/README.md)
 
 # Sistema Atribuição Periódica
 
@@ -200,31 +203,15 @@ O projeto não teve andamento, mas compartilhamos resultados parciais:
 - [Normativas sobre atribuição](https://whimsical.com/4wJwZsmck9EuGuxojySAKR@2Ux7TurymMXp1BgHPuBA)
 - [Fluxo inicial do serviço](https://whimsical.com/4wJwZsmck9EuGuxojySAKR@7YNFXnKbZAGN3ur6wUJaQ)
 
-# Material Escolar
-
-**Objetivo:** Criar novo portal para gestão de fornecedores de material escolar para o kit aluno. Haverá disponibilização de serviço de busca aos responsáveis dos alunos dos locais para compra presencial/online do material através de um aplicativo. O portal também possibilitará o cadastro de fornecedores com ponto físico em São Paulo.
-
-**Contexto:** Os estudantes de EMEI à EJA da rede - excluíndo apenas os da DRE Ipiranga e Guaianases - não receberam o crédito para compra de kits do material escolar.
-
-**Área demandante:**: COGED
-
-**Período do projeto:** junho/20
-
-**Documentação:**
-
- - [Material utilizado nas oficinas](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/Portal%20Material%20Escolar.png)
- 
-**GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/PortalMaterialEscolar/blob/master/README.md)
-
 # Programação dos CEUs
 
-**Objetivo:** Gerar gestão e engajamento nos CEUs para conseguir, de forma padronizada e eficiente, fazer o cadastramento de todos os eventos e atividades realizadas nos CEUs e que são abertas ao público.
+**Objetivo:** Criar um portal que compartilhe todos os eventos dos CEUs da cidade de São Paulo, facilitando a divulgação para o público e o acompanhamento das ofertas.
 
-**Contexto:** É realizado o cronograma da programação nos CEUs através de planilha que é revisada por ASCOM, para divulgação no Portal SME. Para o futuro, o objetivo é que seja possível acompanhar métricas de atividades, acompanhar quantidade de eventos e participantes. Além disso, será valoroso conseguir mensurar qual investimento médio por evento e identificar qual canal de comunicação é mais eficiente.
+**Contexto:** É realizado o cronograma da programação nos CEUs através de planilha para divulgação no Portal SME. Para o futuro, o objetivo é que seja possível acompanhar métricas de atividades, quantidade de eventos e participantes. Além disso, será valoroso conseguir mensurar qual investimento médio por evento e identificar qual canal de comunicação é mais eficiente.
 
 **Área demandante:**: COCEU
 
-**Período do projeto:** abril à dezembro/20
+**Período do projeto:** abril/20 - dezembro/20
 
 **Documentação:**
 
@@ -252,11 +239,7 @@ A programação dos CEUs foi desenvolvida dentro do próprio site institucional 
 
 **Área demandante:**: ASCOM
 
-**Período do projeto:** março à julho/20
-
-**Documentação:**
-
- - [Briefing inicial](https://whimsical.com/2ZxGrzD5F68C6f2zFb9XtY#7YNFXnKbZAGa4hMMvYWNN)
+**Período do projeto:** março/20 - julho/20
 
 **Resultados:**
 
@@ -295,7 +278,7 @@ A programação dos CEUs foi desenvolvida dentro do próprio site institucional 
 
 # Vaga na Creche
 
-**Objetivo:** Criar ferramenta de informação e subsídio às famílias na decisão de solicitar ou não uma vaga em CEI. Solicitação de vaga na Educação Infantil na Rede Municipal de Educação de crianças de 0 a 4 anos são cadastradas para vagas nos Centros de Educação Infantil (CEIs)/creches.
+**Objetivo:** Criar ferramenta de informação e subsídio às famílias na decisão de solicitar ou não uma vaga em Centros de Educação Infantil (CEIs)/creches e efetivar a solicitação de vaga na Educação Infantil na Rede Municipal de Educação de crianças de 0 a 4 anos são cadastradas para vagas nos CEIs.
 
 **Área demandante:** Gabinete
 
@@ -307,13 +290,13 @@ A programação dos CEUs foi desenvolvida dentro do próprio site institucional 
 
 **Objetivo:** Reconstrução do Portal da Secretaria Municipal de Educação (SME), com foco em comunicação clara e transparência nas ações da SME.
 
-**Contexto:** Existe busca diária por CSM que atenda de forma dinâmica e intuitiva a construção de um portal que suporte alto número de acessos e com funcionalidades variadas para atender as diversas coordenadorias e núcleos dentro da SME.
+**Contexto:** Existe busca diária por CSM que atenda, de forma dinâmica e intuitiva, a construção de um portal que suporte alto número de acessos e com funcionalidades variadas para atender as diversas coordenadorias e núcleos dentro da SME.
 
 **GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/PortalMaterialEscolar/blob/master/README.md)
 
 **Área demandante:**: ASCOM
 
-**Período do projeto:** março/19 à outubro/20
+**Período do projeto:** março/19 - outubro/20
 
 **GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-Portal-Institucional/blob/master/README.md)
 
@@ -321,7 +304,7 @@ A programação dos CEUs foi desenvolvida dentro do próprio site institucional 
 
 **Objetivo:** Garantir que todo o processo de gestão de alimentação de escolas terceirizadas seja realizado via sistema.
 
-**Contexto:** Atualmente, a gestão é realizada através de planilhas Excel.
+**Contexto:** Atualmente, a gestão é realizada através de planilhas Excel. É necessário criar um sistema que garanta automatização de alguns processos, facilitação de cadastros e solicitação e possibilidade de visão de acompanhamento de todo o trabalho durante o mês e também com dados históricos.
 
 **Área demandante:**: CODAE
 
@@ -329,17 +312,21 @@ A programação dos CEUs foi desenvolvida dentro do próprio site institucional 
 
 **Documentação:**
 
-- [Descoberta sobre Gestão de Cardápio](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/SIGPAE%20-%20Gesta%CC%83o%20do%20Carda%CC%81pio%20-%20Entrega%20Final.pptx)
+- [Descoberta sobre Gestão de Cardápio](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/SIGPAE%20-%20Gesta%CC%83o%20do%20Carda%CC%81pio%20-%20GitHub.pptx)
+- [Protótipo inicial criado em oficina para Gestão de Cardápio](https://www.figma.com/file/CM4gzqH0X2O9YR61Nu3zdm/Oficina-SIGPAE-Gest%C3%A3o-Escolar?node-id=0%3A1)
+- [Descoberta sobre Dieta Especial](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/SIGPAE%20-%20Dieta%20Especial%20-%20Github.pptx)
 
 **GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-Terceirizadas/blob/master/README.md)
 
 # SAFI
 
-**Objetivo:** Conseguir, de forma automatizada, gerenciar contratos emitidos na SME, acompanhando prazos, custos e qualidade de entrega. Atualmente, o módulo mais prioritário é de Gestão Contratual.
+**Objetivo:** De forma automatizada, possibilitar o gerenciamento contratos emitidos na SME, acompanhando prazos, custos e qualidade de entrega. 
+
+**Contexto:** Atualmente, o trabalho de gerenciamento é realizado de maneira manual, gerando complexidade no acompanhamento de cada contrato.
 
 **Área demandante:**: COAD
 
-**Período do projeto:** outubro/19 à maio/20
+**Período do projeto:** outubro/19 - maio/20
 
 **Resultados:**
 
@@ -349,13 +336,13 @@ A programação dos CEUs foi desenvolvida dentro do próprio site institucional 
 
 # Escola Aberta
 
-**Objetivo:** Na plataforma é possível encontrar as escolas municipais de São Paulo mais próximas ou fazer uma busca por nome ou por endereço. Para cada escola, é possível consultar também as principais estatísticas: saber, por exemplo, as séries, períodos, quantidade de turmas e de estudantes, vagas oferecidas e atendidas, quantos e quais profissionais trabalham lá, que ambientes a escola possui e como está a avaliação dela no Índice de Desenvolvimento da Educação (IDEP).
+**Objetivo:** Encontrar as escolas municipais de São Paulo mais próximas das residências ou trabalhos dos cidadãos ou fazer uma busca por nome ou por endereço. Para cada Unidade Educacional, também deverá ser possível consultar  as principais estatísticas: as séries, períodos, quantidade de turmas e de estudantes, vagas oferecidas e atendidas, quantos e quais profissionais trabalham lá, que ambientes a escola possui e como está a avaliação dela no Índice de Desenvolvimento da Educação (IDEP).
 
 **Contexto:** Identificamos a busca constante por informações de escolas, atráves de mensagens pelo e-sic e por ASCOM. Desta maneira foi levantado a necessidade de desenvolver um produto que consolidasse todas as informações de escolas (que estão disponíveis no EOL, e já estavam disponibilizados no Portal SME), em uma plataforma amigavél que se comunicasse com principalmente com jornalistas e pesquisadores.
 
 **Área demandante:**: COTAC e ASCOM
 
-**Período do projeto:** março à abril/19
+**Período do projeto:** março/19 - abril/19
 
 **Documentação:**
 
