@@ -49,7 +49,7 @@ Estamos divididos em 3 frentes de atuação:
 - [Programação dos CEUs - COCEU](#Programação-dos-CEUs)
 - [Repositório de documentos - ASCOM](#Repositório-de-documentos)
 - [Sistema PTRF - COPLAN](#Sistema-PTRF)
-- [Vaga na Creche - Gabinete](#Vaga na Creche)
+- [Vaga na Creche - Gabinete](#Vaga-na-Creche)
 - [Portal SME - ASCOM](#Portal-SME)
 - [SIGPAE - CODAE](#SIGPAE)
 - [SAFI - COAD](#SAFI)
