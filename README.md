@@ -58,6 +58,7 @@ Estamos divididos em 3 frentes de atuação:
 
 - [Introdução sobre educação pública](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/Introduc%CC%A7a%CC%83o%20-%20Educac%CC%A7a%CC%83o%20Pu%CC%81blica.pptx)
 - [Entendendo o Novo Ensino Médio](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/Estudo%20sobre%20Novo%20Ensino%20Me%CC%81dio.pptx) 
+- [Histórico de projetos de tecnologia na SME](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/1-cultura-de-inovacao/0-pesquisas/Historico%20Atelie%CC%82%20-%20GitHub.pptx)
 
 # Descobertas realizadas
 
@@ -249,7 +250,7 @@ A programação dos CEUs foi desenvolvida dentro do próprio site institucional 
 
 # Sistema PTRF
 
-**Objetivo:** É sistema que visa apoiar a gestão e execução do Programa de Transferência de Recursos Financeiros da SME. Ele deve atender as necessidades dos usuários em três níveis de atuação: Associação, Diretoria Regional de Ensino (DRE) e a própria SME.
+**Objetivo:** Sistema tem o objetivo de apoiar a gestão e execução do Programa de Transferência de Recursos Financeiros da SME. Ele deve atender as necessidades dos usuários em três níveis de atuação: Associação, Diretoria Regional de Ensino (DRE) e a própria SME.
 
 **Contexto:** A gestão do PTRF é realizada a partir de uma série de planilhas inteligentes de Excel e de conhecimento pessoal da equipe de COPLAN. O sistema poderá automatizar e agilizar processos, além de garantir uma gestão mais estruturada do processo.
 
