@@ -27,7 +27,7 @@ Estamos divididos em 3 frentes de atuação:
 
 | Ferramenta               | Objetivos |
 |----------------------|-----------|
-| [Repertório de Atividades](docs/repertorio-de-estimativas-de-UST.xlsx)| Definição de horas médias (medidas em USTs) por atividade exercida em Design de Serviços |
+| [Repertório de Atividades](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/1-cultura-de-inovacao/repertorio-de-estimativas-de-UST.xlsx)| Definição de horas médias (medidas em USTs) por atividade exercida em Design de Serviços |
 | [Histórico Pátio Digital](https://github.com/prefeiturasp/SME-DesignServicos/tree/master/docs/Pa%CC%81tio%20Digital)| Documentos com o histórico de trabalho do Pátio Digital |
 | [Metodologia de trabalho](https://whimsical.com/formacao-jornada-uivw4HubZN9dLyZinX36x@VsSo8s35V6nDU99XtiNeM5)| Metodologia de trabalho do Design de Serviços na SME |
 | [Possibilidades de testagem remotas](docs/5-jornada-agil/possibilidades-de-testagem-remota.pptx) | Proposta e ferramentas de possibilidades de teste de usabilidade online |
@@ -56,9 +56,9 @@ Estamos divididos em 3 frentes de atuação:
 
 # Estudos Internos
 
-- [Introdução sobre educação pública](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/Introduc%CC%A7a%CC%83o%20-%20Educac%CC%A7a%CC%83o%20Pu%CC%81blica.pptx)
-- [Entendendo o Novo Ensino Médio](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/Estudo%20sobre%20Novo%20Ensino%20Me%CC%81dio.pptx) 
-- [Histórico de projetos de tecnologia na SME](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/1-cultura-de-inovacao/0-pesquisas/Historico%20Atelie%CC%82%20-%20GitHub.pptx)
+- [Introdução sobre educação pública](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/1-cultura-de-inovacao/Introduc%CC%A7a%CC%83o%20-%20Educac%CC%A7a%CC%83o%20Pu%CC%81blica%20-%20GitHub.pptx)
+- [Entendendo o Novo Ensino Médio](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/1-cultura-de-inovacao/Estudo%20sobre%20Novo%20Ensino%20Me%CC%81dio%20-%20GitHub.pptx) 
+- [Histórico de projetos de tecnologia na SME](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/1-cultura-de-inovacao/Historico%20Atelie%CC%82%20-%20GitHub.pptx)
 
 # Descobertas realizadas
 
@@ -347,6 +347,6 @@ A programação dos CEUs foi desenvolvida dentro do próprio site institucional 
 
 **Documentação:**
 
- - [Briefing inicial](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/Produtos%20-%20Canvas%20-%20Escola%20Aberta.png)
+ - [Briefing inicial](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/Escola%20Aberta%20-%20Canvas%20-%20GitHub.png)
  
  **GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-EscolaAberta/blob/master/README.md)
