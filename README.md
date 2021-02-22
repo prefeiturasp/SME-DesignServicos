@@ -1,5 +1,4 @@
 # Estratégia de Transformação Digital e Governo Aberto na SME
----
 
 Como um governo pode atuar para garantir o bem comum de todos? Na SME, acreditamos que um dos meios para isso seja garantir transparência e prestação de contas e constante relação entre governo e sociedade para o desenvolvimento e implementação de políticas públicas. 
 
@@ -13,7 +12,6 @@ Com isso, pretendemos:
 O [Ateliê do Software](http://forum.govit.prefeitura.sp.gov.br/uploads/default/original/1X/c88a4715eb3f9fc3ceb882c1f6afe9e308805a17.pdf) é uma das ferramentas para operacionalização. Baseado em um modelo de contratação inspirado pelos movimentos ágil e de Software Craftsmanship, trabalhamos com equipes multidisciplinares para o desenvolvimento de produtos que beneficiam toda a comunidade escolar (técnicos da SME e DREs, gestores, professores, alunos e famílias) e concretizam os objetivos da Estratégia de Transformação Digital e Governo Aberto “Pátio Digital”.
 
 # Time de Design de Serviços
----
 
 Bem-vindo ao repositório do time de Design de Serviços do Ateliê do Software! Nosso papel principal é usar metodologias de Design para apoiar as fases de definição das demandas e descoberta dos projetos.
 
@@ -26,18 +24,15 @@ Estamos divididos em 3 frentes de atuação:
  **- Cultura de Inovação:** pesquisa e fomento de novas referências e tendências de inovação em Governo.
 
 # Ferramentas principais
----
 
 | Ferramenta               | Objetivos |
 |----------------------|-----------|
-| [Repertório de Atividades](docs/repertorio-de-estimativas-de-UST.xlsx)| Pesquisa sobre modelos de identificação de demandas e descoberta de projetos e modelos de roadmap de trabalho da célula. |
-| [Histórico Pátio Digital](https://github.com/prefeiturasp/SME-DesignServicos/tree/master/docs/Pa%CC%81tio%20Digital)| Documentos com o histórico de trabalho do Pátio Digital    |
-| [Metodologia de trabalho](https://whimsical.com/PbwvwxkAWfAFgYVk8duAtq)| Pesquisa sobre modelos de identificação de demandas e descoberta de projetos e modelos de roadmap de trabalho da célula. |
-| [Treinamento na Metodologia de Trabalho](https://whimsical.com/uivw4HubZN9dLyZinX36x@VsSo8s35Uhhjbx5T8MgNrZ)| Realização de treinamento com equipe. [É possível assistir gravação aqui.](https://smeprefeituraspgov.sharepoint.com/:v:/r/sites/amcom/Shared%20Documents/AMCom/Design%20Thinking/1.Cultura-de-inovacao/Forma%C3%A7%C3%A3o%20Nova%20Metodologia%20-%20Agosto20.mp4?csf=1&web=1&e=aZmBwt) |
-| [Possibilidades de testagem remotas](docs/5-jornada-agil/possibilidades-de-testagem-remota.pptx) | Proposta e ferramentas de possibilidades de teste de usabilidade online. |
+| [Repertório de Atividades](docs/repertorio-de-estimativas-de-UST.xlsx)| Definição de horas médias (medidas em USTs) por atividade exercida em Design de Serviços |
+| [Histórico Pátio Digital](https://github.com/prefeiturasp/SME-DesignServicos/tree/master/docs/Pa%CC%81tio%20Digital)| Documentos com o histórico de trabalho do Pátio Digital |
+| [Metodologia de trabalho](https://whimsical.com/formacao-jornada-uivw4HubZN9dLyZinX36x@VsSo8s35V6nDU99XtiNeM5)| Metodologia de trabalho do Design de Serviços na SME |
+| [Possibilidades de testagem remotas](docs/5-jornada-agil/possibilidades-de-testagem-remota.pptx) | Proposta e ferramentas de possibilidades de teste de usabilidade online |
 
-# Descobertas realizadas
----
+# Conteúdo
 
  1. [**Estudos internos**](#estudos-internos)
  2. **Descobertas realizadas**
@@ -60,13 +55,12 @@ Estamos divididos em 3 frentes de atuação:
 - [Sistema de Atibuição Periódica - COPED](#sistema-atribuicao-periodica)
 
 # Estudos Internos
----
 
 - [Introdução sobre educação pública](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/Introduc%CC%A7a%CC%83o%20-%20Educac%CC%A7a%CC%83o%20Pu%CC%81blica.pptx)
 - [Entendendo o Novo Ensino Médio](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/Estudo%20sobre%20Novo%20Ensino%20Me%CC%81dio.pptx) 
 
 # Descobertas realizadas
----
+
 # SGP DIEJA
 
 **Objetivo:** Criar sistema que atenda às especificidades para o público da Educação de Jovens e Adultos Modular (EJA Modular) e Centro Integrado de Educação de Jovens e Adultos (CIEJA).
@@ -79,14 +73,14 @@ Estamos divididos em 3 frentes de atuação:
 
 **Resultados:**
 
-- [Descoberta sobre SGP AEE](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/SGP%20DIEJA%20-%20Entrega%20Final%20(1).pptx)
+- [Descoberta sobre SGP AEE](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/SGP%20DIEJA%20-%20GitHub.pptx)
 - [Protótipo inicial criado em oficina](https://www.figma.com/file/iMnokNeglItXbrpTaPmtDP/EJA-Modular?node-id=0%3A1)
 
 # SGP NAAPA
 
-**Objetivo:** Criar sistema que atenda às especificidades para o Núcleo de Apoio e Acompanhamento para Aprendizagem.
+**Objetivo:** Criar sistema que atenda às especificidades para o Núcleo de Apoio e Acompanhamento para Aprendizagem (NAAPA).
 
-**Contexto:** O núcleo possui um processo de documentação sistematizado e organizado, mas trabalhoso. Com o sistema, pretende-se facilitar o processo e garantir uma melhor visão do histórico dos estudantes e também do histórico de trabalho da equipe NAAPA.
+**Contexto:** O núcleo possui um processo de documentação sistematizado e organizado, mas com preenchimento trabalhoso e em formato Excel. Com o sistema, pretende-se facilitar o processo e garantir uma melhor visão do histórico dos estudantes e também do histórico de trabalho da equipe NAAPA.
 
 **Área demandante:** COPED
 
@@ -94,14 +88,14 @@ Estamos divididos em 3 frentes de atuação:
 
 **Resultados:**
 
-- [Descoberta sobre SGP NAAPA](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/SGP%20NAAPA%20-%20Entrega%20Final%20(2).pptx)
+- [Descoberta sobre SGP NAAPA](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/SGP%20NAAPA%20-%20GitHub.pptx)
 - [Protótipo inicial criado em oficina](https://www.figma.com/file/a0x5RTIM7GE3P3F5vRzWuX/PEDAG%C3%93GICO-SGP-Oficina?node-id=0%3A1)
 
 # Cadastro de Imóveis
 
-**Objetivo:** Criar um sistema para a que a sociedade civil possa cadastrar imóveis a partir dos critérios estabelecidos pela SME. O propósito desse cadastro é encontrar imóveis compatíveis com a necessidade da rede em locais com demanda de creches. 
+**Objetivo:** Criar um sistema para a que a sociedade civil possa cadastrar imóveis a partir dos critérios estabelecidos pela SME. O propósito desse cadastro é encontrar imóveis compatíveis com a necessidade da rede em locais com demanda de CEIs. 
    
-**Contexto:** Uma das atribuições da COGED é cuidar da ampliação de vagas de creche, dentro do plano de metas da Prefeitura. Hoje o principal caminho para ampliação é através da parceria com organizações sociais (OS). A OS interessada apresenta para a DRE uma carta de interesse indicando um imóvel onde poderia operar o serviço de creche. A DRE faz uma vistoria do imóvel indicado, avalia se tem demanda na região e depois comunica a resposta para a OS. É tudo feito manualmente por carta impressa e planilhas. O sistema deve trazer automação, segurança e agilidade no processo.
+**Contexto:** Uma das atribuições da COGED é cuidar da ampliação de vagas de creche, dentro do plano de metas da Prefeitura. Hoje, o principal caminho para ampliação é através da parceria com organizações sociais (OS). A OS interessada apresenta para a DRE uma carta de interesse indicando um imóvel onde poderia operar o serviço de creche. A DRE faz uma vistoria do imóvel indicado, avalia se tem demanda na região e depois comunica a resposta para a OS. É tudo feito manualmente por carta impressa e planilhas. O sistema deve trazer automação, segurança e agilidade no processo.
 
 **Área demandante:** COGED
 
@@ -109,13 +103,14 @@ Estamos divididos em 3 frentes de atuação:
 
 **Resultados:**
 
-- [Descoberta sobre Cadastro de Imóveis V2](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/Cadastro%20de%20Imo%CC%81veis%20-%20Entrega%20final%20(1).pptx)
+- [Descoberta sobre Cadastro de Imóveis V2](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/Cadastro%20de%20Imo%CC%81veis%20-%20GitHub.pptx)
+- [Protótipo inicial criado em oficina](https://www.figma.com/file/ceLG5tRTxpTbDep41JVqn9/Oficina-Im%C3%B3veis?node-id=0%3A1)
 
 **GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-Imoveis/blob/master/README.md)
 
 # SGP Novo Ensino Médio
 
-**Objetivo:** Criar sistema adaptado às normativas do Novo Ensino Médio
+**Objetivo:** Criar sistema adaptado às normativas do Novo Ensino Médio, atualizadas pela [Lei nº 13.415/2017](http://novoensinomedio.mec.gov.br/#!/marco-legal).
 
 **Contexto:** Com a Lei nº 13.415/2017, o Ensino Médio terá diversas adaptações em sua estrutura, tornando necessário o uso de um sistema de gestão pedagógica do percurso de desenvolvimento dos estudantes.
 
@@ -125,22 +120,26 @@ Estamos divididos em 3 frentes de atuação:
 
 **Resultados:**
 
-- [Descoberta sobre SGP Novo EM](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/SGP%20Novo%20EM%20-%20Entrega%20Final%20(1).pptx)
+- [Descoberta sobre SGP Novo EM](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/SGP%20Novo%20EM%20-%20GitHub.pptx)
 - [Protótipo inicial criado em oficina](https://www.figma.com/file/tWCGz6VLMlTB3HQWrgcEcP/NovoEM?node-id=0%3A1)
 
 # Logística/Abastecimento
 
-**Objetivo:** realizar descoberta macro para mapear a possibilidade de substituição completa do sistema PAPA e melhorias em todo o processo realizado por DILOG e DINUTRE para UEs Diretas e Mistas.
+**Objetivo:** Realizar descoberta macro para mapear a possibilidade de substituição completa do sistema PAPA e melhorias em todo o processo realizado por DILOG e DINUTRE para UEs Diretas e Mistas.
    
-**Contexto:** O sistema atual demanda uma série de adaptações no fluxo de trabalho das equipes, além de grande trabalho de checagem para que não haja erros. Outro desafio é o grande volume de trabalhos simultâneos e de equipes diferentes interagindo entre si, tornando o trabalho dos servidores mais desafiador. 
+**Contexto:** O sistema atual demanda uma série de adaptações no fluxo de trabalho das equipes, além de grande trabalho de checagem para que não haja erros gerados pelo próprio sistema. Outro desafio é o grande volume de trabalhos simultâneos e de equipes diferentes interagindo entre si, tornando o trabalho dos servidores mais desafiador. 
 
 **Área demandante:** CODAE
 
-**Período do projeto:** setembro/20 - atual
+**Período do projeto:** setembro/20 - janeiro/21
+
+**Resultados:**
+
+- [Protótipo inicial criado em oficina](https://www.figma.com/proto/8KMHVGkLN4U3cqOIqobuls/LOGISTICA-Sprint-04-23-12-07-01?node-id=2%3A28&scaling=min-zoom)
 
 # SGP Atendimento Educacional Especializado (AEE)
 
-**Objetivo:** Criar sistema que atenda às especificidades para o público do Atendimento Educacional Especializado que garanta bom registro e acompanhamento dos alunos da AEE da rede municipal.
+**Objetivo:** Criar sistema que atenda às especificidades para o público do Atendimento Educacional Especializado e que garanta bom registro e acompanhamento dos alunos da AEE da rede municipal.
 
 **Contexto:** A expectativa da equipe era dar visibilidade aos registros dos serviços e apoios, tornando essas informações mais acessíveis e mais qualificadas.
 
@@ -150,12 +149,13 @@ Estamos divididos em 3 frentes de atuação:
 
 **Resultados:**
 
-- [Descoberta sobre SGP AEE](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/SGP%20AEE%20-%20Entrega%20final.pptx)
+- [Descoberta sobre SGP AEE](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/SGP%20AEE%20-%20GitHub.pptx)
+- [Resultados da escuta quantitativa](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/Ana%CC%81lise%20form%20AEE.pdf)
 - [Protótipo inicial criado em oficina](https://www.figma.com/file/cEHWcuIDIQnKylVQLf5Ehj/Oficina-SGP-AEE?node-id=0%3A1)
 
 # SGP Infantil
 
-**Objetivo:** Criar sistema que atenda às especificidades da Educação Infantil, com possibilidade de registro de frequência e modelos de cadastro de trabalho.
+**Objetivo:** Criar sistema que atenda às especificidades da Educação Infantil, com possibilidade de registro de frequência e estrutura para cadastro facilitado de trabalho.
 
 **Contexto:** Com o SGP Ensino Fundamental Fundamental avançado, é o momento de começar a levar o sistema para outros segmentos da rede.
 
@@ -165,11 +165,11 @@ Estamos divididos em 3 frentes de atuação:
 
 **Resultados:**
 
-- [Descoberta sobre SGP Infantil](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/SGP%20Infantil%20-%20Entrega%20final%20(1).pptx)
+- [Descoberta sobre SGP Infantil](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/SGP%20Infantil%20-%20GitHub.pptx)
 
 # Portal Material Escolar
 
-**Objetivo:** Criar um novo portal, com base no Portal do Uniforme, para gestão de fornecedores de material escolar para o kit aluno. Haverá disponibilização de serviço de busca aos responsáveis dos alunos dos locais para compra presencial/online do material através de um aplicativo. O portal também possibilitará o cadastro de fornecedores com ponto físico em São Paulo.
+**Objetivo:** Criar um novo portal, com base no Portal do Uniforme, para gestão de fornecedores de material escolar para o kit dos estudantes. Haverá disponibilização de serviço de busca aos familiares e responsáveis dos estudantes dos locais para compra presencial/online do material através de um aplicativo. O portal também possibilitará o cadastro de fornecedores que tenham ponto de vendas físico localizado em São Paulo.
 
 **Contexto:** Plataforma disponível ainda em 2020 para disponibilização da verba para família de estudantes de EMEIs à EJA (CEI e DREs Guaianases e Ipiranga já realizaram). Com urgência na demanda e mudanças de escopo durante as sprints, os fluxos e roadmap inicial não foram aplicados.
 
