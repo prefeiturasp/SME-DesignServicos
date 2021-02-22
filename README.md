@@ -55,13 +55,13 @@ Estamos divididos em 3 frentes de atuação:
 - [SAFI - COAD](#SAFI)
 - [Escola Aberta - COTAC e ASCOM](#Escola-Aberta)
 
-# Estudos Internos
+# 1. Estudos Internos
 
 - [Introdução sobre educação pública](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/1-cultura-de-inovacao/Introduc%CC%A7a%CC%83o%20-%20Educac%CC%A7a%CC%83o%20Pu%CC%81blica%20-%20GitHub.pptx)
 - [Entendendo o Novo Ensino Médio](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/1-cultura-de-inovacao/Estudo%20sobre%20Novo%20Ensino%20Me%CC%81dio%20-%20GitHub.pptx) 
 - [Histórico de projetos de tecnologia na SME](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/1-cultura-de-inovacao/Historico%20Atelie%CC%82%20-%20GitHub.pptx)
 
-# Descobertas realizadas
+# 2. Descobertas realizadas
 
 # SGP DIEJA
 
