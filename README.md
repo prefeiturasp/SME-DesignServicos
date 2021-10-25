@@ -63,6 +63,21 @@ Estamos divididos em 3 frentes de atuação:
 
 # 2. Descobertas realizadas
 
+# SGP - Adequação às Normativas
+
+**Objetivo:** Era preciso realizar entrevistas e leituras de normas para que as o Novo SGP possa atender as normativas e documentação pedagógica existente.
+
+**Contexto:** Foi solicitado um mapeamento para identificar se algum ponto do produto poderia ser aperfeiçoado e estar mais alinhado com as normativas.
+
+**Área demandante:** COPED
+
+**Período do projeto:** março/21 - maio/21
+
+**Resultados:**
+
+- [Apresentação com sistematização de melhorias](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/COPED/SGP%20-%20Melhoria%20conti%CC%81nua%20POs.pptx?d=w9d3449d9a3d5425f9665f5ddfb7c3b56&csf=1&web=1&e=VKh8FX)
+- [Apresentação com sistematização de governança](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/COPED/SGP%20-%20Governanc%CC%A7a.pptx?d=w4b00689ffd574dbead9d8503ae8317f5&csf=1&web=1&e=9pJxZ6)
+
 # SGP DIEJA
 
 **Objetivo:** Criar sistema que atenda às especificidades para o público da Educação de Jovens e Adultos Modular (EJA Modular) e Centro Integrado de Educação de Jovens e Adultos (CIEJA).
@@ -122,6 +137,7 @@ Estamos divididos em 3 frentes de atuação:
 
 - [Descoberta sobre Cadastro de Imóveis V2](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/Cadastro%20de%20Imo%CC%81veis%20-%20GitHub.pptx)
 - [Protótipo inicial criado em oficina](https://www.figma.com/file/ceLG5tRTxpTbDep41JVqn9/Oficina-Im%C3%B3veis?node-id=0%3A1)
+- [Proposta de indicadores de sucesso](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/COGED/Cadastro%20de%20Im%C3%B3veis%20V2/Cadastro%20de%20Imo%CC%81veis%20-%20Indicadores.pptx?d=w14b731ffdd614ef6bb6a328ed6f9a45b&csf=1&web=1&e=zeF4Ea)
 
 **GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-Imoveis/blob/master/README.md)
 
@@ -156,6 +172,9 @@ Estamos divididos em 3 frentes de atuação:
 - [Apresentação Executiva](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/CODAE/Abastecimento-Log%C3%ADstica/Logistica%20-%20Reunia%CC%83o%20de%20priorizac%CC%A7a%CC%83o.pptx?d=w0d816185b514458cbf5ebdaf7cb9040d&csf=1&web=1&e=IWN8dm)
 - [Painel com fluxo macro de todo o processo](https://whimsical.com/entrega-final-Pp9z6yMcaWaitdK9UACAYM)
 - [Painel com resumo/roadmap macro](https://whimsical.com/roadmap-macro-WXMHyJjhoxy7CgvwypErU1)
+- [Apresentação sobre descoberta na área de Cadastros e Gestão de Contratos](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/CODAE/Abastecimento-Log%C3%ADstica/Descoberta%20-%20Cadastros/Logistica%20-%20Cadastros%20Oficial%20-%20V2.pptx?d=wbe2ccf893c6548f28523519c5a907282&csf=1&web=1&e=hbRflT)
+ e [Protótipos do Módulo de Cadastro](https://www.figma.com/file/boLvLynn4sackAl3JkULP7/%5BLOGISTICA%5D-Descoberta?node-id=456%3A0)
+ - [Apresentação Entrega de Alimentos](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/CODAE/Abastecimento-Log%C3%ADstica/Logi%CC%81stica%20-%20Entrega%20de%20Alimentos%20-%20Etapa%202%20(3).pptx?d=w80302c406872429b8950a5f3eff423b7&csf=1&web=1&e=HgLP7Q)
 
 # SGP Atendimento Educacional Especializado (AEE)
 
@@ -295,8 +314,9 @@ A programação dos CEUs foi desenvolvida dentro do próprio site institucional 
 - [Protótipo da área voltada para SME](https://www.figma.com/file/SYtQyuL7a1X26Wlh8AwV3X/Oficina-PTRF-SME)
 - [Entendimento do cadastro de novas escolas da rede no sistema](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/COPLAN/Fun%C3%A7%C3%B5es%20SME/PTRF%20-%20Novas%20Escolas.pptx?) e [Protótipo inicial](https://www.figma.com/file/islSu0MJucJOXnjeWqSWUi/PTRF-Novas-Escolas?node-id=1%3A14)
 - [Oficina de planejamento de 2021.1](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/COPLAN/PTRF%20-%20Planejamento%202021.1.pptx?d=wad090e72a3ef497c909131a1eeac2f2b&csf=1&web=1&e=X8xAE0)
-- [Fluxo do serviço e mapa de navegação macro do sistema](https://whimsical.com/fluxos-FfG3HFDSfJTSqGZ9JSsdQA@3CRerdhrAw5uZ4FihrrQPEBZ)
+- [Fluxo do serviço e mapa de navegação macro do sistema](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/COPLAN/PTRF%20-%20Fluxo.pptx?d=wc6653778c2754c53a8fb4c6d0b7f14c3&csf=1&web=1&e=BiWecK)
 - [Painel com perfis e permissionamentos](https://whimsical.com/perfis-e-permissionamento-QvqTWarVpf2BcYnWfnEfA3@7YNFXnKbYngiRBANpr9qA)
+- [Análise dos relatórios da DRE pela SME e devolução para acertos](https://www.figma.com/file/uACf7XG4wb5sMjkO4lzh59/PTRF-Relat%C3%B3rios-SME?node-id=0%3A1)
 
 **GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-PTRF/blob/master/README.md)
 
@@ -324,7 +344,7 @@ A programação dos CEUs foi desenvolvida dentro do próprio site institucional 
 
 **GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-Portal-Institucional/blob/master/README.md)
 
-# SIGPAE
+# SIGPAE Terceirizadas
 
 **Objetivo:** Garantir que todo o processo de gestão de alimentação de escolas terceirizadas seja realizado via sistema.
 
@@ -345,7 +365,11 @@ A programação dos CEUs foi desenvolvida dentro do próprio site institucional 
 **Resultados:**
 
 - [Oficina de planejamento de 2021.1](https://whimsical.com/roadmap-1-2021-SeDTfDqvT95DLqKmQ9bP9F)
-- [Apresentação Dieta Especial] (https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/CODAE/SIGPAE/Dieta%20Especial/SIGPAE%20-%20Dieta%20Especial.pptx?d=w0b57d9fc3a634eafb159b6af5de9b577&csf=1&web=1&e=KqgSDl)
+- [Apresentação Módulo Dieta Especial] (https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/CODAE/SIGPAE/Dieta%20Especial/SIGPAE%20-%20Dieta%20Especial.pptx?d=wd478a57388b54d089435029431345487&csf=1&web=1&e=qrh6g) e [protóripos do módulo](https://www.figma.com/file/JP5fnzZEIQMcxHoq1vXNSc/?node-id=11%3A37)
+- [Apresentação Módulo P&D](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/CODAE/SIGPAE/P%26D/SIGPAE%20-%20PD.pptx?d=w246f8bacfef1437db697496dc416c83e&csf=1&web=1&e=riuA7q) e [protótipos do módulo](https://www.figma.com/file/JP5fnzZEIQMcxHoq1vXNSc/?node-id=16%3A53)
+- [Excel com síntese do mapeamento de notificações e mensageria] (https://smeprefeituraspgov.sharepoint.com/:x:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/CODAE/SIGPAE/Notificac%CC%A7o%CC%83es%20SIGPAE.xlsx?d=wb142498626114a58a7824ab7dc38af54&csf=1&web=1&e=zxPiUY)
+- [Fluxo macro e indicação de melhorias na área de Gestão de Terceirizadas](https://whimsical.com/gestao-de-terceirizadas-CeKPNnHiHRYHrcswvQf2nT)
+- [Fluxo de Dieta Especial](https://whimsical.com/fluxo-dieta-especial-EfQCrM1LwkczcW5LRTwHvT@7YNFXnKbYjqdJLB4DKBEs)
 
 # SAFI
 
