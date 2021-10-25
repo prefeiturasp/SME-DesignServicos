@@ -78,6 +78,21 @@ Estamos divididos em 3 frentes de atuação:
 - [Descoberta sobre SGP AEE](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/SGP%20DIEJA%20-%20GitHub.pptx)
 - [Protótipo inicial criado em oficina](https://www.figma.com/file/iMnokNeglItXbrpTaPmtDP/EJA-Modular?node-id=0%3A1)
 
+# SGP DIEJA
+
+**Objetivo:** Criar sistema que atenda às especificidades para o público da Educação de Jovens e Adultos Modular (EJA Modular) e Centro Integrado de Educação de Jovens e Adultos (CIEJA).
+
+**Contexto:** As documentações de EJA Modular e CIEJA são realizadas em planilhas Excel e documentos impressos. Com o sistema, espera-se maior segurança e qualificação dos registros, além da automação de algumas etapas de trabalho.
+
+**Área demandante:** COPED
+
+**Período do projeto:** novembro/20 - dezembro/20
+
+**Resultados:**
+
+- [Descoberta sobre SGP AEE](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/SGP%20DIEJA%20-%20GitHub.pptx)
+- [Protótipo inicial criado em oficina](https://www.figma.com/file/iMnokNeglItXbrpTaPmtDP/EJA-Modular?node-id=0%3A1)
+
 # SGP NAAPA
 
 **Objetivo:** Criar sistema que atenda às especificidades para o Núcleo de Apoio e Acompanhamento para Aprendizagem (NAAPA).
@@ -138,6 +153,9 @@ Estamos divididos em 3 frentes de atuação:
 **Resultados:**
 
 - [Protótipo inicial criado em oficina](https://www.figma.com/proto/8KMHVGkLN4U3cqOIqobuls/LOGISTICA-Sprint-04-23-12-07-01?node-id=2%3A28&scaling=min-zoom)
+- [Apresentação Executiva](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/CODAE/Abastecimento-Log%C3%ADstica/Logistica%20-%20Reunia%CC%83o%20de%20priorizac%CC%A7a%CC%83o.pptx?d=w0d816185b514458cbf5ebdaf7cb9040d&csf=1&web=1&e=IWN8dm)
+- [Painel com fluxo macro de todo o processo](https://whimsical.com/entrega-final-Pp9z6yMcaWaitdK9UACAYM)
+- [Painel com resumo/roadmap macro](https://whimsical.com/roadmap-macro-WXMHyJjhoxy7CgvwypErU1)
 
 # SGP Atendimento Educacional Especializado (AEE)
 
@@ -275,6 +293,10 @@ A programação dos CEUs foi desenvolvida dentro do próprio site institucional 
 - [Protótipo da área voltada para DREs](https://www.figma.com/file/YdrebyDf5k2njIdoQoTDMA/Oficina-PTRF-DREs)
 - [Resultados do teste de usabilidade do protótipo da área voltada para DREs](https://whimsical.com/ASnYoCoGY5WRcoS1zgGde7@3CRerdhrAmsYm4L1wHWoXunu)
 - [Protótipo da área voltada para SME](https://www.figma.com/file/SYtQyuL7a1X26Wlh8AwV3X/Oficina-PTRF-SME)
+- [Entendimento do cadastro de novas escolas da rede no sistema](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/COPLAN/Fun%C3%A7%C3%B5es%20SME/PTRF%20-%20Novas%20Escolas.pptx?) e [Protótipo inicial](https://www.figma.com/file/islSu0MJucJOXnjeWqSWUi/PTRF-Novas-Escolas?node-id=1%3A14)
+- [Oficina de planejamento de 2021.1](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/COPLAN/PTRF%20-%20Planejamento%202021.1.pptx?d=wad090e72a3ef497c909131a1eeac2f2b&csf=1&web=1&e=X8xAE0)
+- [Fluxo do serviço e mapa de navegação macro do sistema](https://whimsical.com/fluxos-FfG3HFDSfJTSqGZ9JSsdQA@3CRerdhrAw5uZ4FihrrQPEBZ)
+- [Painel com perfis e permissionamentos](https://whimsical.com/perfis-e-permissionamento-QvqTWarVpf2BcYnWfnEfA3@7YNFXnKbYngiRBANpr9qA)
 
 **GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-PTRF/blob/master/README.md)
 
@@ -319,6 +341,11 @@ A programação dos CEUs foi desenvolvida dentro do próprio site institucional 
 - [Descoberta sobre Dieta Especial](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/SIGPAE%20-%20Dieta%20Especial%20-%20Github.pptx)
 
 **GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-Terceirizadas/blob/master/README.md)
+
+**Resultados:**
+
+- [Oficina de planejamento de 2021.1](https://whimsical.com/roadmap-1-2021-SeDTfDqvT95DLqKmQ9bP9F)
+- [Apresentação Dieta Especial] (https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/CODAE/SIGPAE/Dieta%20Especial/SIGPAE%20-%20Dieta%20Especial.pptx?d=w0b57d9fc3a634eafb159b6af5de9b577&csf=1&web=1&e=KqgSDl)
 
 # SAFI
 
