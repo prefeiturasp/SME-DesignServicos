@@ -37,6 +37,8 @@ Estamos divididos em 3 frentes de atuação:
  1. [**Estudos internos**](#estudos-internos)
  2. **Descobertas realizadas**
 
+- [SERAp](#SERAp)
+- [SGP – Adequação às Normativas](#SGP-Adequacao-as-normativas)
 - [SGP DIEJA - COPED](#SGP-DIEJA)
 - [SGP NAAPA - COPED](#SGP-NAAPA)
 - [Cadastro de Imóveis - COGED](#Cadastro-de-imóveis)
@@ -63,6 +65,23 @@ Estamos divididos em 3 frentes de atuação:
 
 # 2. Descobertas realizadas
 
+# SERAP
+
+**Objetivo:** Criar um módulo para estudantes poderem realizar as provas pelos computadores ou tablets.
+
+**Contexto:** Existe um projeto para eliminação da prova em papel. A nova funcionalidade permitirá primeiramente que a Prova São Paulo seja realizada em formato digital
+
+**Área demandante:** COPED
+
+**Período do projeto:** abril/21 - junho/21
+
+**Resultados:**
+
+- [Apresentação com sistematização da descoberta](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/COPED/SERAp/COPED%20-%20SERAp.pptx?d=wd6d5c3519f49463084b53687463c277d&csf=1&web=1&e=8FftHM)
+- [Protótipo plataforma de aplicação de prova (navegável)](https://www.figma.com/proto/NdcngMBRFdFfXQB5K6P3cB/SERAp?page-id=0%3A1&node-id=65%3A2624&scaling=min-zoom)
+- [Protótipo de plataforma de aplicação de prova]](https://www.figma.com/file/NdcngMBRFdFfXQB5K6P3cB/SERAp?node-id=0%3A1)
+- [Protótipo do módulo de criação de itens no SERAp](https://www.figma.com/file/NdcngMBRFdFfXQB5K6P3cB/SERAp?node-id=18%3A1914)
+
 # SGP - Adequação às Normativas
 
 **Objetivo:** Era preciso realizar entrevistas e leituras de normas para que as o Novo SGP possa atender as normativas e documentação pedagógica existente.
@@ -77,6 +96,7 @@ Estamos divididos em 3 frentes de atuação:
 
 - [Apresentação com sistematização de melhorias](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/COPED/SGP%20-%20Melhoria%20conti%CC%81nua%20POs.pptx?d=w9d3449d9a3d5425f9665f5ddfb7c3b56&csf=1&web=1&e=VKh8FX)
 - [Apresentação com sistematização de governança](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/COPED/SGP%20-%20Governanc%CC%A7a.pptx?d=w4b00689ffd574dbead9d8503ae8317f5&csf=1&web=1&e=9pJxZ6)
+- [Apresentação com sistematização da descoberta](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/COPED/SGP%20-%20Lista%CC%83o.pptx?d=w4173b260042942bf97e482d3d1904bc1&csf=1&web=1&e=D8NPvf)
 
 # SGP DIEJA
 
@@ -174,7 +194,7 @@ Estamos divididos em 3 frentes de atuação:
 - [Painel com resumo/roadmap macro](https://whimsical.com/roadmap-macro-WXMHyJjhoxy7CgvwypErU1)
 - [Apresentação sobre descoberta na área de Cadastros e Gestão de Contratos](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/CODAE/Abastecimento-Log%C3%ADstica/Descoberta%20-%20Cadastros/Logistica%20-%20Cadastros%20Oficial%20-%20V2.pptx?d=wbe2ccf893c6548f28523519c5a907282&csf=1&web=1&e=hbRflT)
  e [Protótipos do Módulo de Cadastro](https://www.figma.com/file/boLvLynn4sackAl3JkULP7/%5BLOGISTICA%5D-Descoberta?node-id=456%3A0)
- - [Apresentação Entrega de Alimentos](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/CODAE/Abastecimento-Log%C3%ADstica/Logi%CC%81stica%20-%20Entrega%20de%20Alimentos%20-%20Etapa%202%20(3).pptx?d=w80302c406872429b8950a5f3eff423b7&csf=1&web=1&e=HgLP7Q)
+ - [Apresentação Entrega de Alimentos](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/CODAE/Abastecimento-Log%C3%ADstica/Logi%CC%81stica%20-%20Entrega%20de%20Alimentos%20-%20Etapa%202.pptx?d=w80302c406872429b8950a5f3eff423b7&csf=1&web=1&e=SpGXkw)
 
 # SGP Atendimento Educacional Especializado (AEE)
 
@@ -369,7 +389,9 @@ A programação dos CEUs foi desenvolvida dentro do próprio site institucional 
 - [Apresentação Módulo P&D](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/CODAE/SIGPAE/P%26D/SIGPAE%20-%20PD.pptx?d=w246f8bacfef1437db697496dc416c83e&csf=1&web=1&e=riuA7q) e [protótipos do módulo](https://www.figma.com/file/JP5fnzZEIQMcxHoq1vXNSc/?node-id=16%3A53)
 - [Excel com síntese do mapeamento de notificações e mensageria] (https://smeprefeituraspgov.sharepoint.com/:x:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/CODAE/SIGPAE/Notificac%CC%A7o%CC%83es%20SIGPAE.xlsx?d=wb142498626114a58a7824ab7dc38af54&csf=1&web=1&e=zxPiUY)
 - [Fluxo macro e indicação de melhorias na área de Gestão de Terceirizadas](https://whimsical.com/gestao-de-terceirizadas-CeKPNnHiHRYHrcswvQf2nT)
-- [Fluxo de Dieta Especial](https://whimsical.com/fluxo-dieta-especial-EfQCrM1LwkczcW5LRTwHvT@7YNFXnKbYjqdJLB4DKBEs)
+- [Fluxo do Módulo Dieta Especial](https://whimsical.com/fluxo-dieta-especial-EfQCrM1LwkczcW5LRTwHvT@7YNFXnKbYjqdJLB4DKBEs)
+- [Fluxo do Módulo Gestão de Terceirizadas/Alimentação](https://whimsical.com/fluxo-gestao-da-alimentacao-E7yUF22i6KfUjsWcYeeuQC@7YNFXnKbYmy4U5LC69LL9)
+- [Protótipo do Painel de Notificação](https://www.figma.com/file/xFuWICzDe2pYvlfHQ8sP2P/Descoberta-Medi%C3%A7%C3%A3o-Inicial-e-Notifica%C3%A7%C3%B5es-Supervisor?node-id=5%3A97)
 
 # SAFI
 
