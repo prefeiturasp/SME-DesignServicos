@@ -37,6 +37,7 @@ Estamos divididos em 3 frentes de atuação:
  1. [**Estudos internos**](#estudos-internos)
  2. **Descobertas realizadas**
 
+- [COTIC](#COTIC]
 - [SERAp](#SERAp)
 - [SGP – Adequação às Normativas](#SGP-Adequacao-as-normativas)
 - [SGP DIEJA - COPED](#SGP-DIEJA)
@@ -62,8 +63,37 @@ Estamos divididos em 3 frentes de atuação:
 - [Introdução sobre educação pública](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/1-cultura-de-inovacao/Introduc%CC%A7a%CC%83o%20-%20Educac%CC%A7a%CC%83o%20Pu%CC%81blica%20-%20GitHub.pptx)
 - [Entendendo o Novo Ensino Médio](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/1-cultura-de-inovacao/Estudo%20sobre%20Novo%20Ensino%20Me%CC%81dio%20-%20GitHub.pptx) 
 - [Histórico de projetos de tecnologia na SME](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/1-cultura-de-inovacao/Historico%20Atelie%CC%82%20-%20GitHub.pptx)
+- [Levantamento de entrevistas e oficinas 2021](https://docs.google.com/spreadsheets/d/19tVBwAF8OzQBlSgd108JjiyMVSjIQNc9JzuQ5_eqrBI/edit?usp=sharing)
 
 # 2. Descobertas realizadas
+
+# COTIC
+
+**Objetivo:** 
+1. Mapear possibilidades de melhorias no EOL
+2. Criação da primeira versão do plano de contingência da LGPD
+3. Apoio na construção do ambiente de atendimento do CITSmart para SIGPAE
+
+**Contexto:** 
+1. Com a renovação do contrato com a PRODAM, DIE solicitou levantamento de melhorias, a partir da realização de 40 entrevistas com diversos servidores da rede
+2. Apoio para criação do plano para que a SME estar alinhada com os norteadores do LGPD
+3. Identificou-se que era necessário criar um ambiente exclusivo para o atendimento de chamados e definiu-se que SIGPAE seria utilizado como protótipo
+
+**Área demandante:** COTIC
+
+**Período do projeto:** 
+
+1. fevereiro/21-agosto/21
+2. junho/21-setembro/21
+3. julho/21-novembro/21
+
+**Resultados:**
+
+1. [EOL - Apresentação com resultados do mapeamento](https://smeprefeituraspgov.sharepoint.com/:b:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/COTIC/DIE%20-%20Escuta%20EOL%20-%20Entrega%20Final.pdf?csf=1&web=1&e=8ALZOm)
+1. [EOL - Mapeamento ilustrado](https://whimsical.com/oficina-3KnL6L7v9JimcMK3EjjSnr)
+2. [LGPD - Apresentação Executiva Resumida](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/LGPD/LGPD%20-%20Apresentac%CC%A7ao%20Executiva%20Resumida.pptx?d=wa21938d81e98485eb2cd59fa6447c282&csf=1&web=1&e=usMHbI)
+2. [LGPD - Excel com consolidado de riscos e planos de ação](https://smeprefeituraspgov.sharepoint.com/:x:/r/sites/amcom/Shared%20Documents/AMCom/LGPD/Plano%20de%20Conformidade%20LGPD.xlsx?d=w8e5eab0d79694650870c2182ad7cc8ff&csf=1&web=1&e=jiNr1L)
+3. [Suporte aos Sistemas - Fluxo](https://whimsical.com/comunidade-de-pratica-help-desk-X3YV8kWVxEjJfKMhNkVdrn@7YNFXnKbZAKnpHCPuUEYm)
 
 # SERAp
 
@@ -152,8 +182,8 @@ Estamos divididos em 3 frentes de atuação:
 
 - [SGP - Descoberta sobre SGP NAAPA](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/SGP%20NAAPA%20-%20GitHub.pptx)
 - [SGP - Protótipo inicial criado em oficina](https://www.figma.com/file/a0x5RTIM7GE3P3F5vRzWuX/PEDAG%C3%93GICO-SGP-Oficina?node-id=0%3A1)
-- [Turma do NAAPA - Apresentação com síntese da descoberta](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/COPED/Institucional%20NAAPA/NAAPA%20-%20Portal%20Turma%20do%20NAAPA.pptx?d=wbeb0a805b83941698f74f743fd3c758c&csf=1&web=1&e=xiAgbZ)
-- [Turma do NAAPA - Protótipo](https://www.figma.com/file/KCyLxu7yQXONAtPTwLYg2p/Portal-NAAPA---JULHO-2021?node-id=16%3A2)
+- [Turma do NAAPA - Apresentação com síntese da descoberta](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/COPED/SGP%20NAAPA/SGP%20NAAPA%20-%20Entrega%20Final.pptx?d=w7615fb344391464db9ceaa0358acfd89&csf=1&web=1&e=cxfqjX)
+- [Turma do NAAPA - Protótipo](https://www.figma.com/file/a0x5RTIM7GE3P3F5vRzWuX/PEDAG%C3%93GICO-SGP-Oficina?node-id=5392%3A410)
 
 # Cadastro de Imóveis
 
@@ -351,6 +381,8 @@ A programação dos CEUs foi desenvolvida dentro do próprio site institucional 
 - [Painel com perfis e permissionamentos](https://whimsical.com/perfis-e-permissionamento-QvqTWarVpf2BcYnWfnEfA3@7YNFXnKbYngiRBANpr9qA)
 - [Análise dos relatórios da DRE pela SME e devolução para acertos](https://www.figma.com/file/uACf7XG4wb5sMjkO4lzh59/PTRF-Relat%C3%B3rios-SME?node-id=0%3A1)
 - [Dashboard para SME qualificar dados das PCs](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/COPLAN/Fun%C3%A7%C3%B5es%20SME/Painel%20SME.pptx?d=w6a9193fcd8434cb7b236e0659c3037ce&csf=1&web=1&e=UGUghg)
+- [Regras para Gestão de Perfil](https://smeprefeituraspgov.sharepoint.com/:w:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/COPLAN/Gesta%CC%83o%20de%20Perfis%20PTRF.docx?d=w0ca590c53b4b43f88bc171fc47aebd2c&csf=1&web=1&e=o6D5Co)
+- [Desativação de Associação](https://www.figma.com/file/LdoHSb8f2eNVy77iyOr5x9/PTRF-Desativação-de-Associação?node-id=0%3A1)
 
 **GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-PTRF/blob/master/README.md)
 
