@@ -65,7 +65,7 @@ Estamos divididos em 3 frentes de atuação:
 
 # 2. Descobertas realizadas
 
-# SERAP
+# SERAp
 
 **Objetivo:** Criar um módulo para estudantes poderem realizar as provas pelos computadores ou tablets.
 
@@ -82,7 +82,7 @@ Estamos divididos em 3 frentes de atuação:
 - [Protótipo de plataforma de aplicação de prova]](https://www.figma.com/file/NdcngMBRFdFfXQB5K6P3cB/SERAp?node-id=0%3A1)
 - [Protótipo do módulo de criação de itens no SERAp](https://www.figma.com/file/NdcngMBRFdFfXQB5K6P3cB/SERAp?node-id=18%3A1914)
 
-# SGP - Adequação às Normativas
+# SGP - Adequação às Normativas e melhorias contínuas
 
 **Objetivo:** Era preciso realizar entrevistas e leituras de normas para que as o Novo SGP possa atender as normativas e documentação pedagógica existente.
 
@@ -97,6 +97,7 @@ Estamos divididos em 3 frentes de atuação:
 - [Apresentação com sistematização de melhorias](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/COPED/SGP%20-%20Melhoria%20conti%CC%81nua%20POs.pptx?d=w9d3449d9a3d5425f9665f5ddfb7c3b56&csf=1&web=1&e=VKh8FX)
 - [Apresentação com sistematização de governança](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/COPED/SGP%20-%20Governanc%CC%A7a.pptx?d=w4b00689ffd574dbead9d8503ae8317f5&csf=1&web=1&e=9pJxZ6)
 - [Apresentação com sistematização da descoberta](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/COPED/SGP%20-%20Lista%CC%83o.pptx?d=w4173b260042942bf97e482d3d1904bc1&csf=1&web=1&e=D8NPvf)
+- [Protótipo inicial Listão](https://www.figma.com/file/MhWaEFH3ay5xLYM22hkwa7/List%C3%A3o?node-id=10%3A0)
 
 # SGP DIEJA
 
@@ -130,18 +131,29 @@ Estamos divididos em 3 frentes de atuação:
 
 # SGP NAAPA
 
-**Objetivo:** Criar sistema que atenda às especificidades para o Núcleo de Apoio e Acompanhamento para Aprendizagem (NAAPA).
+**Objetivo:** 
 
-**Contexto:** O núcleo possui um processo de documentação sistematizado e organizado, mas com preenchimento trabalhoso e em formato Excel. Com o sistema, pretende-se facilitar o processo e garantir uma melhor visão do histórico dos estudantes e também do histórico de trabalho da equipe NAAPA.
+- Criar sistema que atenda às especificidades para o Núcleo de Apoio e Acompanhamento para Aprendizagem (NAAPA). 
+- Em um segundo momento, COPED também solicitou apoio para a criação do Portal Turma do NAAPA, voltado para o atendimento dos jovens da rede.
+
+**Contexto:** 
+
+- O núcleo possui um processo de documentação sistematizado e organizado, mas com preenchimento trabalhoso e em formato Excel. Com o sistema, pretende-se facilitar o processo e garantir uma melhor visão do histórico dos estudantes e também do histórico de trabalho da equipe NAAPA.
+- O antigo Portal Turma do NAAPA foi interrompido depois do fim de uma parceria da SME com Organização Social. Precisávamos reativá-lo e atualizar a proposta
 
 **Área demandante:** COPED
 
-**Período do projeto:** novembro/20 - dezembro/20
+**Período do projeto:** 
+
+- novembro/20 - dezembro/20
+- julho/21 - julho/21
 
 **Resultados:**
 
-- [Descoberta sobre SGP NAAPA](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/SGP%20NAAPA%20-%20GitHub.pptx)
-- [Protótipo inicial criado em oficina](https://www.figma.com/file/a0x5RTIM7GE3P3F5vRzWuX/PEDAG%C3%93GICO-SGP-Oficina?node-id=0%3A1)
+- [SGP - Descoberta sobre SGP NAAPA](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/SGP%20NAAPA%20-%20GitHub.pptx)
+- [SGP - Protótipo inicial criado em oficina](https://www.figma.com/file/a0x5RTIM7GE3P3F5vRzWuX/PEDAG%C3%93GICO-SGP-Oficina?node-id=0%3A1)
+- [Turma do NAAPA - Apresentação com síntese da descoberta](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/COPED/Institucional%20NAAPA/NAAPA%20-%20Portal%20Turma%20do%20NAAPA.pptx?d=wbeb0a805b83941698f74f743fd3c758c&csf=1&web=1&e=xiAgbZ)
+- [Turma do NAAPA - Protótipo](https://www.figma.com/file/KCyLxu7yQXONAtPTwLYg2p/Portal-NAAPA---JULHO-2021?node-id=16%3A2)
 
 # Cadastro de Imóveis
 
@@ -195,6 +207,7 @@ Estamos divididos em 3 frentes de atuação:
 - [Apresentação sobre descoberta na área de Cadastros e Gestão de Contratos](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/CODAE/Abastecimento-Log%C3%ADstica/Descoberta%20-%20Cadastros/Logistica%20-%20Cadastros%20Oficial%20-%20V2.pptx?d=wbe2ccf893c6548f28523519c5a907282&csf=1&web=1&e=hbRflT)
  e [Protótipos do Módulo de Cadastro](https://www.figma.com/file/boLvLynn4sackAl3JkULP7/%5BLOGISTICA%5D-Descoberta?node-id=456%3A0)
  - [Apresentação Entrega de Alimentos](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/CODAE/Abastecimento-Log%C3%ADstica/Logi%CC%81stica%20-%20Entrega%20de%20Alimentos%20-%20Etapa%202.pptx?d=w80302c406872429b8950a5f3eff423b7&csf=1&web=1&e=SpGXkw)
+ - [Protótipo inicial da tela de Guia de Alimentos FLVO](https://www.figma.com/file/dhJasjaB5IZmg4whmP7fMj/LOGISTICA-Descoberta?node-id=33%3A384)
 
 # SGP Atendimento Educacional Especializado (AEE)
 
@@ -337,6 +350,7 @@ A programação dos CEUs foi desenvolvida dentro do próprio site institucional 
 - [Fluxo do serviço e mapa de navegação macro do sistema](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/COPLAN/PTRF%20-%20Fluxo.pptx?d=wc6653778c2754c53a8fb4c6d0b7f14c3&csf=1&web=1&e=BiWecK)
 - [Painel com perfis e permissionamentos](https://whimsical.com/perfis-e-permissionamento-QvqTWarVpf2BcYnWfnEfA3@7YNFXnKbYngiRBANpr9qA)
 - [Análise dos relatórios da DRE pela SME e devolução para acertos](https://www.figma.com/file/uACf7XG4wb5sMjkO4lzh59/PTRF-Relat%C3%B3rios-SME?node-id=0%3A1)
+- [Dashboard para SME qualificar dados das PCs](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/COPLAN/Fun%C3%A7%C3%B5es%20SME/Painel%20SME.pptx?d=w6a9193fcd8434cb7b236e0659c3037ce&csf=1&web=1&e=UGUghg)
 
 **GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-PTRF/blob/master/README.md)
 
@@ -387,11 +401,12 @@ A programação dos CEUs foi desenvolvida dentro do próprio site institucional 
 - [Oficina de planejamento de 2021.1](https://whimsical.com/roadmap-1-2021-SeDTfDqvT95DLqKmQ9bP9F)
 - [Apresentação Módulo Dieta Especial] (https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/CODAE/SIGPAE/Dieta%20Especial/SIGPAE%20-%20Dieta%20Especial.pptx?d=wd478a57388b54d089435029431345487&csf=1&web=1&e=qrh6g) e [protóripos do módulo](https://www.figma.com/file/JP5fnzZEIQMcxHoq1vXNSc/?node-id=11%3A37)
 - [Apresentação Módulo P&D](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/CODAE/SIGPAE/P%26D/SIGPAE%20-%20PD.pptx?d=w246f8bacfef1437db697496dc416c83e&csf=1&web=1&e=riuA7q) e [protótipos do módulo](https://www.figma.com/file/JP5fnzZEIQMcxHoq1vXNSc/?node-id=16%3A53)
-- [Excel com síntese do mapeamento de notificações e mensageria] (https://smeprefeituraspgov.sharepoint.com/:x:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/CODAE/SIGPAE/Notificac%CC%A7o%CC%83es%20SIGPAE.xlsx?d=wb142498626114a58a7824ab7dc38af54&csf=1&web=1&e=zxPiUY)
+- [Planilha com síntese do mapeamento de notificações e mensageria] (https://smeprefeituraspgov.sharepoint.com/:x:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/CODAE/Notifica%C3%A7%C3%B5es/Notificac%CC%A7o%CC%83es%20SIGPAE%20(1).xlsx?d=w8d87dcc4800b4cd2a76d9f5b2c8dee6a&csf=1&web=1&e=ERmozJ) e [protótipo inivial](https://www.figma.com/file/xFuWICzDe2pYvlfHQ8sP2P/Descoberta-Medi%C3%A7%C3%A3o-Inicial-e-Notifica%C3%A7%C3%B5es-Supervisor?node-id=109%3A576)
 - [Fluxo macro e indicação de melhorias na área de Gestão de Terceirizadas](https://whimsical.com/gestao-de-terceirizadas-CeKPNnHiHRYHrcswvQf2nT)
 - [Fluxo do Módulo Dieta Especial](https://whimsical.com/fluxo-dieta-especial-EfQCrM1LwkczcW5LRTwHvT@7YNFXnKbYjqdJLB4DKBEs)
 - [Fluxo do Módulo Gestão de Terceirizadas/Alimentação](https://whimsical.com/fluxo-gestao-da-alimentacao-E7yUF22i6KfUjsWcYeeuQC@7YNFXnKbYmy4U5LC69LL9)
 - [Protótipo do Painel de Notificação](https://www.figma.com/file/xFuWICzDe2pYvlfHQ8sP2P/Descoberta-Medi%C3%A7%C3%A3o-Inicial-e-Notifica%C3%A7%C3%B5es-Supervisor?node-id=5%3A97)
+- [Gestão de Editais - protótipo inicial de cadastro de editais e contratos](https://www.figma.com/file/AwpoHwnM4K6mEThaWPs4w4/Descoberta-M%C3%B3dulo-de-Gest%C3%A3o-de-Editais?node-id=3%3A30)
 
 # SAFI
 
@@ -408,6 +423,7 @@ A programação dos CEUs foi desenvolvida dentro do próprio site institucional 
  - [Personas](docs/3-novas-demandas/SAFI/personas/personas.pdf)
  - [Jornada de Gestor de Contrato](docs/3-novas-demandas/SAFI/jornada-de-personas)
  - [Briefing atualizado após descoberta](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/SAFI/priorizacao-coad-v2.pdf)
+ - [Benchmark com plataforma externa](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/COAD/SAFI/COMPS%20%E2%80%93%20Retomada%20SAFI.pptx?d=wf4307ee632f845cbb6dbe6c406b71c72&csf=1&web=1&e=oWteaS)
 
 # Escola Aberta
 
