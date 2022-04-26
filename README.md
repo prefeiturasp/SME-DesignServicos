@@ -242,6 +242,7 @@ Estamos divididos em 3 frentes de atuação:
  e [Protótipos do Módulo de Cadastro](https://www.figma.com/file/boLvLynn4sackAl3JkULP7/%5BLOGISTICA%5D-Descoberta?node-id=456%3A0)
  - [Apresentação Entrega de Alimentos](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/CODAE/Abastecimento-Log%C3%ADstica/Logi%CC%81stica%20-%20Entrega%20de%20Alimentos%20-%20Etapa%202.pptx?d=w80302c406872429b8950a5f3eff423b7&csf=1&web=1&e=SpGXkw)
  - [Protótipo inicial da tela de Guia de Alimentos FLVO](https://www.figma.com/file/dhJasjaB5IZmg4whmP7fMj/LOGISTICA-Descoberta?node-id=33%3A384)
+ - [Cronograma de recebimento e pré-recebimento](https://www.figma.com/file/sTkf1kVescfzD002azDiJ6/Descoberta-Abastecimento-%E2%80%93-Cronograma-de-Recebimento-Secos-e-Congelados?node-id=604%3A464)
 
 # SGP Atendimento Educacional Especializado (AEE)
 
@@ -337,6 +338,25 @@ A programação dos CEUs foi desenvolvida dentro do próprio site institucional 
 
 **GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/PortalMaterialEscolar/blob/master/README.md)
 
+# Visitas Monitoradas
+
+**Objetivo:** Criar um sistema que apoie a divulgação e a operacionalização do Programa Visitas Monitoradas
+
+**Contexto:** O Visitas Monitoradas possibilitou que 20 mil estudantes conhececem museus, teatros e outros espaços culturais da cidade de São Paulo. Em 2019, o programa era operacionalizado em um portal Wix e ferramenta paga de agendamento. Após a pandemia de covid-19, tornou-se necessário criar portal e  sistema mais estruturados para facilitar a participação das escolas e o trabalho de agendamento realizado pelos servidores da SME.
+
+**Área demandante:**: COCEU
+
+**Período do projeto:** dezembro/21 - março/22
+
+**Documentação:**
+
+ - [Resumo da descoberta](https://www.figma.com/file/fcXDzOdAXhpHazBx3mLQnz/Visitas-Monitoradas-%E2%80%93-Descoberta?node-id=211%3A1957)
+ - [Área COCEU](https://www.figma.com/file/fcXDzOdAXhpHazBx3mLQnz/Visitas-Monitoradas-%E2%80%93-Descoberta?node-id=33%3A623)
+ - [Área DRE](https://www.figma.com/file/fcXDzOdAXhpHazBx3mLQnz/Visitas-Monitoradas-%E2%80%93-Descoberta?node-id=119%3A1881)
+ - [Portal aberto](https://www.figma.com/file/fcXDzOdAXhpHazBx3mLQnz/Visitas-Monitoradas-%E2%80%93-Descoberta?node-id=72%3A4013)
+
+**Resultados:** Portal ainda não foi desenvolvido.
+
 # Repositório de documentos
 
 **Objetivo:** Concentrar todas as documentos da SME em local único e categorizado.
@@ -387,6 +407,7 @@ A programação dos CEUs foi desenvolvida dentro do próprio site institucional 
 - [Dashboard para SME qualificar dados das PCs](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/COPLAN/Fun%C3%A7%C3%B5es%20SME/Painel%20SME.pptx?d=w6a9193fcd8434cb7b236e0659c3037ce&csf=1&web=1&e=UGUghg)
 - [Regras para Gestão de Perfil](https://smeprefeituraspgov.sharepoint.com/:w:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/COPLAN/Gesta%CC%83o%20de%20Perfis%20PTRF.docx?d=w0ca590c53b4b43f88bc171fc47aebd2c&csf=1&web=1&e=o6D5Co)
 - [Desativação de Associação](https://www.figma.com/file/LdoHSb8f2eNVy77iyOr5x9/PTRF-Desativação-de-Associação?node-id=0%3A1)
+- [Conformidade com LGPD](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/PTRF%20-%20Conformidade%20LGPD.pdf)
 
 **GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-PTRF/blob/master/README.md)
 
@@ -443,6 +464,7 @@ A programação dos CEUs foi desenvolvida dentro do próprio site institucional 
 - [Fluxo do Módulo Gestão de Terceirizadas/Alimentação](https://whimsical.com/fluxo-gestao-da-alimentacao-E7yUF22i6KfUjsWcYeeuQC@7YNFXnKbYmy4U5LC69LL9)
 - [Protótipo do Painel de Notificação](https://www.figma.com/file/xFuWICzDe2pYvlfHQ8sP2P/Descoberta-Medi%C3%A7%C3%A3o-Inicial-e-Notifica%C3%A7%C3%B5es-Supervisor?node-id=5%3A97)
 - [Gestão de Editais - protótipo inicial de cadastro de editais e contratos](https://www.figma.com/file/AwpoHwnM4K6mEThaWPs4w4/Descoberta-M%C3%B3dulo-de-Gest%C3%A3o-de-Editais?node-id=3%3A30)
+- [Gestão de nutricionistas](https://www.figma.com/file/CjqrvoFvHGZXCB6nXZzwO1/Descoberta---Gest%C3%A3o-de-Nutris?node-id=601%3A226)
 
 # SAFI
 
