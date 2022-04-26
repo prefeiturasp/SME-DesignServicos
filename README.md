@@ -64,7 +64,6 @@ Estamos divididos em 3 frentes de atuação:
 - [Entendendo o Novo Ensino Médio](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/1-cultura-de-inovacao/Estudo%20sobre%20Novo%20Ensino%20Me%CC%81dio%20-%20GitHub.pptx) 
 - [Histórico de projetos de tecnologia na SME](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/1-cultura-de-inovacao/Historico%20Atelie%CC%82%20-%20GitHub.pptx)
 - [Levantamento de entrevistas e oficinas 2021](https://docs.google.com/spreadsheets/d/19tVBwAF8OzQBlSgd108JjiyMVSjIQNc9JzuQ5_eqrBI/edit?usp=sharing)
-- 
 
 # 2. Descobertas realizadas
 
@@ -434,6 +433,21 @@ A programação dos CEUs foi desenvolvida dentro do próprio site institucional 
 **Período do projeto:** março/19 - outubro/20
 
 **GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-Portal-Institucional/blob/master/README.md)
+
+# Intranet
+
+**Objetivo:** Criar canal de comunicação interno entre os servidores da SME e o núcleo central.
+
+**Contexto:** Foi identificado que era necessário criar estratégias de comunicação que aproximassem a SME das DREs e, principalmentente, das escolas. Para isso, foi desenvolvida uma intranet que reúne informações e benefícios para os servidores diretos e também para os profissionais da rede parceira.
+
+**Área demandante:**: ASCOM
+
+**Período do projeto:** dezembro/19 - atual
+
+**Documentação:** 
+
+- [Aprendizados da descoberta](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/ASCOM/Intranet/ASCOM%20-%20Intranet.pptx?d=waf90387093774d51b9237491697c0a47&csf=1&web=1&e=beBaRx)
+- [Protótipo da descoberta](https://www.figma.com/file/GqjOadu0NqFjeCyM5GQ95T/Descoberta-SME-%E2%80%93-Intranet?node-id=540%3A680)
 
 # SIGPAE Terceirizadas
 
