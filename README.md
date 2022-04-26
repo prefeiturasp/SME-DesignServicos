@@ -37,7 +37,7 @@ Estamos divididos em 3 frentes de atuação:
  1. [**Estudos internos**](#estudos-internos)
  2. **Descobertas realizadas**
 
-- [COTIC](#COTIC]
+- [COTIC](#COTIC)
 - [SERAp](#SERAp)
 - [SGP – Adequação às Normativas](#SGP-Adequacao-as-normativas)
 - [SGP DIEJA - COPED](#SGP-DIEJA)
@@ -64,6 +64,7 @@ Estamos divididos em 3 frentes de atuação:
 - [Entendendo o Novo Ensino Médio](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/1-cultura-de-inovacao/Estudo%20sobre%20Novo%20Ensino%20Me%CC%81dio%20-%20GitHub.pptx) 
 - [Histórico de projetos de tecnologia na SME](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/1-cultura-de-inovacao/Historico%20Atelie%CC%82%20-%20GitHub.pptx)
 - [Levantamento de entrevistas e oficinas 2021](https://docs.google.com/spreadsheets/d/19tVBwAF8OzQBlSgd108JjiyMVSjIQNc9JzuQ5_eqrBI/edit?usp=sharing)
+- 
 
 # 2. Descobertas realizadas
 
@@ -73,11 +74,13 @@ Estamos divididos em 3 frentes de atuação:
 1. Mapear possibilidades de melhorias no EOL
 2. Criação da primeira versão do plano de contingência da LGPD
 3. Apoio na construção do ambiente de atendimento do CITSmart para SIGPAE
+4. Facilitação do levantamento de melhorias para governança do Ateliê de Software
 
 **Contexto:** 
 1. Com a renovação do contrato com a PRODAM, DIE solicitou levantamento de melhorias, a partir da realização de 40 entrevistas com diversos servidores da rede
 2. Apoio para criação do plano para que a SME estar alinhada com os norteadores do LGPD
 3. Identificou-se que era necessário criar um ambiente exclusivo para o atendimento de chamados e definiu-se que SIGPAE seria utilizado como protótipo
+4. Junto com equipe de COTIC-DISIS, foi realizado levantamento de todo o fluxo de trabalho do Ateliê de Sfotware, identificando pontos de conexão entre as etapas e oportunidades de melhoria no processo
 
 **Área demandante:** COTIC
 
@@ -86,6 +89,7 @@ Estamos divididos em 3 frentes de atuação:
 1. fevereiro/21-agosto/21
 2. junho/21-setembro/21
 3. julho/21-novembro/21
+4. agosto/21–atual
 
 **Resultados:**
 
@@ -108,8 +112,8 @@ Estamos divididos em 3 frentes de atuação:
 **Resultados:**
 
 - [Apresentação com sistematização da descoberta](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/COPED/SERAp/COPED%20-%20SERAp.pptx?d=wd6d5c3519f49463084b53687463c277d&csf=1&web=1&e=8FftHM)
-- [Protótipo plataforma de aplicação de prova (navegável)](https://www.figma.com/proto/NdcngMBRFdFfXQB5K6P3cB/SERAp?page-id=0%3A1&node-id=65%3A2624&scaling=min-zoom)
-- [Protótipo de plataforma de aplicação de prova]](https://www.figma.com/file/NdcngMBRFdFfXQB5K6P3cB/SERAp?node-id=0%3A1)
+- [Protótipo navegável da plataforma de aplicação de prova](https://www.figma.com/proto/NdcngMBRFdFfXQB5K6P3cB/SERAp?page-id=0%3A1&node-id=65%3A2624&scaling=min-zoom)
+- [Protótipo de plataforma de aplicação de prova](https://www.figma.com/file/NdcngMBRFdFfXQB5K6P3cB/SERAp?node-id=0%3A1)
 - [Protótipo do módulo de criação de itens no SERAp](https://www.figma.com/file/NdcngMBRFdFfXQB5K6P3cB/SERAp?node-id=18%3A1914)
 
 # SGP - Adequação às Normativas e melhorias contínuas
@@ -433,7 +437,7 @@ A programação dos CEUs foi desenvolvida dentro do próprio site institucional 
 - [Oficina de planejamento de 2021.1](https://whimsical.com/roadmap-1-2021-SeDTfDqvT95DLqKmQ9bP9F)
 - [Apresentação Módulo Dieta Especial] (https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/CODAE/SIGPAE/Dieta%20Especial/SIGPAE%20-%20Dieta%20Especial.pptx?d=wd478a57388b54d089435029431345487&csf=1&web=1&e=qrh6g) e [protóripos do módulo](https://www.figma.com/file/JP5fnzZEIQMcxHoq1vXNSc/?node-id=11%3A37)
 - [Apresentação Módulo P&D](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/CODAE/SIGPAE/P%26D/SIGPAE%20-%20PD.pptx?d=w246f8bacfef1437db697496dc416c83e&csf=1&web=1&e=riuA7q) e [protótipos do módulo](https://www.figma.com/file/JP5fnzZEIQMcxHoq1vXNSc/?node-id=16%3A53)
-- [Planilha com síntese do mapeamento de notificações e mensageria] (https://smeprefeituraspgov.sharepoint.com/:x:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/CODAE/Notifica%C3%A7%C3%B5es/Notificac%CC%A7o%CC%83es%20SIGPAE%20(1).xlsx?d=w8d87dcc4800b4cd2a76d9f5b2c8dee6a&csf=1&web=1&e=ERmozJ) e [protótipo inivial](https://www.figma.com/file/xFuWICzDe2pYvlfHQ8sP2P/Descoberta-Medi%C3%A7%C3%A3o-Inicial-e-Notifica%C3%A7%C3%B5es-Supervisor?node-id=109%3A576)
+- [Planilha com síntese do mapeamento de notificações e mensageria](https://smeprefeituraspgov.sharepoint.com/:x:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/CODAE/Notifica%C3%A7%C3%B5es/Notificac%CC%A7o%CC%83es%20SIGPAE%20(1).xlsx?d=w8d87dcc4800b4cd2a76d9f5b2c8dee6a&csf=1&web=1&e=ERmozJ) e [protótipo inicial](https://www.figma.com/file/xFuWICzDe2pYvlfHQ8sP2P/Descoberta-Medi%C3%A7%C3%A3o-Inicial-e-Notifica%C3%A7%C3%B5es-Supervisor?node-id=109%3A576)
 - [Fluxo macro e indicação de melhorias na área de Gestão de Terceirizadas](https://whimsical.com/gestao-de-terceirizadas-CeKPNnHiHRYHrcswvQf2nT)
 - [Fluxo do Módulo Dieta Especial](https://whimsical.com/fluxo-dieta-especial-EfQCrM1LwkczcW5LRTwHvT@7YNFXnKbYjqdJLB4DKBEs)
 - [Fluxo do Módulo Gestão de Terceirizadas/Alimentação](https://whimsical.com/fluxo-gestao-da-alimentacao-E7yUF22i6KfUjsWcYeeuQC@7YNFXnKbYmy4U5LC69LL9)
