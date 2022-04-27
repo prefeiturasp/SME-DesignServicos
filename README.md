@@ -104,7 +104,7 @@ Estamos divididos em 3 frentes de atuação:
 - [Protótipo de plataforma de aplicação de prova](https://www.figma.com/file/NdcngMBRFdFfXQB5K6P3cB/SERAp?node-id=0%3A1)
 - [Protótipo do módulo de criação de itens no SERAp](https://www.figma.com/file/NdcngMBRFdFfXQB5K6P3cB/SERAp?node-id=18%3A1914)
 
-# SGP - Adequação às Normativas e melhorias contínuas
+## SGP - Adequação às Normativas e melhorias contínuas
 
 **Objetivo:** Era preciso realizar entrevistas e leituras de normas para que as o Novo SGP possa atender as normativas e documentação pedagógica existente.
 
@@ -257,7 +257,7 @@ O projeto não teve andamento, mas compartilhamos resultados parciais:
 - [Gestão de Editais - protótipo inicial de cadastro de editais e contratos](https://www.figma.com/file/AwpoHwnM4K6mEThaWPs4w4/Descoberta-M%C3%B3dulo-de-Gest%C3%A3o-de-Editais?node-id=3%3A30)
 - [Gestão de nutricionistas](https://www.figma.com/file/CjqrvoFvHGZXCB6nXZzwO1/Descoberta---Gest%C3%A3o-de-Nutris?node-id=601%3A226)
 
-# SIGPAE Abastecimento
+## SIGPAE Abastecimento
 
 **Objetivo:** Realizar descoberta macro para mapear a possibilidade de substituição completa do sistema PAPA e melhorias em todo o processo realizado por DILOG e DINUTRE para UEs Diretas e Mistas.
    
