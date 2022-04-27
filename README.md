@@ -38,25 +38,12 @@ Estamos divididos em 3 frentes de atuação:
  2. **Descobertas realizadas**
 
 - [COTIC](#COTIC)
-- [SERAp](#SERAp)
-- [SGP – Adequação às Normativas](#SGP-Adequacao-as-normativas)
-- [SGP DIEJA - COPED](#SGP-DIEJA)
-- [SGP NAAPA - COPED](#SGP-NAAPA)
-- [Cadastro de Imóveis - COGED](#Cadastro-de-imóveis)
-- [SGP Novo Ensino Médio - COPED](#SGP-Novo-Ensino-Médio)
-- [Logística/Abastecimento - CODAE](#Logística/Abastecimento)
-- [SGP Atendimento Educacional Especializado (AEE) - COPED](#SGP-Atendimento-Educacional-Especializado-(AEE))
-- [SGP Infantil - COPED](#SGP-Infanti)
-- [Portal Material Escolar - COGED](#Portal-Material-Escolar)
-- [Sistema Atribuição Periódica - COPED](#Sistema-Atribuição-Periódica)
-- [Programação dos CEUs - COCEU](#Programação-dos-CEUs)
-- [Repositório de documentos - ASCOM](#Repositório-de-documentos)
-- [Sistema PTRF - COPLAN](#Sistema-PTRF)
-- [Vaga na Creche - Gabinete](#Vaga-na-Creche)
-- [Portal SME - ASCOM](#Portal-SME)
-- [SIGPAE - CODAE](#SIGPAE)
-- [SAFI - COAD](#SAFI)
-- [Escola Aberta - COTAC e ASCOM](#Escola-Aberta)
+- [COPED](#COPED)
+- [CODAE](#CODAE)
+- [COPLAN](#COPLAN)
+- [COCEU](#COCEU)
+- [ASCOM](#ASCOM)
+- [COMAPRE](#COMAPRE)
 
 # 1. Estudos Internos
 
@@ -98,7 +85,9 @@ Estamos divididos em 3 frentes de atuação:
 2. [LGPD - Excel com consolidado de riscos e planos de ação](https://smeprefeituraspgov.sharepoint.com/:x:/r/sites/amcom/Shared%20Documents/AMCom/LGPD/Plano%20de%20Conformidade%20LGPD.xlsx?d=w8e5eab0d79694650870c2182ad7cc8ff&csf=1&web=1&e=jiNr1L)
 3. [Suporte aos Sistemas - Fluxo](https://whimsical.com/comunidade-de-pratica-help-desk-X3YV8kWVxEjJfKMhNkVdrn@7YNFXnKbZAKnpHCPuUEYm)
 
-# SERAp
+# COPED
+
+## SERAp
 
 **Objetivo:** Criar um módulo para estudantes poderem realizar as provas pelos computadores ou tablets.
 
@@ -132,7 +121,7 @@ Estamos divididos em 3 frentes de atuação:
 - [Apresentação com sistematização da descoberta](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/COPED/SGP%20-%20Lista%CC%83o.pptx?d=w4173b260042942bf97e482d3d1904bc1&csf=1&web=1&e=D8NPvf)
 - [Protótipo inicial Listão](https://www.figma.com/file/MhWaEFH3ay5xLYM22hkwa7/List%C3%A3o?node-id=10%3A0)
 
-# SGP DIEJA
+## SGP DIEJA
 
 **Objetivo:** Criar sistema que atenda às especificidades para o público da Educação de Jovens e Adultos Modular (EJA Modular) e Centro Integrado de Educação de Jovens e Adultos (CIEJA).
 
@@ -147,22 +136,7 @@ Estamos divididos em 3 frentes de atuação:
 - [Descoberta sobre SGP AEE](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/SGP%20DIEJA%20-%20GitHub.pptx)
 - [Protótipo inicial criado em oficina](https://www.figma.com/file/iMnokNeglItXbrpTaPmtDP/EJA-Modular?node-id=0%3A1)
 
-# SGP DIEJA
-
-**Objetivo:** Criar sistema que atenda às especificidades para o público da Educação de Jovens e Adultos Modular (EJA Modular) e Centro Integrado de Educação de Jovens e Adultos (CIEJA).
-
-**Contexto:** As documentações de EJA Modular e CIEJA são realizadas em planilhas Excel e documentos impressos. Com o sistema, espera-se maior segurança e qualificação dos registros, além da automação de algumas etapas de trabalho.
-
-**Área demandante:** COPED
-
-**Período do projeto:** novembro/20 - dezembro/20
-
-**Resultados:**
-
-- [Descoberta sobre SGP AEE](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/SGP%20DIEJA%20-%20GitHub.pptx)
-- [Protótipo inicial criado em oficina](https://www.figma.com/file/iMnokNeglItXbrpTaPmtDP/EJA-Modular?node-id=0%3A1)
-
-# SGP NAAPA
+## SGP NAAPA
 
 **Objetivo:** 
 
@@ -188,25 +162,7 @@ Estamos divididos em 3 frentes de atuação:
 - [Turma do NAAPA - Apresentação com síntese da descoberta](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/COPED/SGP%20NAAPA/SGP%20NAAPA%20-%20Entrega%20Final.pptx?d=w7615fb344391464db9ceaa0358acfd89&csf=1&web=1&e=cxfqjX)
 - [Turma do NAAPA - Protótipo](https://www.figma.com/file/a0x5RTIM7GE3P3F5vRzWuX/PEDAG%C3%93GICO-SGP-Oficina?node-id=5392%3A410)
 
-# Cadastro de Imóveis
-
-**Objetivo:** Criar um sistema para a que a sociedade civil possa cadastrar imóveis a partir dos critérios estabelecidos pela SME. O propósito desse cadastro é encontrar imóveis compatíveis com a necessidade da rede em locais com demanda de CEIs. 
-   
-**Contexto:** Uma das atribuições da COGED é cuidar da ampliação de vagas de creche, dentro do plano de metas da Prefeitura. Hoje, o principal caminho para ampliação é através da parceria com organizações sociais (OS). A OS interessada apresenta para a DRE uma carta de interesse indicando um imóvel onde poderia operar o serviço de creche. A DRE faz uma vistoria do imóvel indicado, avalia se tem demanda na região e depois comunica a resposta para a OS. É tudo feito manualmente por carta impressa e planilhas. O sistema deve trazer automação, segurança e agilidade no processo.
-
-**Área demandante:** COGED
-
-**Período do projeto:** novembro/20
-
-**Resultados:**
-
-- [Descoberta sobre Cadastro de Imóveis V2](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/Cadastro%20de%20Imo%CC%81veis%20-%20GitHub.pptx)
-- [Protótipo inicial criado em oficina](https://www.figma.com/file/ceLG5tRTxpTbDep41JVqn9/Oficina-Im%C3%B3veis?node-id=0%3A1)
-- [Proposta de indicadores de sucesso](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/COGED/Cadastro%20de%20Im%C3%B3veis%20V2/Cadastro%20de%20Imo%CC%81veis%20-%20Indicadores.pptx?d=w14b731ffdd614ef6bb6a328ed6f9a45b&csf=1&web=1&e=zeF4Ea)
-
-**GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-Imoveis/blob/master/README.md)
-
-# SGP Novo Ensino Médio
+## SGP Novo Ensino Médio
 
 **Objetivo:** Criar sistema adaptado às normativas do Novo Ensino Médio, atualizadas pela [Lei nº 13.415/2017](http://novoensinomedio.mec.gov.br/#!/marco-legal).
 
@@ -221,7 +177,87 @@ Estamos divididos em 3 frentes de atuação:
 - [Descoberta sobre SGP Novo EM](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/SGP%20Novo%20EM%20-%20GitHub.pptx)
 - [Protótipo inicial criado em oficina](https://www.figma.com/file/tWCGz6VLMlTB3HQWrgcEcP/NovoEM?node-id=0%3A1)
 
-# Logística/Abastecimento
+## SGP Atendimento Educacional Especializado (AEE)
+
+**Objetivo:** Criar sistema que atenda às especificidades para o público do Atendimento Educacional Especializado e que garanta bom registro e acompanhamento dos alunos da AEE da rede municipal.
+
+**Contexto:** A expectativa da equipe era dar visibilidade aos registros dos serviços e apoios, tornando essas informações mais acessíveis e mais qualificadas.
+
+**Área demandante:** COPED
+
+**Período do projeto:** agosto/20 - setembro/20
+
+**Resultados:**
+
+- [Descoberta sobre SGP AEE](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/SGP%20AEE%20-%20GitHub.pptx)
+- [Resultados da escuta quantitativa](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/Ana%CC%81lise%20form%20AEE.pdf)
+- [Protótipo inicial criado em oficina](https://www.figma.com/file/cEHWcuIDIQnKylVQLf5Ehj/Oficina-SGP-AEE?node-id=0%3A1)
+
+## SGP Infantil
+
+**Objetivo:** Criar sistema que atenda às especificidades da Educação Infantil, com possibilidade de registro de frequência e estrutura para cadastro facilitado de trabalho.
+
+**Contexto:** Com o SGP Ensino Fundamental Fundamental avançado, é o momento de começar a levar o sistema para outros segmentos da rede.
+
+**Área demandante:** COPED
+
+**Período do projeto:** julho/20
+
+**Resultados:**
+
+- [Descoberta sobre SGP Infantil](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/SGP%20Infantil%20-%20GitHub.pptx)
+
+## Sistema Atribuição Periódica
+
+**Objetivo:** Criar sistema que apoie a digitalização e amplie a automação do processo de atibuições periódicas de aulas na rede.
+
+**Contexto:** Atualmente, o sistema é feito de forma manual. A intenção era criar um sistema que facilitasse o trabalho da SME, da DRE, dos gestores escolares e também a experiência dos professores que seriam atribuídos. A descoberta foi interrompida em fase inicial.
+
+**Área demandante:** COPED
+
+**Período do projeto:** junho/20
+
+**Resultados:**
+
+O projeto não teve andamento, mas compartilhamos resultados parciais:
+
+- [Normativas sobre atribuição](https://whimsical.com/4wJwZsmck9EuGuxojySAKR@2Ux7TurymMXp1BgHPuBA)
+- [Fluxo inicial do serviço](https://whimsical.com/4wJwZsmck9EuGuxojySAKR@7YNFXnKbZAGN3ur6wUJaQ)
+
+# CODAE
+
+## SIGPAE Terceirizadas
+
+**Objetivo:** Garantir que todo o processo de gestão de alimentação de escolas terceirizadas seja realizado via sistema.
+
+**Contexto:** Atualmente, a gestão é realizada através de planilhas Excel. É necessário criar um sistema que garanta automatização de alguns processos, facilitação de cadastros e solicitação e possibilidade de visão de acompanhamento de todo o trabalho durante o mês e também com dados históricos.
+
+**Área demandante:**: CODAE
+
+**Período do projeto:** março/19 - atual
+
+**Documentação:**
+
+- [Descoberta sobre Gestão de Cardápio](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/SIGPAE%20-%20Gesta%CC%83o%20do%20Carda%CC%81pio%20-%20GitHub.pptx)
+- [Protótipo inicial criado em oficina para Gestão de Cardápio](https://www.figma.com/file/CM4gzqH0X2O9YR61Nu3zdm/Oficina-SIGPAE-Gest%C3%A3o-Escolar?node-id=0%3A1)
+- [Descoberta sobre Dieta Especial](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/SIGPAE%20-%20Dieta%20Especial%20-%20Github.pptx)
+
+**GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-Terceirizadas/blob/master/README.md)
+
+**Resultados:**
+
+- [Oficina de planejamento de 2021.1](https://whimsical.com/roadmap-1-2021-SeDTfDqvT95DLqKmQ9bP9F)
+- [Apresentação Módulo Dieta Especial] (https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/CODAE/SIGPAE/Dieta%20Especial/SIGPAE%20-%20Dieta%20Especial.pptx?d=wd478a57388b54d089435029431345487&csf=1&web=1&e=qrh6g) e [protóripos do módulo](https://www.figma.com/file/JP5fnzZEIQMcxHoq1vXNSc/?node-id=11%3A37)
+- [Apresentação Módulo P&D](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/CODAE/SIGPAE/P%26D/SIGPAE%20-%20PD.pptx?d=w246f8bacfef1437db697496dc416c83e&csf=1&web=1&e=riuA7q) e [protótipos do módulo](https://www.figma.com/file/JP5fnzZEIQMcxHoq1vXNSc/?node-id=16%3A53)
+- [Planilha com síntese do mapeamento de notificações e mensageria](https://smeprefeituraspgov.sharepoint.com/:x:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/CODAE/Notifica%C3%A7%C3%B5es/Notificac%CC%A7o%CC%83es%20SIGPAE%20(1).xlsx?d=w8d87dcc4800b4cd2a76d9f5b2c8dee6a&csf=1&web=1&e=ERmozJ) e [protótipo inicial](https://www.figma.com/file/xFuWICzDe2pYvlfHQ8sP2P/Descoberta-Medi%C3%A7%C3%A3o-Inicial-e-Notifica%C3%A7%C3%B5es-Supervisor?node-id=109%3A576)
+- [Fluxo macro e indicação de melhorias na área de Gestão de Terceirizadas](https://whimsical.com/gestao-de-terceirizadas-CeKPNnHiHRYHrcswvQf2nT)
+- [Fluxo do Módulo Dieta Especial](https://whimsical.com/fluxo-dieta-especial-EfQCrM1LwkczcW5LRTwHvT@7YNFXnKbYjqdJLB4DKBEs)
+- [Fluxo do Módulo Gestão de Terceirizadas/Alimentação](https://whimsical.com/fluxo-gestao-da-alimentacao-E7yUF22i6KfUjsWcYeeuQC@7YNFXnKbYmy4U5LC69LL9)
+- [Protótipo do Painel de Notificação](https://www.figma.com/file/xFuWICzDe2pYvlfHQ8sP2P/Descoberta-Medi%C3%A7%C3%A3o-Inicial-e-Notifica%C3%A7%C3%B5es-Supervisor?node-id=5%3A97)
+- [Gestão de Editais - protótipo inicial de cadastro de editais e contratos](https://www.figma.com/file/AwpoHwnM4K6mEThaWPs4w4/Descoberta-M%C3%B3dulo-de-Gest%C3%A3o-de-Editais?node-id=3%3A30)
+- [Gestão de nutricionistas](https://www.figma.com/file/CjqrvoFvHGZXCB6nXZzwO1/Descoberta---Gest%C3%A3o-de-Nutris?node-id=601%3A226)
+
+# SIGPAE Abastecimento
 
 **Objetivo:** Realizar descoberta macro para mapear a possibilidade de substituição completa do sistema PAPA e melhorias em todo o processo realizado por DILOG e DINUTRE para UEs Diretas e Mistas.
    
@@ -243,136 +279,9 @@ Estamos divididos em 3 frentes de atuação:
  - [Protótipo inicial da tela de Guia de Alimentos FLVO](https://www.figma.com/file/dhJasjaB5IZmg4whmP7fMj/LOGISTICA-Descoberta?node-id=33%3A384)
  - [Cronograma de recebimento e pré-recebimento](https://www.figma.com/file/sTkf1kVescfzD002azDiJ6/Descoberta-Abastecimento-%E2%80%93-Cronograma-de-Recebimento-Secos-e-Congelados?node-id=604%3A464)
 
-# SGP Atendimento Educacional Especializado (AEE)
+# COPLAN
 
-**Objetivo:** Criar sistema que atenda às especificidades para o público do Atendimento Educacional Especializado e que garanta bom registro e acompanhamento dos alunos da AEE da rede municipal.
-
-**Contexto:** A expectativa da equipe era dar visibilidade aos registros dos serviços e apoios, tornando essas informações mais acessíveis e mais qualificadas.
-
-**Área demandante:** COPED
-
-**Período do projeto:** agosto/20 - setembro/20
-
-**Resultados:**
-
-- [Descoberta sobre SGP AEE](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/SGP%20AEE%20-%20GitHub.pptx)
-- [Resultados da escuta quantitativa](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/Ana%CC%81lise%20form%20AEE.pdf)
-- [Protótipo inicial criado em oficina](https://www.figma.com/file/cEHWcuIDIQnKylVQLf5Ehj/Oficina-SGP-AEE?node-id=0%3A1)
-
-# SGP Infantil
-
-**Objetivo:** Criar sistema que atenda às especificidades da Educação Infantil, com possibilidade de registro de frequência e estrutura para cadastro facilitado de trabalho.
-
-**Contexto:** Com o SGP Ensino Fundamental Fundamental avançado, é o momento de começar a levar o sistema para outros segmentos da rede.
-
-**Área demandante:** COPED
-
-**Período do projeto:** julho/20
-
-**Resultados:**
-
-- [Descoberta sobre SGP Infantil](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/SGP%20Infantil%20-%20GitHub.pptx)
-
-# Portal Material Escolar
-
-**Objetivo:** Criar um novo portal, com base no Portal do Uniforme, para gestão de fornecedores de material escolar para o kit dos estudantes. Haverá disponibilização de serviço de busca aos familiares e responsáveis dos estudantes dos locais para compra presencial/online do material através de um aplicativo. O portal também possibilitará o cadastro de fornecedores que tenham ponto de vendas físico localizado em São Paulo.
-
-**Contexto:** Plataforma disponível ainda em 2020 para disponibilização da verba para família de estudantes de EMEIs à EJA (CEI e DREs Guaianases e Ipiranga já realizaram). Com urgência na demanda e mudanças de escopo durante as sprints, os fluxos e roadmap inicial não foram aplicados.
-
-**Área demandante:** COGED
-
-**Período do projeto:** junho/20
-
-**Resultados:**
-
-- [Desenho inicial do produto e proto-personas](https://whimsical.com/GfQmi1pQZSKx57i8hdWUn2@VsSo8s35WwBSiEuPkMD8BT)
-- [Fluxos de navegação iniciais](https://whimsical.com/GfQmi1pQZSKx57i8hdWUn2@VsSo8s35WwLQQ2quhAfQYR)
-- [Roadmap inicial](https://whimsical.com/GfQmi1pQZSKx57i8hdWUn2@7YNFXnKbYvy7NNQkVtaiM)
-- [Descoberta sobre funcionalidade de avaliação de satisfação de portais](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/Material%20Escolar%20-%20Satisfac%CC%A7a%CC%83o%20Portais%20-%20GitHub.pptx)
-
-**GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/PortalMaterialEscolar/blob/master/README.md)
-
-# Sistema Atribuição Periódica
-
-**Objetivo:** Criar sistema que apoie a digitalização e amplie a automação do processo de atibuições periódicas de aulas na rede.
-
-**Contexto:** Atualmente, o sistema é feito de forma manual. A intenção era criar um sistema que facilitasse o trabalho da SME, da DRE, dos gestores escolares e também a experiência dos professores que seriam atribuídos. A descoberta foi interrompida em fase inicial.
-
-**Área demandante:** COPED
-
-**Período do projeto:** junho/20
-
-**Resultados:**
-
-O projeto não teve andamento, mas compartilhamos resultados parciais:
-
-- [Normativas sobre atribuição](https://whimsical.com/4wJwZsmck9EuGuxojySAKR@2Ux7TurymMXp1BgHPuBA)
-- [Fluxo inicial do serviço](https://whimsical.com/4wJwZsmck9EuGuxojySAKR@7YNFXnKbZAGN3ur6wUJaQ)
-
-# Programação dos CEUs
-
-**Objetivo:** Criar um portal que compartilhe todos os eventos dos CEUs da cidade de São Paulo, facilitando a divulgação para o público e o acompanhamento das ofertas.
-
-**Contexto:** É realizado o cronograma da programação nos CEUs através de planilha para divulgação no Portal SME. Para o futuro, o objetivo é que seja possível acompanhar métricas de atividades, quantidade de eventos e participantes. Além disso, será valoroso conseguir mensurar qual investimento médio por evento e identificar qual canal de comunicação é mais eficiente.
-
-**Área demandante:**: COCEU
-
-**Período do projeto:** abril/20 - dezembro/20
-
-**Documentação:**
-
- - [Briefing inicial](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/gestao-programacao-CEU/Produtos%20-%20Canvas%20-%20Programac%CC%A7a%CC%83o%20dos%20CEUs.png)
- - [Ficha de produto](docs/3-novas-demandas/gestao-programacao-CEU/ficha-de-produto.docx)
- - [Plano de  trabalho inicial](docs/3-novas-demandas/gestao-programacao-CEU/plano-trabalho.pptx)
- - [Oficina de construção de hipóteses](docs/3-novas-demandas/gestao-programacao-CEU/oficina-1.pptx)
- - [Análise de resultados de formulário](docs/3-novas-demandas/gestao-programacao-CEU/resultado-formulario-CEU.pptx)
- - [Desenho inicial do produto](docs/3-novas-demandas/gestao-programacao-CEU/desenho-do-produto.pptx)
-
-**Resultados:**
-
-A programação dos CEUs foi desenvolvida dentro do próprio site institucional da SME. É possível conferir detalhes da ideação da solução nos documentos abaixo:
-
-- [Desenho da solução](docs/3-novas-demandas/gestao-programacao-CEU/desenho-da-solucao.pptx)
-- [Oficina cocriação](https://whimsical.com/KLT16qJyvEQLV8BmiRCgT1@VsSo8s35WxZHiK16Yeajmo) 
-
-**GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/PortalMaterialEscolar/blob/master/README.md)
-
-# Visitas Monitoradas
-
-**Objetivo:** Criar um sistema que apoie a divulgação e a operacionalização do Programa Visitas Monitoradas
-
-**Contexto:** O Visitas Monitoradas possibilitou que 20 mil estudantes conhececem museus, teatros e outros espaços culturais da cidade de São Paulo. Em 2019, o programa era operacionalizado em um portal Wix e ferramenta paga de agendamento. Após a pandemia de covid-19, tornou-se necessário criar portal e  sistema mais estruturados para facilitar a participação das escolas e o trabalho de agendamento realizado pelos servidores da SME.
-
-**Área demandante:**: COCEU
-
-**Período do projeto:** dezembro/21 - março/22
-
-**Documentação:**
-
- - [Resumo da descoberta](https://www.figma.com/file/fcXDzOdAXhpHazBx3mLQnz/Visitas-Monitoradas-%E2%80%93-Descoberta?node-id=211%3A1957)
- - [Área COCEU](https://www.figma.com/file/fcXDzOdAXhpHazBx3mLQnz/Visitas-Monitoradas-%E2%80%93-Descoberta?node-id=33%3A623)
- - [Área DRE](https://www.figma.com/file/fcXDzOdAXhpHazBx3mLQnz/Visitas-Monitoradas-%E2%80%93-Descoberta?node-id=119%3A1881)
- - [Portal aberto](https://www.figma.com/file/fcXDzOdAXhpHazBx3mLQnz/Visitas-Monitoradas-%E2%80%93-Descoberta?node-id=72%3A4013)
-
-**Resultados:** Portal ainda não foi desenvolvido.
-
-# Repositório de documentos
-
-**Objetivo:** Concentrar todas as documentos da SME em local único e categorizado.
-
-**Contexto:** Atualmente, os documentos da SME são compartilhados em portais diferentes. Entendeu-se que é preciso concentrar as informações em um único espaço para maior transparência e facilidade de acesso.
-
-**Área demandante:**: ASCOM
-
-**Período do projeto:** março/20 - julho/20
-
-**Resultados:**
-
-- [Matriz de decisão das funcionalidades](docs/4-apoio-celulas/comunicacao/matriz-e-decisao.xlsx)
-
-**GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/PortalMaterialEscolar/blob/master/README.md)
-
-# Sistema PTRF
+## Sistema PTRF
 
 **Objetivo:** Sistema tem o objetivo de apoiar a gestão e execução do Programa de Transferência de Recursos Financeiros da SME. Ele deve atender as necessidades dos usuários em três níveis de atuação: Associação, Diretoria Regional de Ensino (DRE) e a própria SME.
 
@@ -410,17 +319,58 @@ A programação dos CEUs foi desenvolvida dentro do próprio site institucional 
 
 **GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-PTRF/blob/master/README.md)
 
-# Vaga na Creche
+# COCEU
 
-**Objetivo:** Criar ferramenta de informação e subsídio às famílias na decisão de solicitar ou não uma vaga em Centros de Educação Infantil (CEIs)/creches e efetivar a solicitação de vaga na Educação Infantil na Rede Municipal de Educação de crianças de 0 a 4 anos são cadastradas para vagas nos CEIs.
+## Programação dos CEUs
 
-**Área demandante:** Gabinete
+**Objetivo:** Criar um portal que compartilhe todos os eventos dos CEUs da cidade de São Paulo, facilitando a divulgação para o público e o acompanhamento das ofertas.
 
-**Período do projeto:** novembro/19
+**Contexto:** É realizado o cronograma da programação nos CEUs através de planilha para divulgação no Portal SME. Para o futuro, o objetivo é que seja possível acompanhar métricas de atividades, quantidade de eventos e participantes. Além disso, será valoroso conseguir mensurar qual investimento médio por evento e identificar qual canal de comunicação é mais eficiente.
 
-**GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-VagasNaCreche/blob/master/README.md)
+**Área demandante:**: COCEU
 
-# Portal SME
+**Período do projeto:** abril/20 - dezembro/20
+
+**Documentação:**
+
+ - [Briefing inicial](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/gestao-programacao-CEU/Produtos%20-%20Canvas%20-%20Programac%CC%A7a%CC%83o%20dos%20CEUs.png)
+ - [Ficha de produto](docs/3-novas-demandas/gestao-programacao-CEU/ficha-de-produto.docx)
+ - [Plano de  trabalho inicial](docs/3-novas-demandas/gestao-programacao-CEU/plano-trabalho.pptx)
+ - [Oficina de construção de hipóteses](docs/3-novas-demandas/gestao-programacao-CEU/oficina-1.pptx)
+ - [Análise de resultados de formulário](docs/3-novas-demandas/gestao-programacao-CEU/resultado-formulario-CEU.pptx)
+ - [Desenho inicial do produto](docs/3-novas-demandas/gestao-programacao-CEU/desenho-do-produto.pptx)
+
+**Resultados:**
+
+A programação dos CEUs foi desenvolvida dentro do próprio site institucional da SME. É possível conferir detalhes da ideação da solução nos documentos abaixo:
+
+- [Desenho da solução](docs/3-novas-demandas/gestao-programacao-CEU/desenho-da-solucao.pptx)
+- [Oficina cocriação](https://whimsical.com/KLT16qJyvEQLV8BmiRCgT1@VsSo8s35WxZHiK16Yeajmo) 
+
+**GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/PortalMaterialEscolar/blob/master/README.md)
+
+## Visitas Monitoradas
+
+**Objetivo:** Criar um sistema que apoie a divulgação e a operacionalização do Programa Visitas Monitoradas
+
+**Contexto:** O Visitas Monitoradas possibilitou que 20 mil estudantes conhececem museus, teatros e outros espaços culturais da cidade de São Paulo. Em 2019, o programa era operacionalizado em um portal Wix e ferramenta paga de agendamento. Após a pandemia de covid-19, tornou-se necessário criar portal e  sistema mais estruturados para facilitar a participação das escolas e o trabalho de agendamento realizado pelos servidores da SME.
+
+**Área demandante:**: COCEU
+
+**Período do projeto:** dezembro/21 - março/22
+
+**Documentação:**
+
+ - [Resumo da descoberta](https://www.figma.com/file/fcXDzOdAXhpHazBx3mLQnz/Visitas-Monitoradas-%E2%80%93-Descoberta?node-id=211%3A1957)
+ - [Área COCEU](https://www.figma.com/file/fcXDzOdAXhpHazBx3mLQnz/Visitas-Monitoradas-%E2%80%93-Descoberta?node-id=33%3A623)
+ - [Área DRE](https://www.figma.com/file/fcXDzOdAXhpHazBx3mLQnz/Visitas-Monitoradas-%E2%80%93-Descoberta?node-id=119%3A1881)
+ - [Portal aberto](https://www.figma.com/file/fcXDzOdAXhpHazBx3mLQnz/Visitas-Monitoradas-%E2%80%93-Descoberta?node-id=72%3A4013)
+
+**Resultados:** Portal ainda não foi desenvolvido.
+
+# ASCOM
+
+## Portal SME
 
 **Objetivo:** Reconstrução do Portal da Secretaria Municipal de Educação (SME), com foco em comunicação clara e transparência nas ações da SME.
 
@@ -434,7 +384,23 @@ A programação dos CEUs foi desenvolvida dentro do próprio site institucional 
 
 **GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-Portal-Institucional/blob/master/README.md)
 
-# Intranet
+## Repositório de documentos
+
+**Objetivo:** Concentrar todas as documentos da SME em local único e categorizado.
+
+**Contexto:** Atualmente, os documentos da SME são compartilhados em portais diferentes. Entendeu-se que é preciso concentrar as informações em um único espaço para maior transparência e facilidade de acesso.
+
+**Área demandante:**: ASCOM
+
+**Período do projeto:** março/20 - julho/20
+
+**Resultados:**
+
+- [Matriz de decisão das funcionalidades](docs/4-apoio-celulas/comunicacao/matriz-e-decisao.xlsx)
+
+**GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/PortalMaterialEscolar/blob/master/README.md)
+
+## Intranet
 
 **Objetivo:** Criar canal de comunicação interno entre os servidores da SME e o núcleo central.
 
@@ -449,38 +415,74 @@ A programação dos CEUs foi desenvolvida dentro do próprio site institucional 
 - [Aprendizados da descoberta](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/ASCOM/Intranet/ASCOM%20-%20Intranet.pptx?d=waf90387093774d51b9237491697c0a47&csf=1&web=1&e=beBaRx)
 - [Protótipo da descoberta](https://www.figma.com/file/GqjOadu0NqFjeCyM5GQ95T/Descoberta-SME-%E2%80%93-Intranet?node-id=540%3A680)
 
-# SIGPAE Terceirizadas
+## Escola Aberta
 
-**Objetivo:** Garantir que todo o processo de gestão de alimentação de escolas terceirizadas seja realizado via sistema.
+**Objetivo:** Encontrar as escolas municipais de São Paulo mais próximas das residências ou trabalhos dos cidadãos ou fazer uma busca por nome ou por endereço. Para cada Unidade Educacional, também deverá ser possível consultar  as principais estatísticas: as séries, períodos, quantidade de turmas e de estudantes, vagas oferecidas e atendidas, quantos e quais profissionais trabalham lá, que ambientes a escola possui e como está a avaliação dela no Índice de Desenvolvimento da Educação (IDEP).
 
-**Contexto:** Atualmente, a gestão é realizada através de planilhas Excel. É necessário criar um sistema que garanta automatização de alguns processos, facilitação de cadastros e solicitação e possibilidade de visão de acompanhamento de todo o trabalho durante o mês e também com dados históricos.
+**Contexto:** Identificamos a busca constante por informações de escolas, atráves de mensagens pelo e-sic e por ASCOM. Desta maneira foi levantado a necessidade de desenvolver um produto que consolidasse todas as informações de escolas (que estão disponíveis no EOL, e já estavam disponibilizados no Portal SME), em uma plataforma amigavél que se comunicasse com principalmente com jornalistas e pesquisadores.
 
-**Área demandante:**: CODAE
+**Área demandante:**: COTAC e ASCOM
 
-**Período do projeto:** março/19 - atual
+**Período do projeto:** março/19 - abril/19
 
 **Documentação:**
 
-- [Descoberta sobre Gestão de Cardápio](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/SIGPAE%20-%20Gesta%CC%83o%20do%20Carda%CC%81pio%20-%20GitHub.pptx)
-- [Protótipo inicial criado em oficina para Gestão de Cardápio](https://www.figma.com/file/CM4gzqH0X2O9YR61Nu3zdm/Oficina-SIGPAE-Gest%C3%A3o-Escolar?node-id=0%3A1)
-- [Descoberta sobre Dieta Especial](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/SIGPAE%20-%20Dieta%20Especial%20-%20Github.pptx)
+ - [Briefing inicial](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/Escola%20Aberta%20-%20Canvas%20-%20GitHub.png)
+ 
+ **GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-EscolaAberta/blob/master/README.md)
 
-**GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-Terceirizadas/blob/master/README.md)
+# COGEP
+
+## Cadastro de Imóveis
+
+**Objetivo:** Criar um sistema para a que a sociedade civil possa cadastrar imóveis a partir dos critérios estabelecidos pela SME. O propósito desse cadastro é encontrar imóveis compatíveis com a necessidade da rede em locais com demanda de CEIs. 
+   
+**Contexto:** Uma das atribuições da COGED é cuidar da ampliação de vagas de creche, dentro do plano de metas da Prefeitura. Hoje, o principal caminho para ampliação é através da parceria com organizações sociais (OS). A OS interessada apresenta para a DRE uma carta de interesse indicando um imóvel onde poderia operar o serviço de creche. A DRE faz uma vistoria do imóvel indicado, avalia se tem demanda na região e depois comunica a resposta para a OS. É tudo feito manualmente por carta impressa e planilhas. O sistema deve trazer automação, segurança e agilidade no processo.
+
+**Área demandante:** COGED
+
+**Período do projeto:** novembro/20
 
 **Resultados:**
 
-- [Oficina de planejamento de 2021.1](https://whimsical.com/roadmap-1-2021-SeDTfDqvT95DLqKmQ9bP9F)
-- [Apresentação Módulo Dieta Especial] (https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/CODAE/SIGPAE/Dieta%20Especial/SIGPAE%20-%20Dieta%20Especial.pptx?d=wd478a57388b54d089435029431345487&csf=1&web=1&e=qrh6g) e [protóripos do módulo](https://www.figma.com/file/JP5fnzZEIQMcxHoq1vXNSc/?node-id=11%3A37)
-- [Apresentação Módulo P&D](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/CODAE/SIGPAE/P%26D/SIGPAE%20-%20PD.pptx?d=w246f8bacfef1437db697496dc416c83e&csf=1&web=1&e=riuA7q) e [protótipos do módulo](https://www.figma.com/file/JP5fnzZEIQMcxHoq1vXNSc/?node-id=16%3A53)
-- [Planilha com síntese do mapeamento de notificações e mensageria](https://smeprefeituraspgov.sharepoint.com/:x:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/CODAE/Notifica%C3%A7%C3%B5es/Notificac%CC%A7o%CC%83es%20SIGPAE%20(1).xlsx?d=w8d87dcc4800b4cd2a76d9f5b2c8dee6a&csf=1&web=1&e=ERmozJ) e [protótipo inicial](https://www.figma.com/file/xFuWICzDe2pYvlfHQ8sP2P/Descoberta-Medi%C3%A7%C3%A3o-Inicial-e-Notifica%C3%A7%C3%B5es-Supervisor?node-id=109%3A576)
-- [Fluxo macro e indicação de melhorias na área de Gestão de Terceirizadas](https://whimsical.com/gestao-de-terceirizadas-CeKPNnHiHRYHrcswvQf2nT)
-- [Fluxo do Módulo Dieta Especial](https://whimsical.com/fluxo-dieta-especial-EfQCrM1LwkczcW5LRTwHvT@7YNFXnKbYjqdJLB4DKBEs)
-- [Fluxo do Módulo Gestão de Terceirizadas/Alimentação](https://whimsical.com/fluxo-gestao-da-alimentacao-E7yUF22i6KfUjsWcYeeuQC@7YNFXnKbYmy4U5LC69LL9)
-- [Protótipo do Painel de Notificação](https://www.figma.com/file/xFuWICzDe2pYvlfHQ8sP2P/Descoberta-Medi%C3%A7%C3%A3o-Inicial-e-Notifica%C3%A7%C3%B5es-Supervisor?node-id=5%3A97)
-- [Gestão de Editais - protótipo inicial de cadastro de editais e contratos](https://www.figma.com/file/AwpoHwnM4K6mEThaWPs4w4/Descoberta-M%C3%B3dulo-de-Gest%C3%A3o-de-Editais?node-id=3%3A30)
-- [Gestão de nutricionistas](https://www.figma.com/file/CjqrvoFvHGZXCB6nXZzwO1/Descoberta---Gest%C3%A3o-de-Nutris?node-id=601%3A226)
+- [Descoberta sobre Cadastro de Imóveis V2](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/Cadastro%20de%20Imo%CC%81veis%20-%20GitHub.pptx)
+- [Protótipo inicial criado em oficina](https://www.figma.com/file/ceLG5tRTxpTbDep41JVqn9/Oficina-Im%C3%B3veis?node-id=0%3A1)
+- [Proposta de indicadores de sucesso](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/COGED/Cadastro%20de%20Im%C3%B3veis%20V2/Cadastro%20de%20Imo%CC%81veis%20-%20Indicadores.pptx?d=w14b731ffdd614ef6bb6a328ed6f9a45b&csf=1&web=1&e=zeF4Ea)
 
-# SAFI
+**GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-Imoveis/blob/master/README.md)
+
+## Portal Material Escolar
+
+**Objetivo:** Criar um novo portal, com base no Portal do Uniforme, para gestão de fornecedores de material escolar para o kit dos estudantes. Haverá disponibilização de serviço de busca aos familiares e responsáveis dos estudantes dos locais para compra presencial/online do material através de um aplicativo. O portal também possibilitará o cadastro de fornecedores que tenham ponto de vendas físico localizado em São Paulo.
+
+**Contexto:** Plataforma disponível ainda em 2020 para disponibilização da verba para família de estudantes de EMEIs à EJA (CEI e DREs Guaianases e Ipiranga já realizaram). Com urgência na demanda e mudanças de escopo durante as sprints, os fluxos e roadmap inicial não foram aplicados.
+
+**Área demandante:** COGED
+
+**Período do projeto:** junho/20
+
+**Resultados:**
+
+- [Desenho inicial do produto e proto-personas](https://whimsical.com/GfQmi1pQZSKx57i8hdWUn2@VsSo8s35WwBSiEuPkMD8BT)
+- [Fluxos de navegação iniciais](https://whimsical.com/GfQmi1pQZSKx57i8hdWUn2@VsSo8s35WwLQQ2quhAfQYR)
+- [Roadmap inicial](https://whimsical.com/GfQmi1pQZSKx57i8hdWUn2@7YNFXnKbYvy7NNQkVtaiM)
+- [Descoberta sobre funcionalidade de avaliação de satisfação de portais](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/Material%20Escolar%20-%20Satisfac%CC%A7a%CC%83o%20Portais%20-%20GitHub.pptx)
+
+**GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/PortalMaterialEscolar/blob/master/README.md)
+
+## Vaga na Creche
+
+**Objetivo:** Criar ferramenta de informação e subsídio às famílias na decisão de solicitar ou não uma vaga em Centros de Educação Infantil (CEIs)/creches e efetivar a solicitação de vaga na Educação Infantil na Rede Municipal de Educação de crianças de 0 a 4 anos são cadastradas para vagas nos CEIs.
+
+**Área demandante:** Gabinete
+
+**Período do projeto:** novembro/19
+
+**GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-VagasNaCreche/blob/master/README.md)
+
+# COMAPRE
+
+## SAFI
 
 **Objetivo:** De forma automatizada, possibilitar o gerenciamento contratos emitidos na SME, acompanhando prazos, custos e qualidade de entrega. 
 
@@ -496,19 +498,3 @@ A programação dos CEUs foi desenvolvida dentro do próprio site institucional 
  - [Jornada de Gestor de Contrato](docs/3-novas-demandas/SAFI/jornada-de-personas)
  - [Briefing atualizado após descoberta](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/SAFI/priorizacao-coad-v2.pdf)
  - [Benchmark com plataforma externa](https://smeprefeituraspgov.sharepoint.com/:p:/r/sites/amcom/Shared%20Documents/AMCom/Design%20de%20Servi%C3%A7os/2.%20Descobertas%20realizadas/COAD/SAFI/COMPS%20%E2%80%93%20Retomada%20SAFI.pptx?d=wf4307ee632f845cbb6dbe6c406b71c72&csf=1&web=1&e=oWteaS)
-
-# Escola Aberta
-
-**Objetivo:** Encontrar as escolas municipais de São Paulo mais próximas das residências ou trabalhos dos cidadãos ou fazer uma busca por nome ou por endereço. Para cada Unidade Educacional, também deverá ser possível consultar  as principais estatísticas: as séries, períodos, quantidade de turmas e de estudantes, vagas oferecidas e atendidas, quantos e quais profissionais trabalham lá, que ambientes a escola possui e como está a avaliação dela no Índice de Desenvolvimento da Educação (IDEP).
-
-**Contexto:** Identificamos a busca constante por informações de escolas, atráves de mensagens pelo e-sic e por ASCOM. Desta maneira foi levantado a necessidade de desenvolver um produto que consolidasse todas as informações de escolas (que estão disponíveis no EOL, e já estavam disponibilizados no Portal SME), em uma plataforma amigavél que se comunicasse com principalmente com jornalistas e pesquisadores.
-
-**Área demandante:**: COTAC e ASCOM
-
-**Período do projeto:** março/19 - abril/19
-
-**Documentação:**
-
- - [Briefing inicial](https://github.com/prefeiturasp/SME-DesignServicos/blob/master/docs/3-novas-demandas/Escola%20Aberta%20-%20Canvas%20-%20GitHub.png)
- 
- **GitHub:** É possível conferir o produto completo [aqui](https://github.com/prefeiturasp/SME-EscolaAberta/blob/master/README.md)
